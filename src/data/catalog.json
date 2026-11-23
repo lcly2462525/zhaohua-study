@@ -1,0 +1,466 @@
+[
+  {
+    "id": "canvas-file-13873773",
+    "label": "0. 课程概述.pptx",
+    "category": "课件",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/13873773",
+    "pages": 12,
+    "locked": false
+  },
+  {
+    "id": "canvas-file-13873774",
+    "label": "第一讲.软件及其特点.pptx",
+    "category": "课件",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/13873774",
+    "pages": 83,
+    "locked": false
+  },
+  {
+    "id": "canvas-file-13920204",
+    "label": "第二讲.软件工程概论.pptx",
+    "category": "课件",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/13920204",
+    "pages": 76,
+    "locked": false
+  },
+  {
+    "id": "canvas-file-13969832",
+    "label": "第三讲.AI时代的个人软件过程.pptx",
+    "category": "课件",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/13969832",
+    "pages": 67,
+    "locked": false
+  },
+  {
+    "id": "canvas-file-14023919",
+    "label": "第四讲. 软件过程模型.pptx",
+    "category": "课件",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/14023919",
+    "pages": 98,
+    "locked": false
+  },
+  {
+    "id": "canvas-file-14051147",
+    "label": "第五讲.软件需求工程基础.pptx",
+    "category": "课件",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/14051147",
+    "pages": 95,
+    "locked": false
+  },
+  {
+    "id": "canvas-file-14116659",
+    "label": "第六讲.需求获取.pptx",
+    "category": "课件",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/14116659",
+    "pages": 86,
+    "locked": false
+  },
+  {
+    "id": "canvas-file-14187426",
+    "label": "第七讲.软件需求分析.pptx",
+    "category": "课件",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/14187426",
+    "pages": 103,
+    "locked": false
+  },
+  {
+    "id": "canvas-file-14253945",
+    "label": "第八讲.软件设计.pptx",
+    "category": "课件",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/14253945",
+    "pages": 87,
+    "locked": false
+  },
+  {
+    "id": "canvas-file-14324703",
+    "label": "第九讲.软件架构设计.pptx",
+    "category": "课件",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/14324703",
+    "pages": 125,
+    "locked": false
+  },
+  {
+    "id": "canvas-file-14386696",
+    "label": "第十讲.用户界面设计.pptx",
+    "category": "课件",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/14386696",
+    "pages": null,
+    "locked": true
+  },
+  {
+    "id": "canvas-file-14386701",
+    "label": "第十一讲.软件详细设计.pptx",
+    "category": "课件",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/14386701",
+    "pages": null,
+    "locked": true
+  },
+  {
+    "id": "canvas-assignment-435875",
+    "label": "UML建模",
+    "category": "作业与练习",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/assignments/435875",
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "canvas-assignment-438617",
+    "label": "软件开发项目——作业一",
+    "category": "作业与练习",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/assignments/438617",
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "reviewed-note-2026-09-15",
+    "label": "2026-09-15 · 课程概述与软件特点",
+    "category": "课堂笔记",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "reviewed-note-2026-09-22",
+    "label": "2026-09-22 · 软件工程概论",
+    "category": "课堂笔记",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "reviewed-note-2026-09-29",
+    "label": "2026-09-29 · AI时代的个人软件过程",
+    "category": "课堂笔记",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "reviewed-note-2026-10-10",
+    "label": "2026-10-10 · 软件过程模型与Agent协作",
+    "category": "课堂笔记",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "reviewed-note-2026-10-13",
+    "label": "2026-10-13 · 软件需求工程基础",
+    "category": "课堂笔记",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "reviewed-note-2026-10-20",
+    "label": "2026-10-20 · 需求获取、用例建模与 AI 协作",
+    "category": "课堂笔记",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "reviewed-note-2026-10-27",
+    "label": "2026-10-27 · 需求分析与 UML 建模",
+    "category": "课堂笔记",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "reviewed-note-2026-11-03",
+    "label": "2026-11-03 · 软件设计原则与方法",
+    "category": "课堂笔记",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "reviewed-note-2026-11-10",
+    "label": "2026-11-10 · 软件架构设计",
+    "category": "课堂笔记",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "canvas-file-14186515",
+    "label": "UML练习.docx",
+    "category": "作业与练习",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/14186515",
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "canvas-file-14309601",
+    "label": "软件需求规约.docx",
+    "category": "作业与练习",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/14309601",
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "canvas-file-14309602",
+    "label": "软件设计模型.docx",
+    "category": "作业与练习",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/14309602",
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-135097",
+    "label": "2026-09-15 软件工程 · 第 1 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-135219",
+    "label": "2026-09-15 软件工程 · 第 2 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-135307",
+    "label": "2026-09-15 软件工程 · 第 3 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-147394",
+    "label": "2026-09-22 软件工程 · 第 1 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-147579",
+    "label": "2026-09-22 软件工程 · 第 2 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-147716",
+    "label": "2026-09-22 软件工程 · 第 3 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-160633",
+    "label": "2026-09-29 软件工程 · 第 1 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-160817",
+    "label": "2026-09-29 软件工程 · 第 2 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-160953",
+    "label": "2026-09-29 软件工程 · 第 3 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-172758",
+    "label": "2026-10-10 软件工程 · 第 1 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-172945",
+    "label": "2026-10-10 软件工程 · 第 2 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-173083",
+    "label": "2026-10-10 软件工程 · 第 3 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-178252",
+    "label": "2026-10-13 软件工程 · 第 1 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-178458",
+    "label": "2026-10-13 软件工程 · 第 2 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-178614",
+    "label": "2026-10-13 软件工程 · 第 3 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-191186",
+    "label": "2026-10-20 软件工程 · 第 1 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-191388",
+    "label": "2026-10-20 软件工程 · 第 2 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-191540",
+    "label": "2026-10-20 软件工程 · 第 3 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-203860",
+    "label": "2026-10-27 软件工程 · 第 1 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-204066",
+    "label": "2026-10-27 软件工程 · 第 2 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-204222",
+    "label": "2026-10-27 软件工程 · 第 3 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-216622",
+    "label": "2026-11-03 软件工程 · 第 1 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-216825",
+    "label": "2026-11-03 软件工程 · 第 2 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-216979",
+    "label": "2026-11-03 软件工程 · 第 3 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-229213",
+    "label": "2026-11-10 软件工程 · 第 1 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-229406",
+    "label": "2026-11-10 软件工程 · 第 2 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "transcript-229554",
+    "label": "2026-11-10 软件工程 · 第 3 段课堂文字",
+    "category": "课堂文字",
+    "sourceUrl": null,
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "classroom-task-blog-intro",
+    "label": "第一次作业：博客、GitHub 与地址发布",
+    "category": "作业与练习",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/13920204",
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "classroom-task-ai-gui",
+    "label": "第二次作业：AI协作GUI、迭代记录与心得",
+    "category": "作业与练习",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/13969832",
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "classroom-task-agent-team",
+    "label": "10月10日课堂任务：AI Agent 团队协作开发",
+    "category": "作业与练习",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/14023919",
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "classroom-task-requirements-elicitation",
+    "label": "10月20日课堂任务：两种 AI 交互策略梳理软件需求",
+    "category": "作业与练习",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/files/14116659",
+    "pages": null,
+    "locked": false
+  },
+  {
+    "id": "classroom-task-semester-project",
+    "label": "学期大作业：自选软件作品与期末演示",
+    "category": "作业与练习",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/95078/external_tools/8329",
+    "pages": null,
+    "locked": false
+  }
+]

@@ -1,0 +1,57 @@
+.course-switch {
+  --pad: 3px;
+  position: relative;
+  display: inline-grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  isolation: isolate;
+  flex: none;
+  padding: var(--pad);
+  background: #1a1d1c;
+  box-shadow: inset 0 0 0 1px #414540;
+  border-radius: 100px;
+  color: #b2b8af;
+}
+.course-switch-track {
+  position: absolute; inset-block: var(--pad); inset-inline-start: var(--pad);
+  width: calc(50% - var(--pad)); border-radius: inherit; pointer-events: none;
+  background: linear-gradient(170deg,#454b45,#343a35);
+  box-shadow: inset 0 0 0 1px #ffffff14, inset 0 1px #ffffff12, 0 2px 4px #0003;
+  transition: transform .24s cubic-bezier(.22,.72,.2,1);
+}
+.course-switch[data-course=finance] .course-switch-track { transform: translateX(100%); }
+.course-switch label { position: relative; display: grid; place-items: center; cursor: pointer; }
+.course-switch input { position:absolute; inset:0; opacity:0; width:100%; height:100%; margin:0; cursor:pointer; }
+.course-switch label span { padding: 9px 15px; font-size: 14px; line-height: 1.3; white-space: nowrap; border-radius: 99px; transition: color .15s; }
+.course-switch input:checked + span { color: #f2f2e8; }
+.course-switch input:focus-visible + span { outline: 2px solid #c6d3bc; outline-offset: 2px; }
+.reading-select { display:inline-flex; align-items:center; justify-content:space-between; gap:.7em; background:#202422; color:#e6e9e1; border:1px solid #444a45; border-radius:9px; padding:.52em .8em; font:inherit; font-size:14px; }
+.reading-select:focus-visible, .reading-select[data-state=open] { outline:2px solid #9fac9b; outline-offset:1px; }
+.reading-select svg { color:#aeb8a9; }
+.reading-options { z-index:100; min-width:var(--radix-select-trigger-width); max-width:calc(100vw - 24px); border:1px solid #424b43; border-radius:10px; padding:4px; color:#e5e9e1; background:#212622; box-shadow:0 10px 35px #0005; }
+.reading-options [data-radix-select-viewport] { max-height:min(18rem,var(--radix-select-content-available-height)); }
+.reading-option { display:flex; align-items:center; justify-content:space-between; gap:18px; padding:7px 10px; border-radius:6px; font:14px/1.5 system-ui,sans-serif; cursor:pointer; }
+.reading-option[data-highlighted] { background:#394139; outline:0; }.reading-option[data-state=checked]{color:#dfebd7}
+.app-frame .top-actions .course-switch { margin-inline-start:3px; }
+.cover-entry-actions { display:flex; align-items:baseline; gap:22px; }
+.cover-browse { font-size:14px; color:#c2c8bf; text-decoration:underline; text-decoration-color:#666d65; text-underline-offset:5px; }
+.cover-browse:hover { color:#f4f5eb; }
+.exam .assessment-week { margin:.55rem 0 .15rem; color:#b9c3b6; font-size:14px; }
+.reader .reader-meta { flex-wrap:wrap; align-items:center; }
+.school-source { display:inline-flex; align-items:center; gap:4px; color:#c5d3bf; text-decoration:underline; text-decoration-color:#667360; text-underline-offset:4px; }
+.school-source:hover { color:#eff3e9; }
+.pdf-page-picker { display:flex; align-items:center; gap:6px; white-space:nowrap; }
+@media(max-width:760px){
+  .course-switch label span { padding:9px 11px; font-size:13px; }
+  .app-frame .topbar .top-actions { gap:5px; }
+  .app-frame .topbar .search-command span,.app-frame .topbar .search-command kbd { display:none; }
+  .app-frame .topbar .search-command { width:32px; padding:0; justify-content:center; }
+}
+@media(max-width:480px){
+  .app-frame .topbar .crumb > :not(a){display:none}
+  .app-frame .topbar { padding-inline:12px; }
+}
+@media(max-width:350px){.cover-imprint small,.cover-imprint i{display:none}}
+@media(prefers-reduced-motion:reduce){.course-switch-track,.course-switch label span{transition:none}}
+
+.showcase-actions{display:flex;align-items:center;gap:clamp(8px,2vw,24px)}.showcase-actions>a,.showcase-login{color:#cbd0c7;font-size:14px;white-space:nowrap}.showcase-actions>a:hover,.showcase-login:hover{text-decoration:underline;text-underline-offset:4px}@media(max-width:500px){.cover-imprint small,.cover-imprint i,.top-actions .mobile-archive{display:none}.showcase-actions{gap:8px}.showcase-actions>a,.showcase-login{font-size:12px}.cover-header{gap:4px}}
