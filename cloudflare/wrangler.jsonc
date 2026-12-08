@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "zhaohua-library-api",
+  "main": "worker.js",
+  "account_id": "7bdf2146fb04620095bd8204ecd28d2b",
+  "compatibility_date": "2026-12-08",
+  "workers_dev": true,
+  "vars": {
+    "ALLOWED_ORIGINS": "https://lcly2462525.github.io,http://127.0.0.1:5188,http://127.0.0.1:5189"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "zhaohua-library",
+      "database_id": "b43d928c-65f9-43bd-8fcf-fce83bf71805"
+    }
+  ],
+  "assets": {
+    "directory": ".private/objects",
+    "binding": "ARCHIVE",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  }
+}

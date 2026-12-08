@@ -1,44 +1,980 @@
 [
   {
     "id": "syllabus",
-    "label": "数理金融 · 学期概览",
+    "label": "数理金融 · 课程大纲",
     "category": "课程大纲",
-    "summary": "2026 秋季学期 · MATH4703"
+    "date": "",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/assignments/syllabus",
+    "summary": "48 学时，3 学分。六个板块的学时为 6、6、6、9、15、6。平时成绩占 40%，大作业占 60%。",
+    "pages": 2,
+    "access": "public"
   },
   {
-    "id": "sample-cash",
-    "label": "一张债券的两笔现金流",
-    "category": "示例笔记",
-    "summary": "现金流折现 · 原创算例"
+    "id": "f-14216849",
+    "label": "CML.html",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216849",
+    "access": "public"
   },
   {
-    "id": "sample-portfolio",
-    "label": "两项资产怎样分散风险",
-    "category": "示例笔记",
-    "summary": "均值与方差 · 原创算例"
+    "id": "f-14216850",
+    "label": "efficient_frontier_2assets_no_short.html",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216850",
+    "access": "public"
   },
   {
-    "id": "sample-pricing",
-    "label": "用市场风险解释要求收益",
-    "category": "示例笔记",
-    "summary": "市场风险与 β · 原创算例"
+    "id": "f-14216852",
+    "label": "exponential distribution.html",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216852",
+    "access": "public"
   },
   {
-    "id": "sample-forwards",
-    "label": "远期报价为什么包含融资成本",
-    "category": "示例笔记",
-    "summary": "无套利与复制 · 原创算例"
+    "id": "f-13915268",
+    "label": "intro.pdf",
+    "category": "课件",
+    "date": "2026-09-21",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/13915268",
+    "pages": 31,
+    "access": "public"
   },
   {
-    "id": "sample-options",
-    "label": "看涨期权的支付与净损益",
-    "category": "示例笔记",
-    "summary": "到期支付 · 原创算例"
+    "id": "f-14216845",
+    "label": "Prinsoner.html",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216845",
+    "access": "public"
   },
   {
-    "id": "sample-risk",
-    "label": "保护性看跌怎样托住组合价值",
-    "category": "示例笔记",
-    "summary": "保护性看跌 · 原创算例"
+    "id": "f-14216838",
+    "label": "Utility_maximization.ipynb",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216838",
+    "access": "public"
+  },
+  {
+    "id": "f-14216839",
+    "label": "三资产最优组合_五种算法.html",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216839",
+    "access": "public"
+  },
+  {
+    "id": "f-13915272",
+    "label": "债券.pdf",
+    "category": "课件",
+    "date": "2026-09-21",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/13915272",
+    "pages": 45,
+    "access": "public"
+  },
+  {
+    "id": "f-13915274",
+    "label": "利率期限结构.pdf",
+    "category": "课件",
+    "date": "2026-09-21",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/13915274",
+    "pages": 13,
+    "access": "public"
+  },
+  {
+    "id": "f-14032924",
+    "label": "均值-方差投资组合理论.pdf",
+    "category": "课件",
+    "date": "2026-10-11",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14032924",
+    "pages": 43,
+    "access": "public"
+  },
+  {
+    "id": "f-14032925",
+    "label": "均值方差.html",
+    "category": "课件",
+    "date": "2026-10-11",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14032925",
+    "access": "public"
+  },
+  {
+    "id": "f-14216842",
+    "label": "均值方差最优化.html",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216842",
+    "access": "public"
+  },
+  {
+    "id": "f-14216847",
+    "label": "效用优化投资决策问题.pdf",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216847",
+    "pages": 26,
+    "access": "public"
+  },
+  {
+    "id": "f-14216851",
+    "label": "有效前沿.html",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216851",
+    "access": "public"
+  },
+  {
+    "id": "f-14216843",
+    "label": "正态分布与马科维茨.html",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216843",
+    "access": "public"
+  },
+  {
+    "id": "f-14216844",
+    "label": "相对风险厌恶RRA推导.html",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216844",
+    "access": "public"
+  },
+  {
+    "id": "f-14216841",
+    "label": "算法解释.html",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216841",
+    "access": "public"
+  },
+  {
+    "id": "f-14216853",
+    "label": "角斗士博弈问题.pdf",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216853",
+    "pages": 1,
+    "access": "public"
+  },
+  {
+    "id": "f-14216848",
+    "label": "边界情况.html",
+    "category": "课件",
+    "date": "2026-10-30",
+    "locked": false,
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/files/14216848",
+    "access": "public"
+  },
+  {
+    "id": "a-437115",
+    "label": "作业一",
+    "category": "作业与练习",
+    "date": "2026-10-30",
+    "due": "2026-11-08 23:59:59",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/assignments/437115",
+    "summary": "共 12 题，涵盖债券与期限结构、效用、均值—方差和资产定价。作答需展示推导过程。",
+    "pages": 4,
+    "access": "public"
+  },
+  {
+    "id": "t-141886",
+    "label": "2026-09-14 第6节 · 金融机构与市场分工",
+    "category": "课堂文字",
+    "date": "2026-09-14",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "1128 条非空字幕 · 00:40–49:53。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "141886",
+    "lesson": "b-141886",
+    "access": "public"
+  },
+  {
+    "id": "t-141887",
+    "label": "2026-09-14 第7节 · 金融监管、风险与价格形成",
+    "category": "课堂文字",
+    "date": "2026-09-14",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "1040 条非空字幕 · 05:37–54:55。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "141887",
+    "lesson": "b-141887",
+    "access": "public"
+  },
+  {
+    "id": "t-141888",
+    "label": "2026-09-14 第8节 · 金融产品、期货期权与互换",
+    "category": "课堂文字",
+    "date": "2026-09-14",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "1108 条非空字幕 · 05:13–51:46。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "141888",
+    "lesson": "b-141888",
+    "access": "public"
+  },
+  {
+    "id": "t-151574",
+    "label": "2026-09-21 第6节 · 货币时间价值与债券",
+    "category": "课堂文字",
+    "date": "2026-09-21",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "991 条非空字幕 · 05:29–51:11。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "151574",
+    "lesson": "b-151574",
+    "access": "public"
+  },
+  {
+    "id": "t-151576",
+    "label": "2026-09-21 第7节 · 票息债券与市场利率",
+    "category": "课堂文字",
+    "date": "2026-09-21",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "1018 条非空字幕 · 05:39–52:31。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "151576",
+    "lesson": "b-151576",
+    "access": "public"
+  },
+  {
+    "id": "t-151578",
+    "label": "2026-09-21 第8节 · 到期收益率、久期与凸性",
+    "category": "课堂文字",
+    "date": "2026-09-21",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "847 条非空字幕 · 06:12–50:25。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "151578",
+    "lesson": "b-151578",
+    "access": "public"
+  },
+  {
+    "id": "t-167677",
+    "label": "2026-09-28 第6节 · 债券免疫与远期利率",
+    "category": "课堂文字",
+    "date": "2026-09-28",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "1123 条非空字幕 · 01:35–51:09。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "167677",
+    "lesson": "b-167677",
+    "access": "public"
+  },
+  {
+    "id": "t-167679",
+    "label": "2026-09-28 第7节 · 收益率曲线与逐步剥离",
+    "category": "课堂文字",
+    "date": "2026-09-28",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "1015 条非空字幕 · 15:33–60:29。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "167679",
+    "lesson": "b-167679",
+    "access": "public"
+  },
+  {
+    "id": "t-167681",
+    "label": "2026-09-28 第8节 · 资产配置与全局最小方差",
+    "category": "课堂文字",
+    "date": "2026-09-28",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "1093 条非空字幕 · 07:32–52:13。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "167681",
+    "lesson": "b-167681",
+    "access": "public"
+  },
+  {
+    "id": "t-182579",
+    "label": "2026-10-12 第6节 · 两资产分散化与有效前沿",
+    "category": "课堂文字",
+    "date": "2026-10-12",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "935 条非空字幕 · 05:46–49:50。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "182579",
+    "lesson": "lesson-182579",
+    "access": "public"
+  },
+  {
+    "id": "t-182581",
+    "label": "2026-10-12 第7节 · 无风险资产与最小方差权重",
+    "category": "课堂文字",
+    "date": "2026-10-12",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "994 条非空字幕 · 05:52–50:14。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "182581",
+    "lesson": "lesson-182581",
+    "access": "public"
+  },
+  {
+    "id": "t-182583",
+    "label": "2026-10-12 第8节 · 切点组合与资本市场线",
+    "category": "课堂文字",
+    "date": "2026-10-12",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "816 条非空字幕 · 04:56–50:23。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "182583",
+    "lesson": "lesson-182583",
+    "access": "public"
+  },
+  {
+    "id": "t-195427",
+    "label": "2026-10-19 第6节 · 切点组合与交易约束",
+    "category": "课堂文字",
+    "date": "2026-10-19",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "914 条非空字幕 · 05:08–49:55。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "195427",
+    "lesson": "lesson-195427",
+    "access": "public"
+  },
+  {
+    "id": "t-195429",
+    "label": "2026-10-19 第7节 · 期望效用与绝对风险厌恶",
+    "category": "课堂文字",
+    "date": "2026-10-19",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "921 条非空字幕 · 05:23–50:23。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "195429",
+    "lesson": "lesson-195429",
+    "access": "public"
+  },
+  {
+    "id": "t-195431",
+    "label": "2026-10-19 第8节 · 相对风险厌恶与均值—方差",
+    "category": "课堂文字",
+    "date": "2026-10-19",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "898 条非空字幕 · 05:13–50:34。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "195431",
+    "lesson": "lesson-195431",
+    "access": "public"
+  },
+  {
+    "id": "t-208105",
+    "label": "2026-10-26 第6节 · 市场出清与 CAPM 假设",
+    "category": "课堂文字",
+    "date": "2026-10-26",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "1146 条非空字幕 · 04:53–51:36。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "208105",
+    "lesson": "lesson-208105",
+    "access": "public"
+  },
+  {
+    "id": "t-208107",
+    "label": "2026-10-26 第7节 · 市场组合、β 与套利",
+    "category": "课堂文字",
+    "date": "2026-10-26",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "792 条非空字幕 · 05:51–50:49。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "208107",
+    "lesson": "lesson-208107",
+    "access": "public"
+  },
+  {
+    "id": "t-208109",
+    "label": "2026-10-26 第8节 · 多因子与零投资套利",
+    "category": "课堂文字",
+    "date": "2026-10-26",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "827 条非空字幕 · 05:19–50:23。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "208109",
+    "lesson": "lesson-208109",
+    "access": "public"
+  },
+  {
+    "id": "t-220823",
+    "label": "2026-11-02 第6节 · APT 定价",
+    "category": "课堂文字",
+    "date": "2026-11-02",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "914 条非空字幕 · 06:22–50:43。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "220823",
+    "lesson": "n-2026-11-02-第6节",
+    "access": "public"
+  },
+  {
+    "id": "t-220825",
+    "label": "2026-11-02 第7节 · APT 与远期合约",
+    "category": "课堂文字",
+    "date": "2026-11-02",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "1050 条非空字幕 · 05:43–50:40。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "220825",
+    "lesson": "n-2026-11-02-第7节",
+    "access": "public"
+  },
+  {
+    "id": "t-220827",
+    "label": "2026-11-02 第8节 · 无套利远期定价",
+    "category": "课堂文字",
+    "date": "2026-11-02",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "842 条非空字幕 · 04:21–50:35。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "220827",
+    "lesson": "n-2026-11-02-第8节",
+    "access": "public"
+  },
+  {
+    "id": "t-233323",
+    "label": "2026-11-09 第6节 · 外汇远期与利率",
+    "category": "课堂文字",
+    "date": "2026-11-09",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "919 条非空字幕 · 05:11–52:46。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "233323",
+    "lesson": "n-2026-11-09-第6节",
+    "access": "public"
+  },
+  {
+    "id": "t-233325",
+    "label": "2026-11-09 第7节 · 含息债券远期与期货入门",
+    "category": "课堂文字",
+    "date": "2026-11-09",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "980 条非空字幕 · 05:55–50:45。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "233325",
+    "lesson": "n-2026-11-09-第7节",
+    "access": "public"
+  },
+  {
+    "id": "t-233327",
+    "label": "2026-11-09 第8节 · 期货平仓、保证金与套保",
+    "category": "课堂文字",
+    "date": "2026-11-09",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "975 条非空字幕 · 00:30–52:29。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "233327",
+    "lesson": "n-2026-11-09-第8节",
+    "access": "public"
+  },
+  {
+    "id": "t-245625",
+    "label": "2026-11-16 第6节 · 期货保证金与交易所",
+    "category": "课堂文字",
+    "date": "2026-11-16",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "485 条非空字幕 · 05:15–49:57。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "245625",
+    "lesson": "lesson-245625",
+    "access": "public"
+  },
+  {
+    "id": "t-245627",
+    "label": "2026-11-16 第7节 · 基差与最小方差套保",
+    "category": "课堂文字",
+    "date": "2026-11-16",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "540 条非空字幕 · 05:38–54:59。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "245627",
+    "lesson": "lesson-245627",
+    "access": "public"
+  },
+  {
+    "id": "t-245629",
+    "label": "2026-11-16 第8节 · 利率期货与国债交割",
+    "category": "课堂文字",
+    "date": "2026-11-16",
+    "sourceUrl": "https://oc.sjtu.edu.cn/courses/93571/external_tools/8329?display=borderless",
+    "sourceLabel": "打开课程回放列表",
+    "summary": "555 条非空字幕 · 01:02–54:26。公开版选录本节 5 条带时间的教学原句，来自平台自动字幕。",
+    "courId": "245629",
+    "lesson": "lesson-245629",
+    "access": "public"
+  },
+  {
+    "id": "n-01",
+    "label": "09-14：课程导论与金融市场",
+    "category": "课堂笔记",
+    "date": "2026-09-14",
+    "summary": "按日期整理的课堂笔记与回放定位。",
+    "access": "public",
+    "noteRole": "day-guide"
+  },
+  {
+    "id": "n-02",
+    "label": "09-21：债券定价、收益率、久期与凸性",
+    "category": "课堂笔记",
+    "date": "2026-09-21",
+    "summary": "按日期整理的课堂笔记与回放定位。",
+    "access": "public",
+    "noteRole": "day-guide"
+  },
+  {
+    "id": "n-03",
+    "label": "09-28：利率期限结构与均值—方差",
+    "category": "课堂笔记",
+    "date": "2026-09-28",
+    "summary": "按日期整理的课堂笔记与回放定位。",
+    "access": "public",
+    "noteRole": "day-guide"
+  },
+  {
+    "id": "n-2026-11-02-第6节",
+    "label": "2026-11-02 第6节 · APT定价",
+    "category": "课堂笔记",
+    "date": "2026-11-02",
+    "summary": "已核对的分课时详细笔记。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 6
+  },
+  {
+    "id": "n-2026-11-02-第7节",
+    "label": "2026-11-02 第7节 · APT与远期",
+    "category": "课堂笔记",
+    "date": "2026-11-02",
+    "summary": "已核对的分课时详细笔记。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 7
+  },
+  {
+    "id": "n-2026-11-02-第8节",
+    "label": "2026-11-02 第8节 · 远期定价",
+    "category": "课堂笔记",
+    "date": "2026-11-02",
+    "summary": "已核对的分课时详细笔记。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 8
+  },
+  {
+    "id": "n-2026-11-09-第6节",
+    "label": "2026-11-09 第6节 · 远期外汇定价与利率的时间视角",
+    "category": "课堂笔记",
+    "date": "2026-11-09",
+    "summary": "已核对的分课时详细笔记。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 6
+  },
+  {
+    "id": "n-2026-11-09-第7节",
+    "label": "2026-11-09 第7节 · 含息债券远期、零息债券与期货入门",
+    "category": "课堂笔记",
+    "date": "2026-11-09",
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 7
+  },
+  {
+    "id": "n-2026-11-09-第8节",
+    "label": "2026-11-09 第8节 · 期货平仓、保证金与套期保值",
+    "category": "课堂笔记",
+    "date": "2026-11-09",
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 8
+  },
+  {
+    "id": "b-141886",
+    "label": "2026-09-14 第6节 · 金融机构与市场分工 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-09-14",
+    "summary": "按本节回放时间整理。课内例题、板书推导和课件校订都可按时间查阅。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 6
+  },
+  {
+    "id": "b-141887",
+    "label": "2026-09-14 第7节 · 金融监管、风险与价格形成 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-09-14",
+    "summary": "按本节回放时间整理。课内例题、板书推导和课件校订都可按时间查阅。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 7
+  },
+  {
+    "id": "b-141888",
+    "label": "2026-09-14 第8节 · 金融产品、期货期权与互换 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-09-14",
+    "summary": "按本节回放时间整理。课内例题、板书推导和课件校订都可按时间查阅。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 8
+  },
+  {
+    "id": "b-151574",
+    "label": "2026-09-21 第6节 · 货币时间价值与债券 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-09-21",
+    "summary": "按本节回放时间整理。课内例题、板书推导和课件校订都可按时间查阅。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 6
+  },
+  {
+    "id": "b-151576",
+    "label": "2026-09-21 第7节 · 票息债券与市场利率 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-09-21",
+    "summary": "按本节回放时间整理。课内例题、板书推导和课件校订都可按时间查阅。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 7
+  },
+  {
+    "id": "b-151578",
+    "label": "2026-09-21 第8节 · 到期收益率、久期与凸性 · 时间线样稿",
+    "category": "课堂笔记",
+    "date": "2026-09-21",
+    "summary": "按本节回放时间整理。课内例题、板书推导和课件校订都可按时间查阅。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 8
+  },
+  {
+    "id": "b-167677",
+    "label": "2026-09-28 第6节 · 债券免疫与远期利率 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-09-28",
+    "summary": "按本节回放时间整理。课内例题、板书推导和课件校订都可按时间查阅。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 6
+  },
+  {
+    "id": "b-167679",
+    "label": "2026-09-28 第7节 · 收益率曲线与逐步剥离 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-09-28",
+    "summary": "按本节回放时间整理。课内例题、板书推导和课件校订都可按时间查阅。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 7
+  },
+  {
+    "id": "b-167681",
+    "label": "2026-09-28 第8节 · 资产配置与全局最小方差 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-09-28",
+    "summary": "按本节回放时间整理。课内例题、板书推导和课件校订都可按时间查阅。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 8
+  },
+  {
+    "id": "guide",
+    "label": "课程总览与学习地图",
+    "category": "学习导航",
+    "date": "2026-11-24",
+    "summary": "课程大纲与 9 个上课日的学习路线，可直达 27 节课堂笔记。",
+    "access": "public"
+  },
+  {
+    "id": "formula",
+    "label": "公式速查",
+    "category": "学习导航",
+    "date": "2026-11-24",
+    "summary": "按 12 个主题查阅公式、适用条件与课堂例子，已整理至 11 月 16 日。",
+    "access": "public"
+  },
+  {
+    "id": "lesson-182579",
+    "label": "2026-10-12 第6节 · 两资产分散化与有效前沿 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-10-12",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 6,
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。"
+  },
+  {
+    "id": "lesson-182581",
+    "label": "2026-10-12 第7节 · 无风险资产与最小方差权重 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-10-12",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 7,
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。"
+  },
+  {
+    "id": "lesson-182583",
+    "label": "2026-10-12 第8节 · 切点组合与资本市场线 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-10-12",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 8,
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。"
+  },
+  {
+    "id": "lesson-195427",
+    "label": "2026-10-19 第6节 · 切点组合与交易约束 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-10-19",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 6,
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。"
+  },
+  {
+    "id": "lesson-195429",
+    "label": "2026-10-19 第7节 · 期望效用与绝对风险厌恶 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-10-19",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 7,
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。"
+  },
+  {
+    "id": "lesson-195431",
+    "label": "2026-10-19 第8节 · 相对风险厌恶与均值—方差 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-10-19",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 8,
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。"
+  },
+  {
+    "id": "lesson-208105",
+    "label": "2026-10-26 第6节 · 市场出清与 CAPM 假设 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-10-26",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 6,
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。"
+  },
+  {
+    "id": "lesson-208107",
+    "label": "2026-10-26 第7节 · 市场组合、β 与套利 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-10-26",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 7,
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。"
+  },
+  {
+    "id": "lesson-208109",
+    "label": "2026-10-26 第8节 · 多因子与零投资套利 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-10-26",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 8,
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。"
+  },
+  {
+    "id": "lesson-245625",
+    "label": "2026-11-16 第6节 · 期货保证金与交易所 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-11-16",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 6,
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。"
+  },
+  {
+    "id": "lesson-245627",
+    "label": "2026-11-16 第7节 · 基差与最小方差套保 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-11-16",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 7,
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。"
+  },
+  {
+    "id": "lesson-245629",
+    "label": "2026-11-16 第8节 · 利率期货与国债交割 · 时间线笔记",
+    "category": "课堂笔记",
+    "date": "2026-11-16",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 8,
+    "summary": "按回放时间阅读本节讲解、例题与课堂事务。"
+  },
+  {
+    "id": "day-2026-10-12",
+    "label": "10-12 · 从两资产有效前沿到无风险资产与切点组合",
+    "category": "课堂笔记",
+    "date": "2026-10-12",
+    "summary": "第6节从出战顺序的概率问题转入两资产最小方差模型，辨认可行曲线与有效前沿；第7节寻找全局最小方差点，并用切线斜率和夏普比率引入无风险资产；第8节继续推导最优风险头寸、融资比例及切点存在的条件。",
+    "access": "public",
+    "noteRole": "day-guide"
+  },
+  {
+    "id": "day-2026-10-19",
+    "label": "10-19 · 从切点组合与β到期望效用和风险厌恶",
+    "category": "课堂笔记",
+    "date": "2026-10-19",
+    "summary": "第6节先讨论百囚犯的置换循环，再回到切点归一化、β和交易约束，最后引出收益与风险的偏好权衡；第7节用赌局、确定性等价和小风险展开刻画绝对风险厌恶；第8节改用财富比例度量风险，并讨论期望效用何时能与均值—方差方法衔接。",
+    "access": "public",
+    "noteRole": "day-guide"
+  },
+  {
+    "id": "day-2026-10-26",
+    "label": "10-26 · 从市场出清与CAPM到多因子无套利",
+    "category": "课堂笔记",
+    "date": "2026-10-26",
+    "summary": "第6节从正态收益下的期望效用走向共同风险组合与市场出清；第7节把市场组合的β关系改写成价格关系，并区分正期望收益与套利；第8节转用共同因子模型，通过零投资、零暴露及无风险组合推导收益约束。",
+    "access": "public",
+    "noteRole": "day-guide"
+  },
+  {
+    "id": "day-2026-11-02",
+    "label": "11-02 · 多因子APT推导与远期合约的复制定价",
+    "category": "课堂笔记",
+    "date": "2026-11-02",
+    "summary": "第6节用零投资、零因子暴露组合建立无残差APT的线性关系；第7节完成风险溢价解释，扩展到残差、因子检验和策略归因，再转入远期合约；第8节用到期交付相同的复制组合，推导不同收益标的、利率及外汇的远期定价。",
+    "access": "public",
+    "noteRole": "day-guide"
+  },
+  {
+    "id": "day-2026-11-09",
+    "label": "11-09 · 外汇远期、期限利率曲线与期货保证金",
+    "category": "课堂笔记",
+    "date": "2026-11-09",
+    "summary": "第6节复习远期价格与价值，用两种持币路径解释外汇远期，并区分今天隐含的远期利率与未来实现的利率；第7节计算含息债券远期的价格区间，建立零息债价格与期限利率的联系，再引入期货；第8节继续讨论平仓、保证金、逐日结算和套保头寸调整。",
+    "access": "public",
+    "noteRole": "day-guide"
+  },
+  {
+    "id": "day-2026-11-16",
+    "label": "11-16 · 期货套保现金流、基差风险与利率期货交割",
+    "category": "课堂笔记",
+    "date": "2026-11-16",
+    "summary": "第6节从保证金的中途现金压力出发，比较远期与期货的收款时点，并说明清算和交割标准；第7节引入基差、交叉套保与最小方差套保比率；第8节先区分两种计票事件，再回到利率期货报价、利息敞口及国债交割转换因子。",
+    "access": "public",
+    "noteRole": "day-guide"
+  },
+  {
+    "id": "lesson-257860",
+    "label": "2026-11-23 第6节 · 国债期货的转换因子、交割选择权与定价，以及股指期货入门 · 已验收笔记",
+    "category": "课堂笔记",
+    "date": "2026-11-23",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 6,
+    "summary": "按真实授课时间顺序整理的详细笔记，含推导与课堂事务。"
+  },
+  {
+    "id": "lesson-257862",
+    "label": "2026-11-23 第7节 · 股指期货定价与套期保值，以及期权的权利义务、风险和分类 · 字幕末段待补",
+    "category": "课堂笔记",
+    "date": "2026-11-23",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 7,
+    "summary": "已有部分详记可读；48:30后原始字幕中断，末段与课堂事务待补。"
+  },
+  {
+    "id": "lesson-257864",
+    "label": "2026-11-23 第8节 · 期权市场与ETF合约规则、期权价值因素及到期回报和风险截断 · 已验收笔记",
+    "category": "课堂笔记",
+    "date": "2026-11-23",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 8,
+    "summary": "按真实授课时间顺序整理的详细笔记，含推导与课堂事务。"
+  },
+  {
+    "id": "lesson-270455",
+    "label": "2026-11-30 第6节 · 期权回报、组合与价格界限 · 已验收笔记",
+    "category": "课堂笔记",
+    "date": "2026-11-30",
+    "summary": "从期权多空和组合回报图出发，解释实值与虚值，并用现金流比较推导看涨价格下界。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 6
+  },
+  {
+    "id": "lesson-270457",
+    "label": "2026-11-30 第8节 · 二叉树复制组合与风险中性定价 · 已验收笔记",
+    "category": "课堂笔记",
+    "date": "2026-11-30",
+    "summary": "用单期二叉树的股票与现金复制组合推导期权价格，引出风险中性概率和贴现定价。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 8
+  },
+  {
+    "id": "lesson-282168",
+    "label": "2026-12-07 第6节 · 风险中性概率与多期二叉树 · 已验收笔记",
+    "category": "课堂笔记",
+    "date": "2026-12-07",
+    "summary": "以单期看涨为例比较无套利复制和风险中性定价，再将模型扩展到两期及多期。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 6
+  },
+  {
+    "id": "lesson-282170",
+    "label": "2026-12-07 第8节 · 分红修正、二叉树校准与 Black–Scholes 公式 · 已验收笔记",
+    "category": "课堂笔记",
+    "date": "2026-12-07",
+    "summary": "讨论股息如何改变股票期权定价，再用短步长收益的均值和波动率解释二叉树参数。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 8
+  },
+  {
+    "id": "lesson-270456",
+    "label": "2026-11-30 第7节 · 期权价格下界、提前行权与平价关系 · 已验收笔记",
+    "category": "课堂笔记",
+    "date": "2026-11-30",
+    "summary": "接着比较提前行权的利弊，区分有无分红，并用复制组合讨论看涨与看跌的价格关系。",
+    "access": "public",
+    "noteRole": "lesson",
+    "period": 7
+  },
+  {
+    "id": "day-2026-11-30",
+    "label": "11-30 · 从期权价格边界到二叉树风险中性定价",
+    "category": "课堂笔记",
+    "date": "2026-11-30",
+    "summary": "第6节先从期权到期回报、组合损益和价格上下界入手；第7节继续比较欧式与美式期权的提前行权条件，并建立看涨—看跌平价；第8节在无模型界限之后进入单期二叉树，通过复制组合和对冲推导风险中性定价。",
+    "access": "public",
+    "noteRole": "day-guide"
   }
 ]

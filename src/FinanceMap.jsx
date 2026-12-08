@@ -10,6 +10,8 @@ import {formula,pageRefs} from './data/finance-branches';
 import catalog from './data/finance-catalog.json';
 const books=new Map(catalog.map(b=>[b.id,b]));
 const read=detail=>financePath('map'+(detail&&detail!=='semester'?'/'+detail:''));
+const times={
+ decision:['182579','05:46'],frontier:['182579','29:52'],gmv:['182581','05:52'],separation:['182583','40:58'],tangency:['182583','16:57'],ara:['195431','05:13'],gamble:['195429','17:24'],normal:['208105','04:53'],clearing:['208105','28:54'],beta:['208107','05:51'],lines:['208107','17:55'],covprice:['208107','29:55'],zero:['208107','41:55'],factor:['208109','17:20'],margin:['245625','05:15'],cross:['245627','17:40'],basis:['245627','29:43'],'rate-futures':['245629','13:02'],conversion:['245629','37:10']};
 export function Hours({compact=false}){
  return <div className={'mf-hours'+(compact?' compact':'')} aria-label="六个板块合计 48 学时">{atlas.map(u=><a key={u.id} href={read(u.id)} aria-label={u.title+'，'+u.hours+'学时'} style={{flex:u.hours,'--accent':u.color}}>{u.hours}</a>)}</div>;
 }
@@ -18,10 +20,10 @@ function Source({id,label,via,extra={}}){
  const b=books.get(id);if(!b)return null;return <a className="mf-source" href={financePath('library/'+encodeURIComponent(id)+'?'+new URLSearchParams({via,...extra}))}><FileText size={15}/><span>{label||b.label}</span><ChevronRight size={13}/></a>;
 }
 function Inspector({active}){
- const p=active.point,u=active.unit;
+ const p=active.point,u=active.unit,page=pageRefs[active.id],time=times[active.id];
  if(!p)return <aside className="km-inspector fv-inspect" style={{'--accent':u?.color||'#b7ceb8'}}><p className="mf-eyebrow">{u?u.hours+' 学时 · '+(u.points.some(p=>financeSources(p).length)?'有课堂或课件出处':'按大纲预习'):'MATH4703 · 48 学时'}</p><h2>{active.name}</h2><p>{u?.question||'从现金流折现出发，沿着组合、定价与对冲读完整个学期。选择板块可以打开它的独立导图。'}</p><div className="fv-index">{children(active.id).map(n=><a key={n.id} href={read(n.id)}><i style={{background:n.unit.color}}/>{n.name}<ChevronRight size={14}/></a>)}</div>{!u&&<Source id="syllabus" via="semester"/>}</aside>;
  const refs=financeSources(p);
- return <aside key={active.id} className="km-inspector fv-inspect mf-reveal" style={{'--accent':u.color}}><p className="mf-eyebrow">{u.short} · {refs.length?'课程资料整理':'大纲预习 · 原创释义'}</p><h2>{p[1]}</h2><p>{p[2]}</p>{formula[p[0]]&&<div className="fv-equation"><FinanceNote html={equations[p[0]]}/></div>}<h3>算一遍 · 原创例子</h3><p>{p[3]}</p><FinanceFigure id={p[0]}/><h3>继续阅读</h3><Source id={'sample-'+u.id} via={p[0]}/></aside>;
+ return <aside key={active.id} className="km-inspector fv-inspect mf-reveal" style={{'--accent':u.color}}><p className="mf-eyebrow">{u.short} · {refs.length?'课程资料整理':'大纲预习 · 原创释义'}</p><h2>{p[1]}</h2><p>{p[2]}</p>{formula[p[0]]&&<div className="fv-equation"><FinanceNote html={equations[p[0]]}/></div>}<h3>算一遍 · 原创例子</h3><p>{p[3]}</p><FinanceFigure id={p[0]}/><h3>{refs.length?'对照课件与课堂':'大纲出处'}</h3>{page&&<Source id={'f-'+page[0]} label={books.get('f-'+page[0])?.label+' · 第 '+page[1]+' 页'} via={p[0]} extra={{page:page[1]}}/>}{time&&<Source id={books.get('t-'+time[0])?.lesson} label={'课时笔记 · '+time[1]+' 起'} via={p[0]} extra={{at:time[1]}}/>}{(refs.length?refs:['syllabus']).filter(id=>id!=='f-'+page?.[0]).map(id=><Source key={id} id={id} via={p[0]}/>)}</aside>;
 }
 export default function FinanceMindMap({detail}){
  const active=nodes.get(detail)||nodes.get('semester'),unit=active.unit,root=unit?.id||'semester';

@@ -1,4 +1,5 @@
 import React,{useState,useEffect} from 'react';
+import {AccountProvider,AccountPage,AccountLink} from './account';
 import {createRoot} from 'react-dom/client';
 import {BookOpen,Library,Network,ListChecks,CalendarDays,LayoutDashboard,ArrowUpRight,ArrowRight,ChevronRight,ChevronLeft,Search,SlidersHorizontal,Bookmark,Plus,Columns3,List,FileText,NotebookPen,AudioLines,ClipboardList,Check,RotateCcw,UserRound} from 'lucide-react';
 import {Button} from './components/ui/button';
@@ -9,13 +10,12 @@ import {Checkbox} from './components/ui/checkbox';
 import {Progress} from './components/ui/progress';
 import {Separator} from './components/ui/separator';
 import CommandButton from './components/ui/command-button';
-import books from './data/catalog.json';
 import {software,finance,CourseContext,useCourse} from './courses';
 import {FinanceOverview,FinanceReader} from './FinanceCourse';
 import FinanceMap from './FinanceMap';
 import Cover from './BookCover';
 import {bookTitle} from './data/book-title';
-
+import {Unlock} from './FinanceArchive';
 import './finance-reading.css';
 import './finance.css';
 import {topics,questions,categories,weights,assessment,oldSite,archiveHref,noteForTopic,sourceForTopic,dateInShanghai,buildPlan} from './data/study';
@@ -28,16 +28,19 @@ import { mapNavigation } from './lib/map-navigation';
 import KnowledgeMap from './KnowledgeMap';
 import { chapters as mapChapters, conceptById, themeById, pageLabel, sourceItems } from './data/knowledge-map';
 import {shelfDate, shelfTone, newestFirst} from './data/shelf-order';
+import {groupFinanceNotes} from './data/finance-note-days';
 
 const nav=[['overview','课程总览',LayoutDashboard],['library','课程资料',Library],['map','思维导图',Network],['practice','练习自检',ListChecks],['plan','复习安排',CalendarDays]];
 const icons={'课件':FileText,'课堂笔记':NotebookPen,'课堂文字':AudioLines,'作业与练习':ClipboardList};
-const byId=new Map(books.map(b=>[b.id,b]));
+const {books,byId}=software;
+const SoftwareTopicBody=React.lazy(()=>import('./SoftwareTopicBody'));
 const itemHref=b=>'#library/'+encodeURIComponent(b.id);
 const courseWork=books.filter(b=>b.id.startsWith('canvas-assignment'));
 function readStore(key,initial){try{return JSON.parse(localStorage.getItem('noir.'+key))??initial}catch{return initial}}
 function useSaved(key,initial){const [v,set]=useState(()=>readStore(key,initial));useEffect(()=>{try{localStorage.setItem('noir.'+key,JSON.stringify(v))}catch{}},[key,v]);return [v,set]}
 function currentRoute() {
  const explicit = location.hash.slice(1);
+ if(explicit.split('?')[0]==='finance/library/n-04')return 'finance/library'+librarySuffix('学习导航','');
  if(explicit && explicit!=='home')return explicit;
  return readStore('activeCourse','finance')==='finance'?'finance/home':'se/home';
 }
@@ -52,7 +55,11 @@ function useRoute() {
  const [hash, setHash] = useState(currentRoute);
  useEffect(() => {
   const navigation = mapNavigation(setHash);
-  function onHashChange(event) { navigation.update(currentRoute(),new URL(event.oldURL).hash.slice(1)); }
+  function replaceOldIndex(){
+   if(location.hash.split('?')[0]==='#finance/library/n-04')window.history.replaceState(window.history.state,'','#'+currentRoute());
+  }
+  replaceOldIndex();
+  function onHashChange(event) { replaceOldIndex();navigation.update(currentRoute(),new URL(event.oldURL).hash.slice(1)); }
   window.addEventListener('hashchange', onHashChange);
   const refreshFilters=()=>setHash(currentRoute());
   window.addEventListener('library-filters',refreshFilters);
@@ -74,14 +81,20 @@ function Overview({prefs,plan,openSettings,last}){
  <div className="lower-cols"><section><Title name="作业与项目" action={more('#library?group='+encodeURIComponent('作业与练习'),'全部作业')}/>{courseWork.map(b=><Row key={b.id} book={b} extra="Canvas 正式作业"/>)}</section><section><Title name={last?'继续阅读':'课堂选读'} action={more('#library?group='+encodeURIComponent('课堂笔记'),'查看笔记')}/>{(last?[byId.get(last),byId.get(noteForTopic(topics[2]))]:[byId.get(noteForTopic(topics[4])),byId.get(noteForTopic(topics[2]))]).filter((x,i,a)=>x&&a.indexOf(x)===i).map(b=><Row key={b.id} book={b}/>)}</section></div></>
 }
 function LibraryView({group,setGroup,query,setQuery,layout,setLayout,saved}){
- const {books,categories,title,itemHref}=useCourse();
+ const {id,books,categories,title,itemHref}=useCourse();
  const suffix=librarySuffix(group,query);
  const visible=books.filter(b=>(group==='全部'||(group==='已收藏'?saved.includes(b.id):group===b.category))&&(b.label+' '+bookTitle(b.label).cover).toLowerCase().includes(query.trim().toLowerCase()));
  if(group==='全部')visible.sort(newestFirst);
+ const dates=group==='课堂笔记'&&(id==='finance'||visible.every(b=>b.topicEdition))?groupFinanceNotes(visible):null;
+ const items=entries=><div className={layout==='books'?'book-grid':'file-list'}>{entries.map(b=>layout==='books'?<Cover key={b.id} book={b} href={itemHref(b)+suffix}/>:<Row key={b.id} book={b} href={itemHref(b)+suffix} dated/>)}</div>;
  return <><div className="page-title"><div><p>{title}</p><h1>课程资料</h1></div><div className="view-btns"><Button size="sm" variant={layout==='books'?'secondary':'ghost'} aria-pressed={layout==='books'} onClick={()=>setLayout('books')}><Columns3/>书架</Button><Button size="sm" variant={layout==='list'?'secondary':'ghost'} aria-pressed={layout==='list'} onClick={()=>setLayout('list')}><List/>列表</Button></div></div>
  <ChoiceTabs label="资料分类" value={group} onChange={setGroup} options={['全部',...categories,'已收藏'].map(c=>[c,c])}/>
  <div className="file-tools"><label className="searchbox"><Search size={16}/><Input placeholder="搜索文件名" aria-label="搜索文件名" value={query} onChange={e=>setQuery(e.target.value)}/></label><span>{visible.length} 项</span></div>
- {visible.length?<div className={layout==='books'?'book-grid':'file-list'}>{visible.map(b=>layout==='books'?<Cover key={b.id} book={b} href={itemHref(b)+suffix}/>:<Row key={b.id} book={b} href={itemHref(b)+suffix} dated/>)}</div>:<p className="empty">{group==='已收藏'?'打开资料后，点书签即可收藏。':'没有符合当前条件的资料。'}</p>}</>
+ {visible.length?(dates?dates.map(day=><section key={day.date} className="finance-note-day">
+   <header><h2><time dateTime={day.date}>{Number(day.date.slice(5,7))} 月 {Number(day.date.slice(8))} 日</time></h2>
+   {day.guides.map(b=><a key={b.id} className="more" href={itemHref(b)+suffix} title={b.label}>本日导读 <ArrowRight size={14}/></a>)}</header>
+   {day.lessons.length>0&&items(day.lessons)}
+ </section>):items(visible)):<p className="empty">{group==='已收藏'?'打开资料后，点书签即可收藏。':'没有符合当前条件的资料。'}</p>}</>
 }
 function Reader({book,saved,toggle,markRead,via,returnHref,returnLabel}){
  useEffect(()=>{if(book&&!book.locked)markRead(book.id)},[book?.id]);
@@ -93,11 +106,12 @@ function Reader({book,saved,toggle,markRead,via,returnHref,returnLabel}){
  const candidate=conceptById.get(via);
  const origin=candidate&&mapChapter&&candidate.chapter===mapChapter.id&&sourceItems(mapChapter,candidate,books).some(item=>item.id===book.id)?candidate:null;
  return <article className="reader"><a className="more" href={returnHref}><ChevronLeft size={15}/>{returnLabel}</a><div className="reader-heading"><div><p className="eyeline">{book.category} <span>/</span> 软件工程</p><h1>{book.label}</h1></div><Button size="icon" variant="outline" aria-pressed={saved.includes(book.id)} aria-label={saved.includes(book.id)?'取消收藏':'收藏资料'} onClick={()=>toggle(book.id)}><Bookmark fill={saved.includes(book.id)?'currentColor':'none'}/></Button></div><Separator/>
- <div className="reader-meta"><span>{book.locked?'Canvas 待开放':book.pages?book.pages+' 页':'课程归档'}</span><span>2026 秋</span></div>
+ <div className="reader-meta"><span>{book.locked?'Canvas 待开放':book.pages?book.pages+' 页':'课程归档'}</span><span>2026 秋</span>{source&&<a className="school-source" href={source} target="_blank" rel="noreferrer">Canvas 原始记录 <ArrowUpRight size={14}/></a>}</div>
  {section&&<section className="km-citation"><a href={'#map/'+section.id}>回到「{section.name}」</a><p>在原课件中对照阅读 <strong>{pageLabel(section)}</strong></p></section>}
  {origin&&<section className="km-citation"><a href={'#map/'+origin.id}><ChevronLeft size={14}/>回到「{origin.name}」</a>{book.id.startsWith('transcript-')&&<p>在第 {origin.part} 段中对照阅读 <strong>{origin.cue}</strong></p>}</section>}
- {topic&&<section className="reading"><h2>复习提要</h2><p>{topic.description}</p><ul>{topic.concepts.map(c=><li key={c}>{c}</li>)}</ul><small>工作台按课程主题整理</small></section>}
- <section className="source-panel"><h2>{book.locked?'开放状态':'原始资料'}</h2><p>{book.locked?'平台尚未开放这份课件。可以到 Canvas 查看最新状态。':source?'从课程发布页面查看文件、作业说明或课堂出处。学校可能要求登录 jAccount。':'完整笔记和逐句课堂文字保存在个人课程归档。使用已绑定的朝花夕拾账号阅读。'}</p><div className="actions">{source&&<LinkButton external href={source}>打开 Canvas {book.id.includes('classroom-task')?'出处':'原件'} <ArrowUpRight size={15}/></LinkButton>}{!book.locked&&<LinkButton secondary={!!source} external href={archiveHref(book.id)}>打开归档阅读器 <ArrowUpRight size={15}/></LinkButton>}</div></section>
+ {book.privateArchive&&<React.Suspense fallback={<p role="status">正在打开笔记…</p>}><SoftwareTopicBody id={book.id}/></React.Suspense>}
+ {!book.privateArchive&&topic&&<section className="reading"><h2>复习提要</h2><p>{topic.description}</p><ul>{topic.concepts.map(c=><li key={c}>{c}</li>)}</ul><small>工作台按课程主题整理</small></section>}
+ {!book.privateArchive&&<section className="source-panel"><h2>{book.locked?'开放状态':'原始资料'}</h2><p>{book.locked?'平台尚未开放这份课件。可以到 Canvas 查看最新状态。':source?'从课程发布页面查看文件、作业说明或课堂出处。学校可能要求登录 jAccount。':'完整笔记和逐句课堂文字保存在个人课程归档。使用已绑定的朝花夕拾账号阅读。'}</p><div className="actions">{source&&<LinkButton external href={source}>打开 Canvas {book.id.includes('classroom-task')?'出处':'原件'} <ArrowUpRight size={15}/></LinkButton>}{!book.locked&&<LinkButton secondary={!!source} external href={archiveHref(book.id)}>打开归档阅读器 <ArrowUpRight size={15}/></LinkButton>}</div></section>}
  {topic&&<section className="reading"><Title name="相关资料"/><Row book={byId.get(book.id===noteForTopic(topic)?sourceForTopic(topic):noteForTopic(topic))}/></section>}{mapChapter&&more('#map/'+mapChapter.id,'在知识地图中查看本讲')}</article>
 }
 
@@ -126,7 +140,8 @@ function Plan({prefs,plan,setPlan,misses,openSettings}){
 function App(){
  const hash=useRoute(),isFinance=hash==='finance'||hash.startsWith('finance/'),course=isFinance?finance:software;
  const route=isFinance?(hash.slice(8)||'overview'):hash==='se/home'?'home':hash;
- useEffect(()=>{try{localStorage.setItem('noir.activeCourse',JSON.stringify(course.id));}catch{}},[course.id]);
+ useEffect(()=>{if(hash.startsWith('account'))return;try{localStorage.setItem('noir.activeCourse',JSON.stringify(course.id));}catch{}},[course.id,hash]);
+ if(hash==='account'||hash.startsWith('account/'))return <AccountPage route={hash}/>;
  return <CourseContext.Provider value={course}>{route==='home'
    ?<LandingPage course={course} onCourseChange={next=>changeCourse('#'+next.id+'/home')}/>
    :<Workspace key={course.id} hash={route}/>}</CourseContext.Provider>;
@@ -154,11 +169,11 @@ function Workspace({hash}){
  const misses=history.reduce((out,a)=>{if(!a.correct)out[a.topic]=(out[a.topic]||0)+1;return out},{});
  const found=books.filter(b=>b.label.toLowerCase().includes(needle.trim().toLowerCase())).slice(0,10);
  const toggle=id=>setSaved(s=>s.includes(id)?s.filter(x=>x!==id):[...s,id]);
-
- return <div className="app-frame"><aside className="rail"><a className="brand" href={'#'+id+'/home'} aria-label="朝花夕拾首页"><span className="brand-mark"><BookOpen size={20}/></span>朝花夕拾</a><div className="rail-semester"><span/>2026 秋季学期</div><nav aria-label="主导航">{nav.map(([key,label,I])=><a key={key} href={path(key)} aria-current={page===key?'page':undefined}><I size={17}/><span>{label}</span></a>)}</nav><div className="rail-foot"><a href={isFinance?path('library?group='+encodeURIComponent('示例笔记')):oldSite+'/#account'} target={isFinance?undefined:"_blank"} rel="noreferrer"><Bookmark size={16}/>{isFinance?'示例笔记':'个人归档'}<ArrowUpRight size={13}/></a><button onClick={openSettings}><SlidersHorizontal size={16}/>复习设置</button></div></aside>
- <main><header className="topbar"><div className="crumb"><a href={'#'+id+'/home'} aria-label="朝花夕拾首页">朝花夕拾</a><ChevronRight size={13}/><span>{name}</span></div><div className="top-actions"><CommandButton className="search-command" shortcut="mod+k" global onClick={()=>{setNeedle('');setSearch(true)}}><Search size={15}/><span>搜索资料</span></CommandButton><a className="mobile-archive" href={isFinance?path('library?group='+encodeURIComponent('示例笔记')):oldSite+'/#account'} target={isFinance?undefined:"_blank"} rel="noopener noreferrer" aria-label={isFinance?"课堂笔记":"个人归档"}><UserRound size={17}/></a><a className="showcase-login" href={oldSite+'/#login'}>登录</a>{switchCourse}</div></header>
+ if(isFinance && page==='unlock')return <main className="fv-unlock"><Unlock initial={detail}/></main>;
+ return <div className="app-frame"><aside className="rail"><a className="brand" href={'#'+id+'/home'} aria-label="朝花夕拾首页"><span className="brand-mark"><BookOpen size={20}/></span>朝花夕拾</a><div className="rail-semester"><span/>2026 秋季学期</div><nav aria-label="主导航">{nav.map(([key,label,I])=><a key={key} href={path(key)} aria-current={page===key?'page':undefined}><I size={17}/><span>{label}</span></a>)}</nav><div className="rail-foot"><AccountLink/><button onClick={openSettings}><SlidersHorizontal size={16}/>复习设置</button></div></aside>
+ <main><header className="topbar"><div className="crumb"><a href={'#'+id+'/home'} aria-label="朝花夕拾首页">朝花夕拾</a><ChevronRight size={13}/><span>{name}</span></div><div className="top-actions"><CommandButton className="search-command" shortcut="mod+k" global onClick={()=>{setNeedle('');setSearch(true)}}><Search size={15}/><span>搜索资料</span></CommandButton><AccountLink/>{switchCourse}</div></header>
  <div className="content" key={page}>{page==='library'?(detail?React.createElement(isFinance?FinanceReader:Reader,{book:byId.get(detail),saved,toggle,markRead,returnHref,returnLabel,via:new URLSearchParams(params).get("via"),first:new URLSearchParams(params).get("page"),at:new URLSearchParams(params).get("at")}):<LibraryView {...{group,setGroup,query,setQuery,layout,setLayout,saved}}/>):page==='map'?(isFinance?<FinanceMap detail={detail}/>:<KnowledgeMap initial={detail}/>):page==='practice'?<Practice history={history} record={a=>setHistory(v=>[...v,a])}/>:page==='plan'?<Plan {...{prefs,plan,setPlan,misses,openSettings}}/>:isFinance?<FinanceOverview {...{prefs,plan,openSettings,last}}/>:<Overview {...{prefs,plan,openSettings,last}}/>}</div></main>
  <Overlay open={search} onChange={setSearch} title="搜索课程资料" description="按文件名查找课件、作业和课堂笔记。"><Input autoFocus placeholder="输入关键词" aria-label="搜索关键词" value={needle} onChange={e=>setNeedle(e.target.value)}/><div className="search-results">{found.map(b=><a key={b.id} href={itemHref(b)} onClick={()=>setSearch(false)}><FileText size={15}/><span>{b.label}</span><ChevronRight size={14}/></a>)}{!found.length&&<p>没有匹配的文件。</p>}</div></Overlay>
  <Overlay open={settings} onChange={setSettings} title="复习设置" description="日期按上海时间计算，设置和学习记录保存在当前浏览器。"><form onSubmit={e=>{e.preventDefault();const fields=new FormData(e.currentTarget);setPrefs({exam:String(fields.get('exam')||''),minutes:Number(fields.get('minutes'))});setSettings(false)}}><label className="field">复习目标日<Input type="date" name="exam" defaultValue={prefs.exam||(isFinance?'':assessment.date)}/></label><div className="field">每天可用时间<ReadingSelect name="minutes" label="每天可用时间" defaultValue={String(prefs.minutes)} options={[25,50,75,100].map(x=>[x,x+' 分钟'])}/></div><Button type="submit">保存设置</Button></form></Overlay></div>
 }
-createRoot(document.getElementById('root')).render(<App/>);
+createRoot(document.getElementById('root')).render(<AccountProvider><App/></AccountProvider>);

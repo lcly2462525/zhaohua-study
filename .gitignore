@@ -1,4 +1,9 @@
-node_modules/
+node_modules
 dist/
 .DS_Store
 qa/
+.private/
+.wrangler/
+cloudflare/.private/
+output/playwright/
+.playwright-cli/

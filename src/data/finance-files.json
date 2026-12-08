@@ -1,0 +1,2437 @@
+{
+  "syllabus": {
+    "kind": "pdf",
+    "name": "课程大纲.pdf",
+    "pages": 2,
+    "object": "50d1539b73dcd245ada57ccb392fc135efa663be3ff17ba7c3390a818a79404b.pdf"
+  },
+  "syllabus-p1": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "04a4988deaae7987d0946f146b6ce412cd995cd48040308a29bfef6d6971891b.jpg"
+  },
+  "syllabus-p2": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "956b3861c25466edd9aafb3747f40852a6b4745337e4aa194ff533f95dbeb8d3.jpg"
+  },
+  "f-14216849": {
+    "kind": "html",
+    "name": "CML.html",
+    "object": "51c4f0ace014871acae070c041f4a53a81675dec42c0051d2de47b626dd0829d.bin"
+  },
+  "f-14216850": {
+    "kind": "html",
+    "name": "efficient_frontier_2assets_no_short.html",
+    "object": "ad2af28576d135b65331ecfe6d952b6d2722175632eda1c217ce60bf35f8e375.bin"
+  },
+  "f-14216852": {
+    "kind": "html",
+    "name": "exponential distribution.html",
+    "object": "d72aedd00c3c9610481809fb03bff53ec303feccb6371c918136e2311f5250e2.bin"
+  },
+  "f-13915268": {
+    "kind": "pdf",
+    "name": "intro.pdf",
+    "pages": 31,
+    "object": "bf750f5fdf6ce21a7b61c7aefc76a338b5fdd6446c57336ed52eabca0d0fb7ae.pdf"
+  },
+  "f-13915268-p1": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "f8cda084e3e02699551dada9646cade638e2067c4cd4bf68ed60203cf93a02a3.jpg"
+  },
+  "f-13915268-p2": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "f330f5180c5bc55be3a75261d9913854771adaa1e1a614bdb5e7597e41b79a65.jpg"
+  },
+  "f-13915268-p3": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "9043b4ef3c347d6e6649469f7386cd003ce3620070b48ffecbf141a7b976bb17.jpg"
+  },
+  "f-13915268-p4": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "d48a662492225b7a6d3bcdf2a1b1c4f2af1d4c2cc0c09f0d6e6f35d40418bb52.jpg"
+  },
+  "f-13915268-p5": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "90d10c1cd42ac6b631161c3c75edaa458c51360ebe40131cd949ceb3c2e926b8.jpg"
+  },
+  "f-13915268-p6": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "c746af273baf33b93395d0938a5409300ed8e64ac50b7e6f1b9003e5cc6f3c1a.jpg"
+  },
+  "f-13915268-p7": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "3529da9b27040efbddd5d09c27f511a5bb1a715341b4dcc6b3a0097e03dbbb5b.jpg"
+  },
+  "f-13915268-p8": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "ecd6fd2f8039c56c91b19207f5dfbda90a7d99abbd8a5486e0ae536098bb0056.jpg"
+  },
+  "f-13915268-p9": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "dd1f367a0611a71fedae0e9691f7410454e7aa1339cc126ee7c3f2e243fd987b.jpg"
+  },
+  "f-13915268-p10": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "98c432a7ac5cd54a74a5a318fb347e29389bdae7fa8370e83e7a26107d10d28c.jpg"
+  },
+  "f-13915268-p11": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "8b072bc28c8730a96926b002c3547c4c6e98f3548c93524f1ad4eddeef0d1230.jpg"
+  },
+  "f-13915268-p12": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "51de7b95a0969377e12173fcf02fc07bb5540c0e42da61534b87f4818310e81b.jpg"
+  },
+  "f-13915268-p13": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "3723a54137d235f42a59003fcdb5e0e70cf259a4e8f27b981f2377235c40a2a8.jpg"
+  },
+  "f-13915268-p14": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "f182f48e4d1559f38a4733ba2e7374ba9170e0265a2513e64244b6707f962162.jpg"
+  },
+  "f-13915268-p15": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "9d77796e5717f596abb4852e32192b7f89bbb8f3e076b80658d45970d6046d1a.jpg"
+  },
+  "f-13915268-p16": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "277204c54e00ab8cdb796de7d09931cedd23e1eec0b71d0c3775d4816774279a.jpg"
+  },
+  "f-13915268-p17": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "dc38a79933f60efa1c6530d707da80bfbd62331db55236a92961642388f5166f.jpg"
+  },
+  "f-13915268-p18": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "c47c166a694c0aa7ea5c3b9edd86db7d2a96699350ccaf7bbad6ca36dbf6ef50.jpg"
+  },
+  "f-13915268-p19": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "ed3a4e64aa898077c01ed232ae9075d93fbaef6cea0bf0426f9093480a452329.jpg"
+  },
+  "f-13915268-p20": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "b3d35121e34181c5082e4c67e056d5ebba2db6a48408a1d89f05ce174bf3d972.jpg"
+  },
+  "f-13915268-p21": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "25930e57dc6cea827578d0317ac26b25408df825870692b9f7e639a302fe3950.jpg"
+  },
+  "f-13915268-p22": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "d346f0d314905b86978ce1fa8c01e39e59c6808816daa71da094c40e329ce13d.jpg"
+  },
+  "f-13915268-p23": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "58d458666302ef61b8047fdd273398b9ba826461e6a73d592471bc9b29db34c3.jpg"
+  },
+  "f-13915268-p24": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "38dc7794a147ace896cfcfb0950d317fd0e570a3b7939a2f85f3115c6d067293.jpg"
+  },
+  "f-13915268-p25": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "45d3ac3efabd76882140a04a9448535f8d57555d2544a8089ae499e186d773f7.jpg"
+  },
+  "f-13915268-p26": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "90dab0f316ab77959af73fef9aaf519b4d3b9b0dc3b0c5c2afb2a05e1b688677.jpg"
+  },
+  "f-13915268-p27": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "653d7f1fd02d6fe08bd382d733193b1452bafb47ecf4bd9844fcabefe23b675d.jpg"
+  },
+  "f-13915268-p28": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "4baabe55d701166a724b6a17a96bce88fa002f9e0d4a2d93cce4dbf86935b651.jpg"
+  },
+  "f-13915268-p29": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "08de68bcba3667a7ef17d7fddaec3e9160189642124a418ff69bb832d70f9468.jpg"
+  },
+  "f-13915268-p30": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "8a52ef54e008f87ee9b826ca9a7410d44ee1aac2be56ba78506b5515341a0600.jpg"
+  },
+  "f-13915268-p31": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "6c407a400ead45efe7687591a0800a9e2915f60a5dc0f25d0f6f9f56a51cbb54.jpg"
+  },
+  "f-14216845": {
+    "kind": "html",
+    "name": "Prinsoner.html",
+    "object": "b788bf426697d17886080890461e2ece0dc6f5be1e016b3c14b43642a4db46e7.bin"
+  },
+  "f-14216838": {
+    "kind": "ipynb",
+    "name": "Utility_maximization.ipynb",
+    "object": "e50f4768adeb287568c73e836f8ef5cb3b011b9d67e2c0bc282e09d91707c6dc.json"
+  },
+  "f-14216839": {
+    "kind": "html",
+    "name": "三资产最优组合_五种算法.html",
+    "object": "18e7d6cf9b90f3257927bff02cc758fb87a852a09276edfd28cf74ad7ac54df2.bin"
+  },
+  "f-13915272": {
+    "kind": "pdf",
+    "name": "债券.pdf",
+    "pages": 45,
+    "object": "3d100e3ec7d6ef29d0a8b70bd69e346058c4ecb9d23f3f8d31cc75dca33d0950.pdf"
+  },
+  "f-13915272-p1": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "b5f1f7a90ffedeec9d9c37a69a2d179c2866c256a9943ed6d4e3f3c7e6bdc73d.jpg"
+  },
+  "f-13915272-p2": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "6b71d2e7a4d194df4089c12051c39d21a36d459a5afefe833913d96f52a8f274.jpg"
+  },
+  "f-13915272-p3": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "04491db3209a5eab2345cca1fd13e3c4af0b51b32717bc111bc180f36f64c544.jpg"
+  },
+  "f-13915272-p4": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "e3a779ba850b589b0dda391d6202d040fe5e9a2800d51aeb88eaf3b105abc70a.jpg"
+  },
+  "f-13915272-p5": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "322b5399daaa36efea1cd8d9647c90042f86eca335e0fb133d83da8f9af947ea.jpg"
+  },
+  "f-13915272-p6": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "73738d6c530de2eaaf6358b5be362c45dda4fe682dce4106b41065dbffdbbc4f.jpg"
+  },
+  "f-13915272-p7": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "dbb5e627ce115213d1d69834754ea5c32dc99b26cff45cdaf30c4e6549ed430e.jpg"
+  },
+  "f-13915272-p8": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "76ced39b36ee7412d28e6720d7c10092cc9361e95c6b3270d76df757a3d8dfe2.jpg"
+  },
+  "f-13915272-p9": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "8684f6fabe237b03e59608e7aba255dcab430cae8afa4e71b64841b351802839.jpg"
+  },
+  "f-13915272-p10": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "ce59afec79cade5f3adcdfee512d9534d7dafe6cfd2ad0745cfb726d7ed62662.jpg"
+  },
+  "f-13915272-p11": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "8df4cfa0b0277d6f8249f853937323f2328dbc09e5e37fc32af4b4a5cc6fee7e.jpg"
+  },
+  "f-13915272-p12": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "58193b193a77e85918e1c57429ad53498cc2e157cf875635e1e8feeb6763f06b.jpg"
+  },
+  "f-13915272-p13": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "7765c0902f89948dc42af67b00d19e70ab1882f8145ecb3edcbf02691ed1b8a3.jpg"
+  },
+  "f-13915272-p14": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "7046e835d5a85b6d6ea2578d149ae6c041175b4240e5e5728e9637d247bf389e.jpg"
+  },
+  "f-13915272-p15": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "e86077509e31aff68a050ad61578f1b9c75cbf0a0fbb1610bd4de6f1a01ba966.jpg"
+  },
+  "f-13915272-p16": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "cb415d6430d4d15c8b385affc68e457b5ed4f5252b96e920146577619aeddf49.jpg"
+  },
+  "f-13915272-p17": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "27ca835335977ecdc1961aa38e8dd79fe07f1da54fe646d05a8fdbdfa81f8b7b.jpg"
+  },
+  "f-13915272-p18": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "b978a78504be2e3a73f5d458170c7344c097dd401ba284c09a25788575281fae.jpg"
+  },
+  "f-13915272-p19": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "ca3623a432e43a7aeb311b115268fea79c71e683634363e2a63b5f30284dda12.jpg"
+  },
+  "f-13915272-p20": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "f540fb1e166c06114bf2127a237e8036645894bb72e55e639bccfc926b3ea826.jpg"
+  },
+  "f-13915272-p21": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "ce3960910a15205bd1779ca6d4349e496153bcf6b75547d9329c30cdad63fcb2.jpg"
+  },
+  "f-13915272-p22": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "9df6705c00da98f6bf7b15a70533873eff909300e8522f7a3fc1dd9248106f5b.jpg"
+  },
+  "f-13915272-p23": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "567aa02fe7cf1b515816458cc2ff968168bf12b71e971acb787b33d4737484bb.jpg"
+  },
+  "f-13915272-p24": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "9dc28d54681c67db4faa339ca215733ee0a63ed4892793e25cd2235051268839.jpg"
+  },
+  "f-13915272-p25": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "13eee7c867141089f8598ded925600d24b45ec1a09de00ca0953ac130db08a0f.jpg"
+  },
+  "f-13915272-p26": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "98c33c5a04cb9fb92381914673def511898bc2f4fa3f3f37e833fe05a06d730d.jpg"
+  },
+  "f-13915272-p27": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "aa0dfe66a704208ace45d1dc840ba47dc56c8f8cf04639abab909619533c54e8.jpg"
+  },
+  "f-13915272-p28": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "46d09d3d514c2b43aae1c8635f53d775139eded49b4603a1f591ac542e55a04b.jpg"
+  },
+  "f-13915272-p29": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "2a81d89399c10d1bdcd366e0ef84c2803f589fd7f5d84ddac87e173dffdc01eb.jpg"
+  },
+  "f-13915272-p30": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "a79384d580975c7e799cb581fe9ab6fa7a855ff31c65a9f8f3acace613f4c3e3.jpg"
+  },
+  "f-13915272-p31": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "1d82cd4e5e5352c67bf6492b67229d1f6ee5ed007181f25ce02f8ad351977491.jpg"
+  },
+  "f-13915272-p32": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "e701804378e14c0f0b1c6f93212af4490eb59c203e77f36b74215c44d93206ce.jpg"
+  },
+  "f-13915272-p33": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "e1328fff27ab3c5dc1ed775de59307eb2496dcd5149da71fd70ea1fb33b4974e.jpg"
+  },
+  "f-13915272-p34": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "6a20be5df904ddb223c8ea2b530d6b216932c2c68a5791f412012b7706f810fd.jpg"
+  },
+  "f-13915272-p35": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "8c70a745a8482b36597f99873ce599a32d83bed2571dc5bdea76dc3c4b6b08cb.jpg"
+  },
+  "f-13915272-p36": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "9c97cd2d1812593a4a4e8a3d8cbcbd24cb7c9bade4445cf7f4bb7c18d07482b8.jpg"
+  },
+  "f-13915272-p37": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "7365e3a0df2e06f7d308d34c974e89b2e31e4576b52368a31fc332237174bf5e.jpg"
+  },
+  "f-13915272-p38": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "eb8b794ef028de816317003dc6b1f140dd6981fed31a1359db6f16ab5a003b73.jpg"
+  },
+  "f-13915272-p39": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "370949cadb7b2736d351cb4baa4495e125864131809b8baadb58964cb678fecb.jpg"
+  },
+  "f-13915272-p40": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "31f1616030ca7d7115d43b1dfcf4bedce2def170ed10d23a551485e1cb757c83.jpg"
+  },
+  "f-13915272-p41": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "b30a22353d6bfc237eeb44dfb3cbaf36dd9832a1c28fe2ce99c9ebcf16d7423b.jpg"
+  },
+  "f-13915272-p42": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "7b76914b8ee7a9a1b8242167d452deeb660892b43ef9a58e4d8bcaa9ee9b189a.jpg"
+  },
+  "f-13915272-p43": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "f9440bea947ab787748a7affa39fdaa11c37b95b3144680f72193e41a20dd524.jpg"
+  },
+  "f-13915272-p44": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "0e8b07b73aa337dfd4c189f60623e41bc5e5ae3b4a376b07ceaa8164681f978c.jpg"
+  },
+  "f-13915272-p45": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "785026a044d19cdcb4f2533d4cd8a3e66aa35cdafa63558826620b5a52a360c9.jpg"
+  },
+  "f-13915274": {
+    "kind": "pdf",
+    "name": "利率期限结构.pdf",
+    "pages": 13,
+    "object": "5dc9c72bd2533c122c33f5602d1472fffb8c5436fa86d6f94b61db1a5c670644.pdf"
+  },
+  "f-13915274-p1": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "c63935e4e5d040fa08c4ef34667c8936bb85e5b373c776212e3fa4e32d37ccdc.jpg"
+  },
+  "f-13915274-p2": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "d7c4064296035b151ea50fe872eb07d5af4081b305d18b369e59e22009d0effe.jpg"
+  },
+  "f-13915274-p3": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "62641658d16567278fb0af0212002817e14b81279aa6ab948afd057c95f53c65.jpg"
+  },
+  "f-13915274-p4": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "f3eb7fcee26c7029cf929cc368029219fc29d1ee92f7f333838c386efd70ee54.jpg"
+  },
+  "f-13915274-p5": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "4bb2be1dfdac67be2aa7b305076eaee883978df25d03cfb5893a37b3d4bd958c.jpg"
+  },
+  "f-13915274-p6": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "473834761c96079b0481290348053f37bab617b61428cdd297d933f00b9cfa30.jpg"
+  },
+  "f-13915274-p7": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "1f64929e7eb8d26f263dd777aa9f59b16aceb94bc498db32e072386a04343a88.jpg"
+  },
+  "f-13915274-p8": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "551c50ef9698e57a2b14ada4db3bfc48debf4a4d8a0a0a414c8ee1e5a2eb072e.jpg"
+  },
+  "f-13915274-p9": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "8fa8802c0fbe4af294ea69df18027171a160a286c60204b52e91ecb5f149f34d.jpg"
+  },
+  "f-13915274-p10": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "cc150d185bf4b962b240c8de69ab1681a3eb68533ebf3d61f148e01e4e48f84d.jpg"
+  },
+  "f-13915274-p11": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "df603ee9a9f0fa71336449241d8805ef19ff9559bde66ff89b6c84256f5482a3.jpg"
+  },
+  "f-13915274-p12": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "c50e98def476fe80b4340a71186b36fb8e881bef5987c34788de2bf6b981d28a.jpg"
+  },
+  "f-13915274-p13": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "a8c3a35f392c982f76dae2117e5d9eaed3e401414fbbfce234993e59a94b6b1f.jpg"
+  },
+  "f-14032924": {
+    "kind": "pdf",
+    "name": "均值-方差投资组合理论.pdf",
+    "pages": 43,
+    "object": "8394f9dfd363c0f10b569782e3a6f8395eaddc1ec1b3fbb0035fa59ed03310fd.pdf"
+  },
+  "f-14032924-p1": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "fb8cdb2c59b6239ce6aee687aeec1acfa4543115d933b72cb3386d1357d56b8d.jpg"
+  },
+  "f-14032924-p2": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "b3046f90349c8b710f5fa44e0ba52893ab19d2dd0c7d49c5e065f2087bba13f9.jpg"
+  },
+  "f-14032924-p3": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "52425f6b9c8d611f6cbd0ad3701d046851fee91f8d56eca88aab810619357f5b.jpg"
+  },
+  "f-14032924-p4": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "5af5f4ebfacdeb6caf12715f83b26ed27987317b35ac1ee46e45941e6a34ca9f.jpg"
+  },
+  "f-14032924-p5": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "654a095e98101b6ca8c783ec7ef951a6c021cbeac4bc239939180b934bbf288f.jpg"
+  },
+  "f-14032924-p6": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "ea4dafe6c75900c71dbacb78f8a6433047c82afb909262fc52d410f181e7912a.jpg"
+  },
+  "f-14032924-p7": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "b4df4ae32ba384bf3da99a9831305848742c426560a664eabe0dc019153cc905.jpg"
+  },
+  "f-14032924-p8": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "8580c9da85f519f89691a409588526c59de1482d81e6a11a0eb4f0beec1dd0b4.jpg"
+  },
+  "f-14032924-p9": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "6254519dfee947a780e25704b8cb89c57682fe1cb18df28f526115181c30451c.jpg"
+  },
+  "f-14032924-p10": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "678de60f43e40107755bbd80c295df27dc6b6c572465467613abfc2b65aac7a3.jpg"
+  },
+  "f-14032924-p11": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "d3ce9587ddd201b0ad097b8d8761d2c992d8046b3c5f6ce64c6bca77eb653c31.jpg"
+  },
+  "f-14032924-p12": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "6fd3fdfe555253688a2f8974ba1db73007b737877deea100dbdf300c55296114.jpg"
+  },
+  "f-14032924-p13": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "4e1ae57e8f5b34e45ecfbb13dca023a1f47366b6fd77d2bdc129ca99ff463637.jpg"
+  },
+  "f-14032924-p14": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "57ce2b9d300b4e1be0794622a8baeae207f9ecf1986336616da68c45d5404fed.jpg"
+  },
+  "f-14032924-p15": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "80166119c272c9d481ec048e7ec4eef1764e57ad40e8bd2456f3395883d0705b.jpg"
+  },
+  "f-14032924-p16": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "a653946e3215ca1525860285b112a79e295a12944de4a2d836da29d826caa349.jpg"
+  },
+  "f-14032924-p17": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "d0e9b261ceeda92aff6045243d936e86a3445ab36e834fc37728c182b154e345.jpg"
+  },
+  "f-14032924-p18": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "e67010e8c88f7e0aacb5498a8c63063106572f261d32b3a10b243e0ea96f9f51.jpg"
+  },
+  "f-14032924-p19": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "fb021e033fb00771fba5c5a115681ee2e493fe9378d89613f1bb8f588dc3e2c7.jpg"
+  },
+  "f-14032924-p20": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "1c96d08762fd06160dc6a3e4aa21f7d2154566ccd3f4983ecd888f346eb34fce.jpg"
+  },
+  "f-14032924-p21": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "2491c6063e54c0f385e92b0e57ab2cb65a195a84ec821262121a0764f34d08ef.jpg"
+  },
+  "f-14032924-p22": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "281ebc3b3bc901a0b867ca9257c18b2ab4b54e77430ebc39da376b1349d61910.jpg"
+  },
+  "f-14032924-p23": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "27cb2e310bb0bbb710628c3ec3d5e2084ae1ecd6aea1300c1a494dfa725eb271.jpg"
+  },
+  "f-14032924-p24": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "b8eb64866f0ad1a5c9d2d01f460bba0425ee0c069023b818a2dfc3afb88e7583.jpg"
+  },
+  "f-14032924-p25": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "dd54ddc4c46edec9e5f19b6d58e01210b0b4d9217003c015dac0054828c8b177.jpg"
+  },
+  "f-14032924-p26": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "66a841cb0da3d1a878c160cd1ecec71072ddb655e533ae9752c37713d9762837.jpg"
+  },
+  "f-14032924-p27": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "a0cf7edca8b701826e8c2996c825ca3880f581b7fee83240106df2f2bdcea25e.jpg"
+  },
+  "f-14032924-p28": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "fb25cadd1269f70e38fb042018160b9b4c25ce132bcefb7a71a5bf39b1c339e2.jpg"
+  },
+  "f-14032924-p29": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "5a290c66c35898d084dec2ffdc18f7faeeae8436d7e49c43d24636fdb4c20dcc.jpg"
+  },
+  "f-14032924-p30": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "ce3765722676fdc32d3fade201bad56252892b39382717bfa3f59e9458c3b8cc.jpg"
+  },
+  "f-14032924-p31": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "b16a3bb7df3f639859fc30a4dd111a8474bfc17b4a8bc9052c3af868c96240fe.jpg"
+  },
+  "f-14032924-p32": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "a00e37fd27c0599a5f83bc7425fba6694f6c415e3ef89933c5d4e06cc433ee84.jpg"
+  },
+  "f-14032924-p33": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "4fe6ee39331d1174661e64fca0e88c09783adf8753585554b5d60803cf32a92b.jpg"
+  },
+  "f-14032924-p34": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "709e157d274af0aeef0486074ecfef06bd31a75d6438fd80a74e9e1cf8db04e2.jpg"
+  },
+  "f-14032924-p35": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "d23c3cfa81e3f53fed5b0f96d7afbc401af5dcd69b287a53da29eff8792d5e1c.jpg"
+  },
+  "f-14032924-p36": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "52a97834b491f06c07f7dc7016b311d62662128cd8dd4120e65ac54eb11e6587.jpg"
+  },
+  "f-14032924-p37": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "24898d663bf54f1866034cf018f68c76e852ba3c806831996e7e463c06905934.jpg"
+  },
+  "f-14032924-p38": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "e2a3ee0c288688e60f788de5a156a54ce0c325f9e8e20b146d580247371f2a17.jpg"
+  },
+  "f-14032924-p39": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "502db126c21031b9da9484824683f0a1b51782df170052b666c00e6c55194afd.jpg"
+  },
+  "f-14032924-p40": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "dcc885e8ce1b6b52c9751929f0d1e77361770dd251b6a4d0b403f0002db0da01.jpg"
+  },
+  "f-14032924-p41": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "49ad0946dafde9c32854044d3589f77d25b2d87b8a9ff2251a437a097298277e.jpg"
+  },
+  "f-14032924-p42": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "d8ebecaa3128fbf73fc357a40c5ffb0063adc55d5ad6ec0601700333cbdba897.jpg"
+  },
+  "f-14032924-p43": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "912306b454efa35ad0ceaa395583c13711d8fc81076e736c84c64fd83d1cc08e.jpg"
+  },
+  "f-14032925": {
+    "kind": "html",
+    "name": "均值方差.html",
+    "object": "1bb3240694560f6b7b91fa49aed49b2ae62e62bfe8b687aa6e02f523b5a2c81f.bin"
+  },
+  "f-14216842": {
+    "kind": "html",
+    "name": "均值方差最优化.html",
+    "object": "0115162f5a23fed52c9836f0932e25ca758925d28463a8625333c827a5049e4e.bin"
+  },
+  "f-14216847": {
+    "kind": "pdf",
+    "name": "效用优化投资决策问题.pdf",
+    "pages": 26,
+    "object": "e8f79060bf38f06fbb4b46aee449cdc5e6ff5586c94e2c41c60fe2676c167dad.pdf"
+  },
+  "f-14216847-p1": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "fb8cdb2c59b6239ce6aee687aeec1acfa4543115d933b72cb3386d1357d56b8d.jpg"
+  },
+  "f-14216847-p2": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "53123f00d46d93b382518dd933f51f534c4d8eccacd4fc0c3fb97a9d6eb9eb54.jpg"
+  },
+  "f-14216847-p3": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "6915c2c4d731185de22a86a69b50f10e6ec43ea0cba43851185eaca68bfc16eb.jpg"
+  },
+  "f-14216847-p4": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "f0f7baa28cd164f4cffa30d8919136431f65aebe718fed0790198439c3a74f40.jpg"
+  },
+  "f-14216847-p5": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "81af3559c4978d4de679d7ca3908e30c8108e4017f8959270b8e8fa608638065.jpg"
+  },
+  "f-14216847-p6": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "1c90e60a97ff13697cd6800ede6391d6ece1aaa461afe7e50ec5d6c9c0670056.jpg"
+  },
+  "f-14216847-p7": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "62eb43272b5a3a8b6e3bc720fada14dd398433b5e25d08c3952b8ebc2dc29df7.jpg"
+  },
+  "f-14216847-p8": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "fe3d3b9ac5d111e130edf254b8cbd65f43236589ab636ff99743be2fddb0fdd7.jpg"
+  },
+  "f-14216847-p9": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "534c65636935d795157ad8ffc8dadc6cbe4fb9cee1883a14f5c4cbc96ef7269b.jpg"
+  },
+  "f-14216847-p10": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "232b177005c1db87df52b80e972d8a56d84cd2d2f4752a0c6e1ecef10939cb99.jpg"
+  },
+  "f-14216847-p11": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "5bc0ab2f0af65b10c08b236b0f4c1912416c7c9d164fbfb66b1812ff8315751a.jpg"
+  },
+  "f-14216847-p12": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "109b875d3b3b158b40bf830b5034cd65d81899e9a5d8f680eb5bd1ae843d06d5.jpg"
+  },
+  "f-14216847-p13": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "1414baf00e1f5aeb62604b029890b4a53c1e7196cb1645f06f04604498fba364.jpg"
+  },
+  "f-14216847-p14": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "ea732ae2fb24ff04bbdefb0eeeac040fb705ee226e322de2b0999bb18f4cd959.jpg"
+  },
+  "f-14216847-p15": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "78fc48f82a7e02a589f048e229b2c017da43f8b3b81758d0d58a99bf585de764.jpg"
+  },
+  "f-14216847-p16": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "4821407b912dab16d31abbe1374086e80af1148c06c9b6b7d37efd7d1a0acba1.jpg"
+  },
+  "f-14216847-p17": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "6c63d647518ab7df6f1af83cf7f01f858f0824f339bbfdf0cdfd7b6138d45d98.jpg"
+  },
+  "f-14216847-p18": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "9042d4dfabb44061c06ea55c8d9bd80d60ad1eecfb551d57c0a3912421dcd3eb.jpg"
+  },
+  "f-14216847-p19": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "9014a4d7ac4686359bb5a8b6e32209140cfc187c404e3cd211551cd4c4a4a83d.jpg"
+  },
+  "f-14216847-p20": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "18853bb42e6df11b9b656d2401e91d7b0c01e1c546ab1a9d6eba5e4ee1b31b1c.jpg"
+  },
+  "f-14216847-p21": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "6123866d5ee9f9debe5a528c1a2d8ca193b114fcd52d50450c4505815476e973.jpg"
+  },
+  "f-14216847-p22": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "c02765996de3e4dc9da4811693d8827a4a89268a8495ba4045aa6f74ea534803.jpg"
+  },
+  "f-14216847-p23": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "e46dfd1d651b54cdec760a5311bf74f8a0ebe3e39033850bf36b8437b5a0a942.jpg"
+  },
+  "f-14216847-p24": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "778ef05c40f96f2e5c6d969f18166f40d6a423ea238fd34c288854a8ef8774b6.jpg"
+  },
+  "f-14216847-p25": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "e2ca7eeb867dc1075b22c6a9e87ee42179accd616ea10566e36ba739f504cfe6.jpg"
+  },
+  "f-14216847-p26": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "dee4f5f5e4e7981adbe66c27a92c9a1477150210436ed967582fdbb1fecd69aa.jpg"
+  },
+  "f-14216851": {
+    "kind": "html",
+    "name": "有效前沿.html",
+    "object": "1bb3240694560f6b7b91fa49aed49b2ae62e62bfe8b687aa6e02f523b5a2c81f.bin"
+  },
+  "f-14216843": {
+    "kind": "html",
+    "name": "正态分布与马科维茨.html",
+    "object": "5257907524fd61e659cfe6b9fff3bb5c10c27f963b5a937682284c501ac0eced.bin"
+  },
+  "f-14216844": {
+    "kind": "html",
+    "name": "相对风险厌恶RRA推导.html",
+    "object": "0aa2183b3a33df69250b7dcbe2d77f78d04756ccc0cd8c9b1a4245a794f9419e.bin"
+  },
+  "f-14216841": {
+    "kind": "html",
+    "name": "算法解释.html",
+    "object": "b6834be797512558cb85fe5e554ad8042a538610a86be34aab7b9487ffbe039a.bin"
+  },
+  "f-14216853": {
+    "kind": "pdf",
+    "name": "角斗士博弈问题.pdf",
+    "pages": 1,
+    "object": "cb37ef2e75101b86d86a888f4aa512459391805b0603ed1166ec72b6a1fefa54.pdf"
+  },
+  "f-14216853-p1": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "fcdeb2424df543076dca6052c7f5bb8af2fdf7bfef08d9eb87c3ff85e4895c0a.jpg"
+  },
+  "f-14216848": {
+    "kind": "html",
+    "name": "边界情况.html",
+    "object": "07f448b8c87af4d0ce1bcd4d8a72897e6aa025decabe2f35cb25feaa2ccbec85.bin"
+  },
+  "a-437115": {
+    "kind": "pdf",
+    "name": "mathfin_hw1-1.pdf",
+    "pages": 4,
+    "object": "39ba68a5e4d62fb3f18a85b79a9a2f11fd2a651baced44e9bd28afeecf5b2a8f.pdf"
+  },
+  "a-437115-p1": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "5549dcaf1dfb5d315bba18e441fc2cfc0d01d2222f841d98469531b04e72afc4.jpg"
+  },
+  "a-437115-p2": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "71d091a877b8b919104132f3b92a08290dbbed79d5daf77ee6b42aae411b7b9e.jpg"
+  },
+  "a-437115-p3": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "b592ce0b88cadae31057f08f7517b067090d875773c46e5b015ede3093dd57d3.jpg"
+  },
+  "a-437115-p4": {
+    "kind": "jpg",
+    "name": "page.jpg",
+    "object": "d1172bd9efd9d7efb55d54c058c6339a451cec1edf6d203e18648d915fe31946.jpg"
+  },
+  "t-141886": {
+    "kind": "text",
+    "name": "2026-09-14 第6节 · 金融机构与市场分工 · 教学摘录.txt",
+    "object": "a12bd0dbfafd009f1c6f49df1bc0dbd328ff2ff1955adb2d67407f69ef670223.txt"
+  },
+  "t-141887": {
+    "kind": "text",
+    "name": "2026-09-14 第7节 · 金融监管、风险与价格形成 · 教学摘录.txt",
+    "object": "b95a1cdf643321eccc24f2983ed74745b6ea07af43a02f4dc788bbf0d113c7db.txt"
+  },
+  "t-141888": {
+    "kind": "text",
+    "name": "2026-09-14 第8节 · 金融产品、期货期权与互换 · 教学摘录.txt",
+    "object": "2b58a3ffbddc24e6f6cd06afb4f2b098fbf7bd71854c4e66bcf6aadf12b9c3f9.txt"
+  },
+  "t-151574": {
+    "kind": "text",
+    "name": "2026-09-21 第6节 · 货币时间价值与债券 · 教学摘录.txt",
+    "object": "97b0699a4ac3abfb4941ee49b9ffe5b0592287680b56ac2af6efe3acbeae54e7.txt"
+  },
+  "t-151576": {
+    "kind": "text",
+    "name": "2026-09-21 第7节 · 票息债券与市场利率 · 教学摘录.txt",
+    "object": "e51ad1d550410a7d3334b6fbf81c4710ed1b90e638e3b0e1d080e2d6585fe0a6.txt"
+  },
+  "t-151578": {
+    "kind": "text",
+    "name": "2026-09-21 第8节 · 到期收益率、久期与凸性 · 教学摘录.txt",
+    "object": "80ad7902f244e1b484ac97032e14e21204a7fbf2b0bcc8ca89626721139bb962.txt"
+  },
+  "t-167677": {
+    "kind": "text",
+    "name": "2026-09-28 第6节 · 债券免疫与远期利率 · 教学摘录.txt",
+    "object": "13c5c4038f43316b7b2d248e80fb608cb7bc85d0876522761612cf7f9d59fc5e.txt"
+  },
+  "t-167679": {
+    "kind": "text",
+    "name": "2026-09-28 第7节 · 收益率曲线与逐步剥离 · 教学摘录.txt",
+    "object": "609159999bad93c64cc74c4d1e8968b9d11c19d5622c4daa13b1089b449d2c21.txt"
+  },
+  "t-167681": {
+    "kind": "text",
+    "name": "2026-09-28 第8节 · 资产配置与全局最小方差 · 教学摘录.txt",
+    "object": "6c1152610689d8d0d7802bbe37fa4a1ea359f26c6593a914b232f9d3c0641876.txt"
+  },
+  "t-182579": {
+    "kind": "text",
+    "name": "2026-10-12 第6节 · 两资产分散化与有效前沿 · 教学摘录.txt",
+    "object": "9350d40d546e4c9180af27ea2ac1d0d725c494e1a3a82bc6deb21a0329303e55.txt"
+  },
+  "t-182581": {
+    "kind": "text",
+    "name": "2026-10-12 第7节 · 无风险资产与最小方差权重 · 教学摘录.txt",
+    "object": "ce53454b7a63e5a6a066381b23abd82df44afd18fbd2678fefae7bb489fd599c.txt"
+  },
+  "t-182583": {
+    "kind": "text",
+    "name": "2026-10-12 第8节 · 切点组合与资本市场线 · 教学摘录.txt",
+    "object": "2450890e7f3822f0f0c973a5cc3a65aede6a71eba185e746cfab609b80861c60.txt"
+  },
+  "t-195427": {
+    "kind": "text",
+    "name": "2026-10-19 第6节 · 切点组合与交易约束 · 教学摘录.txt",
+    "object": "b3e5780a20feaa3cbbc96444ca0ed8329688b6a6c26e153f612109c2c71bddda.txt"
+  },
+  "t-195429": {
+    "kind": "text",
+    "name": "2026-10-19 第7节 · 期望效用与绝对风险厌恶 · 教学摘录.txt",
+    "object": "7d4e65fe3e2eb5560d447579f9c9a9f969824aafef27b4037730f8da6933addc.txt"
+  },
+  "t-195431": {
+    "kind": "text",
+    "name": "2026-10-19 第8节 · 相对风险厌恶与均值—方差 · 教学摘录.txt",
+    "object": "79151dfbec3237d2fd6f292d57143b982775f3737906cb9935d99b4c211a5109.txt"
+  },
+  "t-208105": {
+    "kind": "text",
+    "name": "2026-10-26 第6节 · 市场出清与 CAPM 假设 · 教学摘录.txt",
+    "object": "f0ae4e55b122a647d5c60cb2a695179812352621fda597939c4207bf4f989733.txt"
+  },
+  "t-208107": {
+    "kind": "text",
+    "name": "2026-10-26 第7节 · 市场组合、β 与套利 · 教学摘录.txt",
+    "object": "27e7596a2dd2780228c15b670797ab9a81ba296b2e8a91b4e19500522409c4ba.txt"
+  },
+  "t-208109": {
+    "kind": "text",
+    "name": "2026-10-26 第8节 · 多因子与零投资套利 · 教学摘录.txt",
+    "object": "607ca3a2c16f7fa29d6c6ff5075222263420c3273ccb17e772ceb9ecbd9b87d1.txt"
+  },
+  "t-220823": {
+    "kind": "text",
+    "name": "2026-11-02 第6节 · APT 定价 · 教学摘录.txt",
+    "object": "d02a8b78351198416fc680c028f1abe622fe8287ad88118161ec57da908eb5be.txt"
+  },
+  "t-220825": {
+    "kind": "text",
+    "name": "2026-11-02 第7节 · APT 与远期合约 · 教学摘录.txt",
+    "object": "d83242ee17f3191479172aafe7b65f321db2048b89c7ec5595368be7c93a352e.txt"
+  },
+  "t-220827": {
+    "kind": "text",
+    "name": "2026-11-02 第8节 · 无套利远期定价 · 教学摘录.txt",
+    "object": "d412c23d4c00f7181e1d60f8e2a2effae766d21814faa8d4925791fffe7687b8.txt"
+  },
+  "t-233323": {
+    "kind": "text",
+    "name": "2026-11-09 第6节 · 外汇远期与利率 · 教学摘录.txt",
+    "object": "8fb170ed23f497cbd13ac0d8a34f384833fc405a905f355dbd8da6a0a252c514.txt"
+  },
+  "t-233325": {
+    "kind": "text",
+    "name": "2026-11-09 第7节 · 含息债券远期与期货入门 · 教学摘录.txt",
+    "object": "e918122f805a1fd3c6af9ff3797ba2776235ffdde6b931be6e87b7221726c1f1.txt"
+  },
+  "t-233327": {
+    "kind": "text",
+    "name": "2026-11-09 第8节 · 期货平仓、保证金与套保 · 教学摘录.txt",
+    "object": "e8b42f2584ede962ba618ba14f397729aa8b3e05e841fddef760e4ca2af3971c.txt"
+  },
+  "t-245625": {
+    "kind": "text",
+    "name": "2026-11-16 第6节 · 期货保证金与交易所 · 教学摘录.txt",
+    "object": "2749b32ab4d18916b8acc6716fd2ad49c5e718f2abf76cd835cf555acdaca714.txt"
+  },
+  "t-245627": {
+    "kind": "text",
+    "name": "2026-11-16 第7节 · 基差与最小方差套保 · 教学摘录.txt",
+    "object": "25dc05aed5359b372d6311d7c79a1f1f68f5e2fdd264d25a567e42ea9aa65cf2.txt"
+  },
+  "t-245629": {
+    "kind": "text",
+    "name": "2026-11-16 第8节 · 利率期货与国债交割 · 教学摘录.txt",
+    "object": "aa0af4a2ef3e3d88e1d2d5acca6c365111c8cbe6e1c8622b6a0534aa7279cc1c.txt"
+  },
+  "n-01": {
+    "kind": "document",
+    "name": "09-14：课程导论与金融市场.md",
+    "object": "44484b9edc10653973e39ca01e186b5dfc8785cb12917c7e9d25e268365af41d.json"
+  },
+  "n-02": {
+    "kind": "document",
+    "name": "09-21：债券定价、收益率、久期与凸性.md",
+    "object": "529a84a13fd88275b89efcdf5620e4a76a97b4559ff2d6770ef089f649a827d3.json"
+  },
+  "n-03": {
+    "kind": "document",
+    "name": "09-28：利率期限结构与均值—方差.md",
+    "object": "298f290be7ee1bc735f343d92bb82580d8e3888d4c9d875d1f53c2141a47eb1c.json"
+  },
+  "n-2026-11-02-第6节": {
+    "kind": "lesson",
+    "name": "2026-11-02 第6节 · APT定价.md",
+    "provenance": "已验收笔记",
+    "transcript": "t-220823",
+    "slices": [
+      "06:22",
+      "18:24",
+      "30:26",
+      "42:29"
+    ],
+    "object": "40342682a9cf8b6545c4015d6073411f1dd0e8a4046e1f3de0b87c31ca13c49e.json"
+  },
+  "n-2026-11-02-第7节": {
+    "kind": "lesson",
+    "name": "2026-11-02 第7节 · APT与远期.md",
+    "provenance": "已验收笔记",
+    "transcript": "t-220825",
+    "slices": [
+      "05:43",
+      "17:45",
+      "29:47",
+      "41:47"
+    ],
+    "object": "cc155f406878a9fc987b630a556e69cb8fcf6c1fde6672f2836e10765cb7a949.json"
+  },
+  "n-2026-11-02-第8节": {
+    "kind": "lesson",
+    "name": "2026-11-02 第8节 · 远期定价.md",
+    "provenance": "已验收笔记",
+    "transcript": "t-220827",
+    "slices": [
+      "04:21",
+      "16:30",
+      "28:30",
+      "40:36"
+    ],
+    "object": "2447e20687bcf08c5aae2a21d04772b3c0dfb495940b72db7bdb76acbb164e3a.json"
+  },
+  "n-2026-11-09-第6节": {
+    "kind": "lesson",
+    "name": "2026-11-09 第6节 · 远期外汇定价与利率的时间视角.md",
+    "provenance": "已验收笔记",
+    "transcript": "t-233323",
+    "slices": [
+      "05:11",
+      "17:14",
+      "29:15",
+      "41:18"
+    ],
+    "object": "df3423c477a8751e8f96032ccf3a612dafc9752130f446e6f62eb7eb33c5a34a.json"
+  },
+  "n-2026-11-09-第7节": {
+    "kind": "lesson",
+    "name": "2026-11-09 第7节 · 含息债券远期、零息债券与期货入门.md",
+    "provenance": "已验收笔记",
+    "transcript": "t-233325",
+    "slices": [
+      "05:55",
+      "17:56",
+      "30:01",
+      "42:04"
+    ],
+    "sourceHash": "d411c52fc91ffbce51ac25274fd319990bbb5fe58e84fa836dd2215ec693d75b",
+    "segments": 980,
+    "sliceCounts": [
+      236,
+      246,
+      283,
+      215
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:55",
+        "end": "17:55",
+        "count": 236,
+        "hash": "3b372d78513b8327147dfa658b0533be05c9ae8ab08540a9535ce5aebb374cb0"
+      },
+      {
+        "start": "17:56",
+        "end": "30:01",
+        "count": 246,
+        "hash": "4e87b5bc5a7a8e186671ecc48e3d8735a4a8700b4354a71af3dbff14e117b074"
+      },
+      {
+        "start": "30:01",
+        "end": "42:03",
+        "count": 283,
+        "hash": "a7d835aa3fc4148c4969ecdd138122bca0628e0bdf0658952776e47e7605b0e0"
+      },
+      {
+        "start": "42:04",
+        "end": "50:45",
+        "count": 215,
+        "hash": "781a4a54a04adfc48dfe6c4f3215170deeb9d5d914067571048abb0eee79398d"
+      }
+    ],
+    "object": "ebff3586bf2caea22c800725af858c83513326ec350832771534ad6f91e26812.json"
+  },
+  "n-2026-11-09-第8节": {
+    "kind": "lesson",
+    "name": "2026-11-09 第8节 · 期货平仓、保证金与套期保值.md",
+    "provenance": "已验收笔记",
+    "transcript": "t-233327",
+    "slices": [
+      "00:30",
+      "12:34",
+      "24:35",
+      "36:35",
+      "48:36"
+    ],
+    "sourceHash": "3b2b89bdfa9c8bed7565a1579e12352e52d56f5968254d8b49ba2ccfb664bf87",
+    "segments": 975,
+    "sliceCounts": [
+      211,
+      271,
+      215,
+      212,
+      66
+    ],
+    "sourceSlices": [
+      {
+        "start": "00:30",
+        "end": "12:34",
+        "count": 211,
+        "hash": "e4ca8f2643589533364ff440ed372069531fc5a94ac0b1751d060de6230c9ea3"
+      },
+      {
+        "start": "12:34",
+        "end": "24:33",
+        "count": 271,
+        "hash": "6700037a9764b2fac856d3a25b9e3b49bb0c2200b7b331b836c7b958305d3003"
+      },
+      {
+        "start": "24:35",
+        "end": "36:35",
+        "count": 215,
+        "hash": "4cf63e666c35ca2e92a7894012674c3bfe6662574239f19ffb765068284e8ad4"
+      },
+      {
+        "start": "36:35",
+        "end": "48:36",
+        "count": 212,
+        "hash": "343009ff0b6aac21fe6fc183be38193ac1e77b612710a0b830da0cacbcb27aca"
+      },
+      {
+        "start": "48:36",
+        "end": "52:29",
+        "count": 66,
+        "hash": "e95dc8881b7cda749fb2aaeb013d718a8db5c3d163afa126ae3f9661f2849ab1"
+      }
+    ],
+    "object": "f1fa2be6772a1ef52a5c375fd8c374dd7cf70d0b9f2d88fc012d5e72561c0b7e.json"
+  },
+  "b-141886": {
+    "kind": "lesson",
+    "name": "2026-09-14 第6节 · 金融机构与市场分工 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-141886",
+    "slices": [
+      "00:40",
+      "12:45",
+      "24:48",
+      "36:52",
+      "48:55"
+    ],
+    "sourceHash": "36732858843a3386e4e162075d583b662537f84779dbac37f3195cdd8806dfa1",
+    "segments": 1128,
+    "sliceCounts": [
+      235,
+      288,
+      299,
+      283,
+      23
+    ],
+    "sourceSlices": [
+      {
+        "start": "00:40",
+        "end": "12:45",
+        "count": 235,
+        "hash": "a35062fe1973151ba189a99eef1279fbf06625634edee1208165ad36032337c8"
+      },
+      {
+        "start": "12:45",
+        "end": "24:47",
+        "count": 288,
+        "hash": "6fa52154a7295b775456765ac7edbbced444aeba5b14fc3714c22a41122e1b1f"
+      },
+      {
+        "start": "24:48",
+        "end": "36:52",
+        "count": 299,
+        "hash": "b7e76c12ad41cee105f33bb93fa80ce3b9d440101addccea76d3eb71b39c0d9b"
+      },
+      {
+        "start": "36:52",
+        "end": "48:53",
+        "count": 283,
+        "hash": "2c0adba0848732d0d6456ffaaa8bd8dc35253a5f6bb7fa71dc7655538f22e9a0"
+      },
+      {
+        "start": "48:55",
+        "end": "49:53",
+        "count": 23,
+        "hash": "3f43cc611d141da93763e1aac58e8abf0bddca984601900a60f38dbaaa36eeee"
+      }
+    ],
+    "object": "987611cfd60e3c9ec7ecc7b09134e67feb97f8d51a9cdd136c1c556d71914cc9.json"
+  },
+  "b-141887": {
+    "kind": "lesson",
+    "name": "2026-09-14 第7节 · 金融监管、风险与价格形成 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-141887",
+    "slices": [
+      "05:37",
+      "17:38",
+      "29:45",
+      "41:47",
+      "54:53"
+    ],
+    "sourceHash": "fa17d329edb4e99f1288a68920c8f723baf5401bad2282bb3e150ec9c4a26486",
+    "segments": 1040,
+    "sliceCounts": [
+      278,
+      277,
+      250,
+      233,
+      2
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:37",
+        "end": "17:38",
+        "count": 278,
+        "hash": "cfbcc9d845367dfe80263ad063bba3afa6b8bb179e263be034b83b50d0af8dc9"
+      },
+      {
+        "start": "17:38",
+        "end": "29:41",
+        "count": 277,
+        "hash": "ae3337e9f920b9954dfc00a81c37174a993dae0b171af40b9ca3d13b3385131d"
+      },
+      {
+        "start": "29:45",
+        "end": "41:46",
+        "count": 250,
+        "hash": "0436cfacbb230d00ca158dc872a1980b484b59be183b0d8a09d1bb0acc87e381"
+      },
+      {
+        "start": "41:47",
+        "end": "51:14",
+        "count": 233,
+        "hash": "99630b7e4938f4f784da819246c4ceb88ce561511351791cd23205e0990c5112"
+      },
+      {
+        "start": "54:53",
+        "end": "54:55",
+        "count": 2,
+        "hash": "74f4c0a728363da1edc7e7470c56d1f9fa841e1290dd183a84ce14322f689ebd"
+      }
+    ],
+    "object": "bb8e21d67c4d95f2e34333f8463a2d87c1216ca041c588362b181f3aa8951f1f.json"
+  },
+  "b-141888": {
+    "kind": "lesson",
+    "name": "2026-09-14 第8节 · 金融产品、期货期权与互换 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-141888",
+    "slices": [
+      "05:13",
+      "17:13",
+      "29:14",
+      "41:14"
+    ],
+    "sourceHash": "9f6eecc00bbf8affe2e3ddc48602f68e8d1d527f24515f5470b882177fb223a7",
+    "segments": 1108,
+    "sliceCounts": [
+      270,
+      305,
+      276,
+      257
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:13",
+        "end": "17:13",
+        "count": 270,
+        "hash": "d8d5a5a96694122d61570b4c6ad603757f3ff56ded7435aba81f7a51b3e9c0ba"
+      },
+      {
+        "start": "17:13",
+        "end": "29:14",
+        "count": 305,
+        "hash": "d674cebfecca670ad3048d27bd2dde93ea441fa067fcb55f3717db794ba4576c"
+      },
+      {
+        "start": "29:14",
+        "end": "41:14",
+        "count": 276,
+        "hash": "adf5e73d4d0b2c73de790dbb2443eab4ead5e310f29fa2a5554718a8bb6c55d5"
+      },
+      {
+        "start": "41:14",
+        "end": "51:46",
+        "count": 257,
+        "hash": "29e15c7c203e92cee95d185cf876ea6ffd4d93e64d8ce5b87e52e1c996fa6704"
+      }
+    ],
+    "object": "647f48b4a63d189b59d6146f3d6b133e2a32230ff77766b4a9bec725a11fa81c.json"
+  },
+  "b-151574": {
+    "kind": "lesson",
+    "name": "2026-09-21 第6节 · 货币时间价值与债券 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-151574",
+    "slices": [
+      "05:29",
+      "17:30",
+      "29:32",
+      "41:32"
+    ],
+    "sourceHash": "0f35755981045e80730f647ec4ee5c304793405003a7bef036470b53f54d97c3",
+    "segments": 991,
+    "sliceCounts": [
+      236,
+      281,
+      245,
+      229
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:29",
+        "end": "17:30",
+        "count": 236,
+        "hash": "c50f1d7576f84bd211fdadd0533036ab8a63ffb4984bd0e6857128ba84aadad0"
+      },
+      {
+        "start": "17:30",
+        "end": "29:32",
+        "count": 281,
+        "hash": "8b9d46963ab24e7b3b001714d85a2a69d03428cd0b5bacdbc832b9c7777b26d6"
+      },
+      {
+        "start": "29:32",
+        "end": "41:32",
+        "count": 245,
+        "hash": "c4605038acf1e2fbbd631d0495c959886096eee84a594856335d7870b58aa85d"
+      },
+      {
+        "start": "41:32",
+        "end": "51:11",
+        "count": 229,
+        "hash": "126ab01fc868d5842f90786375270ec8f98aa78223ae090f2fb3291c97a8737e"
+      }
+    ],
+    "object": "7a5ebbf2faf0e033adb1a49b4158a6f20ff4bc343cb11af8d3a375d1ef9df034.json"
+  },
+  "b-151576": {
+    "kind": "lesson",
+    "name": "2026-09-21 第7节 · 票息债券与市场利率 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-151576",
+    "slices": [
+      "05:39",
+      "17:39",
+      "29:40",
+      "41:51"
+    ],
+    "sourceHash": "95c495136a779125df9bb923795faff1e5cb48cc49399a2a8f2d64e51318928b",
+    "segments": 1018,
+    "sliceCounts": [
+      257,
+      282,
+      281,
+      198
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:39",
+        "end": "17:39",
+        "count": 257,
+        "hash": "bed54e6badfd2a15a2a688567c605d97969e9fba0ebd176efd1193405a8e37dc"
+      },
+      {
+        "start": "17:39",
+        "end": "29:40",
+        "count": 282,
+        "hash": "8b65106f617328b63eb1b92069a536269c7c212e447a0a3a02e03427780991ca"
+      },
+      {
+        "start": "29:40",
+        "end": "41:40",
+        "count": 281,
+        "hash": "940e031be50bdac903558c068c856243ab9eb7339e069523ffa4dee566bab22a"
+      },
+      {
+        "start": "41:51",
+        "end": "52:31",
+        "count": 198,
+        "hash": "10f355f7ee05f04d6535efc138345e855e1e18b184526167ec194bf170aa63d0"
+      }
+    ],
+    "object": "0caa835578073daac6673a808da9e2900f071a0a435ecd76790ec41fd3c4956a.json"
+  },
+  "b-151578": {
+    "kind": "lesson",
+    "name": "2026-09-21 第8节 · 到期收益率、久期与凸性 · 时间线样稿.md",
+    "provenance": "时间线样稿",
+    "transcript": "t-151578",
+    "slices": [
+      "06:12",
+      "18:14",
+      "30:15",
+      "42:20"
+    ],
+    "sourceHash": "592ed648af36cd3eee9daf174f8e06630a6c2108e06e4d0083446c3c719534ec",
+    "segments": 847,
+    "sliceCounts": [
+      258,
+      191,
+      233,
+      165
+    ],
+    "sourceSlices": [
+      {
+        "start": "06:12",
+        "end": "18:13",
+        "count": 258,
+        "hash": "762142ef73e178fba41a5607a219710cb4ee40098da9a02d90d5d6bff17a8a67"
+      },
+      {
+        "start": "18:14",
+        "end": "30:09",
+        "count": 191,
+        "hash": "2e03954d360e86ec3e32b430c4da749203427a9cba935f8b57a6c218528bd59b"
+      },
+      {
+        "start": "30:15",
+        "end": "42:20",
+        "count": 233,
+        "hash": "2e29835b884ddce07321e0f503e69dd4efdd2c8fe4347becbdbf3793a4c46ae6"
+      },
+      {
+        "start": "42:20",
+        "end": "50:25",
+        "count": 165,
+        "hash": "11470cf3f1756bd4522944c3186bd6cb02115a50ca44f2adf3711e2346a6c92e"
+      }
+    ],
+    "object": "92481922ac99b301a010b0cc2aa59dae2b1b32fce0cc78bd473fe79a91529be8.json"
+  },
+  "b-167677": {
+    "kind": "lesson",
+    "name": "2026-09-28 第6节 · 债券免疫与远期利率 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-167677",
+    "slices": [
+      "01:35",
+      "13:37",
+      "25:44",
+      "37:45",
+      "49:46"
+    ],
+    "sourceHash": "b08b64c6234ca96cc64bcb9d7e44fc95fd0e034ee9cdc198d52431fd066f21e7",
+    "segments": 1123,
+    "sliceCounts": [
+      233,
+      343,
+      234,
+      283,
+      30
+    ],
+    "sourceSlices": [
+      {
+        "start": "01:35",
+        "end": "13:37",
+        "count": 233,
+        "hash": "df32a48788cb48521ff7339d78b61c200c93df1f9391668b3fa424c70d20304e"
+      },
+      {
+        "start": "13:37",
+        "end": "25:38",
+        "count": 343,
+        "hash": "c0b622a1973ca6823f8f5ab0ecc454f5c8cb0c8bb0779ebbe4960691b04245d8"
+      },
+      {
+        "start": "25:44",
+        "end": "37:44",
+        "count": 234,
+        "hash": "382ba51cbffb9f1a7c2e3f93873fd670da8e6b3bb6510f5ad6a655d973b475f3"
+      },
+      {
+        "start": "37:45",
+        "end": "49:45",
+        "count": 283,
+        "hash": "71842c211d7045da654bc156873046ba3eb78e711f0d5050efb1b35530a95e95"
+      },
+      {
+        "start": "49:46",
+        "end": "51:09",
+        "count": 30,
+        "hash": "73f061f3e1bc1849ef70b9e8a1ecd03d88c02b563992a22829c485c38ee16146"
+      }
+    ],
+    "object": "e103e5a2a8077a9563b2e91095282440663a3d0844fc8801d60b99e124973c5e.json"
+  },
+  "b-167679": {
+    "kind": "lesson",
+    "name": "2026-09-28 第7节 · 收益率曲线与逐步剥离 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-167679",
+    "slices": [
+      "15:33",
+      "27:35",
+      "39:35",
+      "51:37"
+    ],
+    "sourceHash": "472b670dcb961a6c0a3a30d65e44218b90558010056a80290ebbecf8ef35625b",
+    "segments": 1015,
+    "sliceCounts": [
+      251,
+      269,
+      284,
+      211
+    ],
+    "sourceSlices": [
+      {
+        "start": "15:33",
+        "end": "27:35",
+        "count": 251,
+        "hash": "9c5b0b5a878a8cc5d854b0d0469fe41985fde7be354d13da40470dd7bd779609"
+      },
+      {
+        "start": "27:35",
+        "end": "39:35",
+        "count": 269,
+        "hash": "9c566b7e0d0fdb7c6ee31ffc5483610c302e2351214edcaea244ffbb56417ce5"
+      },
+      {
+        "start": "39:35",
+        "end": "51:37",
+        "count": 284,
+        "hash": "cc08b661f2bea1ab1fc9adcc59fb579218b7bda99492046bacc436ac2f4eb568"
+      },
+      {
+        "start": "51:37",
+        "end": "60:29",
+        "count": 211,
+        "hash": "f260e9b32fa82cd873a8f338ec3c63bbab79614d6936e81a3912a806ff1845c0"
+      }
+    ],
+    "object": "3724f690329b73463d4460a27f380f510f07c0528b64d68c103e112d8c6661ac.json"
+  },
+  "b-167681": {
+    "kind": "lesson",
+    "name": "2026-09-28 第8节 · 资产配置与全局最小方差 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-167681",
+    "slices": [
+      "07:32",
+      "19:35",
+      "31:37",
+      "43:41"
+    ],
+    "sourceHash": "d1c45498b3bfa45b9eab4255367ff27f76f93421de2901e9d6d19c4f993ae24f",
+    "segments": 1093,
+    "sliceCounts": [
+      335,
+      299,
+      280,
+      179
+    ],
+    "sourceSlices": [
+      {
+        "start": "07:32",
+        "end": "19:35",
+        "count": 335,
+        "hash": "72d39cf96120215f05d5e45008d86a453003e1eb3f65111255cff42ba6540e3e"
+      },
+      {
+        "start": "19:35",
+        "end": "31:37",
+        "count": 299,
+        "hash": "d3f59539d32eded080f1c924242266366f0fab2b2b6657534ae5465432f9c20d"
+      },
+      {
+        "start": "31:37",
+        "end": "43:41",
+        "count": 280,
+        "hash": "a60d3db3d83459d38a1668ff33b1e51cf6b42785b7fedb64fe421d1ff123f4e4"
+      },
+      {
+        "start": "43:41",
+        "end": "52:13",
+        "count": 179,
+        "hash": "e5883ac8c7ef1570819ca6ec84dac854d58e1f4c71714e21229451114f948bfa"
+      }
+    ],
+    "object": "faa2d488b34226d8732d262e22c015450ce20a2791f68025b08678527955f5d1.json"
+  },
+  "guide": {
+    "kind": "document",
+    "name": "课程总览与学习地图.md",
+    "object": "f197d3d8b46e749dafbeeb9bf0afa936e79ab69ebcd09b829c2dde4d8d399782.json"
+  },
+  "formula": {
+    "kind": "document",
+    "name": "公式速查.md",
+    "object": "4b3f3c86b7f58718a38098d77bdbfa9ed89751826887f9124e919b04c3d04916.json"
+  },
+  "lesson-182579": {
+    "kind": "lesson",
+    "name": "2026-10-12 第6节 · 两资产分散化与有效前沿 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-182579",
+    "slices": [
+      "05:46",
+      "17:48",
+      "29:52",
+      "41:53"
+    ],
+    "sourceHash": "f5db00820869c6f6dbe9de35f6f1743c6345549578a6e4f8f68d48885e582b5f",
+    "segments": 935,
+    "sliceCounts": [
+      211,
+      278,
+      269,
+      177
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:46",
+        "end": "17:46",
+        "count": 211,
+        "hash": "ef6ecc419cb68b5125cd39e741e59e1d3a75080a178685c913d487f218905f06"
+      },
+      {
+        "start": "17:48",
+        "end": "29:52",
+        "count": 278,
+        "hash": "e197aac856661569582d0985b4cb76d25a157e1b030d1c000283015a66cb4d2e"
+      },
+      {
+        "start": "29:52",
+        "end": "41:53",
+        "count": 269,
+        "hash": "a6ff74d54e8ed03b3d3c3c322df871db29cd677aa0b50bbc9b795ed8d684a744"
+      },
+      {
+        "start": "41:53",
+        "end": "49:50",
+        "count": 177,
+        "hash": "7adc402a53cd84203587daaee95f527c5a36955b4cb2e9c04b2962ccaa1a8535"
+      }
+    ],
+    "object": "ad4f4fb4bc1990d7e95f4acbb97d2d0e79e5ccf23488a437d0032f0f2084979a.json"
+  },
+  "lesson-182581": {
+    "kind": "lesson",
+    "name": "2026-10-12 第7节 · 无风险资产与最小方差权重 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-182581",
+    "slices": [
+      "05:52",
+      "17:56",
+      "29:59",
+      "42:02"
+    ],
+    "sourceHash": "2440f0fed5cf5f6d60ac4171c4932d8a24698c911a19f7c37379d40646b53dcc",
+    "segments": 994,
+    "sliceCounts": [
+      266,
+      243,
+      272,
+      213
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:52",
+        "end": "17:56",
+        "count": 266,
+        "hash": "17e62818006cd6f515e1e7e1979c36e22f5bb23064f5cdc49324dd438a7ad59a"
+      },
+      {
+        "start": "17:56",
+        "end": "29:56",
+        "count": 243,
+        "hash": "3dee906ea86860b94882710634a871997c049b676ca9ffd2542ad441e3b1002d"
+      },
+      {
+        "start": "29:59",
+        "end": "42:02",
+        "count": 272,
+        "hash": "9f482faadafada49455d4f366c07b8d42b8760a0a63c73dc840e74abe398aedb"
+      },
+      {
+        "start": "42:02",
+        "end": "50:14",
+        "count": 213,
+        "hash": "a1820d569d8cbaf421bbbf896b8c4d9c3349ca22752687eca2a7df5f8897cbe5"
+      }
+    ],
+    "object": "b1ef376fa062adb6d2f392b0d117deb9e8db3fc12451f056f3771d2df418746f.json"
+  },
+  "lesson-182583": {
+    "kind": "lesson",
+    "name": "2026-10-12 第8节 · 切点组合与资本市场线 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-182583",
+    "slices": [
+      "04:56",
+      "16:57",
+      "28:57",
+      "40:58"
+    ],
+    "sourceHash": "6d02c85489cdeafdb42a86048e71bffad521f05c1e356d9fe180254f789672f3",
+    "segments": 816,
+    "sliceCounts": [
+      228,
+      233,
+      185,
+      170
+    ],
+    "sourceSlices": [
+      {
+        "start": "04:56",
+        "end": "16:57",
+        "count": 228,
+        "hash": "98e2c996b2670a2ce579205d208d9e9db9625349ec17afffe50d0438eebbd953"
+      },
+      {
+        "start": "16:57",
+        "end": "28:57",
+        "count": 233,
+        "hash": "2beba0bb8040ec5ed2297da80cb09456082aa68b01ef621804a7dd09c301c2a5"
+      },
+      {
+        "start": "28:57",
+        "end": "40:57",
+        "count": 185,
+        "hash": "03ed48605c8e2e8855b24601da447dfa9491793af2925ca9a2d011bc9bd3531a"
+      },
+      {
+        "start": "40:58",
+        "end": "50:23",
+        "count": 170,
+        "hash": "1f992ec6ea9df56e804fb326f331365fdee382fac4124a3211d6768189aed432"
+      }
+    ],
+    "object": "a15238ca3217833f09d41d40371962f0883251ed945314e131554eae18025ada.json"
+  },
+  "lesson-195427": {
+    "kind": "lesson",
+    "name": "2026-10-19 第6节 · 切点组合与交易约束 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-195427",
+    "slices": [
+      "05:08",
+      "17:10",
+      "29:13",
+      "41:16"
+    ],
+    "sourceHash": "a57d05ea3fa6bd4d6edc0b5fd06e72b18d437dfc246a634d2661783509a34db3",
+    "segments": 914,
+    "sliceCounts": [
+      284,
+      245,
+      216,
+      169
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:08",
+        "end": "17:09",
+        "count": 284,
+        "hash": "8400781eef83363928a6cfca035d58a8f022a0d2100728410b5e7f8df83feda2"
+      },
+      {
+        "start": "17:10",
+        "end": "29:11",
+        "count": 245,
+        "hash": "8819530594ea63d42082e00c1bdea467f7452f0848a5c75fca2b6f6ddbb40dae"
+      },
+      {
+        "start": "29:13",
+        "end": "41:16",
+        "count": 216,
+        "hash": "21f3e7c7c031751a8a4c08fd2ee4a2b08ba498a3e74ca55ad9d3bc64c57ed8a1"
+      },
+      {
+        "start": "41:16",
+        "end": "49:55",
+        "count": 169,
+        "hash": "b760d3c881e140d39bfd9334e9fbb1578ad89515327c013043a4e29caffb711d"
+      }
+    ],
+    "object": "27d3a5ea671454b7b3e496333a6c9af01d1419e42f105affb2ee5d9577e8638c.json"
+  },
+  "lesson-195429": {
+    "kind": "lesson",
+    "name": "2026-10-19 第7节 · 期望效用与绝对风险厌恶 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-195429",
+    "slices": [
+      "05:23",
+      "17:24",
+      "29:36",
+      "41:38"
+    ],
+    "sourceHash": "0a89ab8a9633d053023a0d26b5de49cdfe23302f3e002cfe61a670f549de6f35",
+    "segments": 921,
+    "sliceCounts": [
+      243,
+      285,
+      230,
+      163
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:23",
+        "end": "17:24",
+        "count": 243,
+        "hash": "57de89618f230d1d37c08ecd4686dafecee5729034eb145d3ab66f1cec6a5346"
+      },
+      {
+        "start": "17:24",
+        "end": "29:36",
+        "count": 285,
+        "hash": "7411f04260696ea16a663769104f79a18dfc79d85558b480cee4db679ab423a2"
+      },
+      {
+        "start": "29:36",
+        "end": "41:25",
+        "count": 230,
+        "hash": "004800452ab8476c951ef1a84dd504d5c065baa67501bcf116b3d3628c4419e9"
+      },
+      {
+        "start": "41:38",
+        "end": "50:23",
+        "count": 163,
+        "hash": "c0d799f1b67a5918f4ce39bf1a10828cf26697ecd67dbd66e703ce4c4b6cf56e"
+      }
+    ],
+    "object": "7e70a5064afe7da6e218b815ebc44fe5441327a2b1cda67832be78c54534bf49.json"
+  },
+  "lesson-195431": {
+    "kind": "lesson",
+    "name": "2026-10-19 第8节 · 相对风险厌恶与均值—方差 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-195431",
+    "slices": [
+      "05:13",
+      "17:14",
+      "29:16",
+      "41:17"
+    ],
+    "object": "4dfc8e33236a5c78113ffe7667b8da1a29638abe6e4b4f74d12aab7133d29cfa.json",
+    "sourceHash": "d27b9963efd36f01a9faed7428cde272c562011abd0542fc4b6c752b55a9e7c7",
+    "segments": 898,
+    "sliceCounts": [
+      209,
+      263,
+      267,
+      159
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:13",
+        "end": "17:13",
+        "count": 209,
+        "hash": "dd504a92c96ccb4de9a8a2efabd5a6caaa4c774a91beb5a0f77e7e71b62dd691"
+      },
+      {
+        "start": "17:14",
+        "end": "29:16",
+        "count": 263,
+        "hash": "3203e2f490f69363d09800e06d5c70d0f9fea0ab057425c9e2f05623dba7bc43"
+      },
+      {
+        "start": "29:16",
+        "end": "41:17",
+        "count": 267,
+        "hash": "ef52c1fedcac0d97f55e89032ba98aa7b67a7a59c5ab6796107d0434277c6963"
+      },
+      {
+        "start": "41:17",
+        "end": "50:34",
+        "count": 159,
+        "hash": "279d9d5f3cc8cf7c5fb196353e13ffcbc7c6aeaf2450493278c5a5831ecfd519"
+      }
+    ]
+  },
+  "lesson-208105": {
+    "kind": "lesson",
+    "name": "2026-10-26 第6节 · 市场出清与 CAPM 假设 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-208105",
+    "slices": [
+      "04:53",
+      "16:54",
+      "28:54",
+      "40:55"
+    ],
+    "object": "5037e4c2249c25a191e30e8857fee3b3c665d5a185328152db467aa6810b59a9.json",
+    "sourceHash": "dcc66c6e6d8724b79e384d68140ea86dc8af29ba8d6ca34dd6277abbeb7909e6",
+    "segments": 1146,
+    "sliceCounts": [
+      255,
+      295,
+      300,
+      296
+    ],
+    "sourceSlices": [
+      {
+        "start": "04:53",
+        "end": "16:53",
+        "count": 255,
+        "hash": "30f697e4e19065c53eb76989b3713e7acf2ceee221b8dcf81e0f9c4f84f2470e"
+      },
+      {
+        "start": "16:54",
+        "end": "28:54",
+        "count": 295,
+        "hash": "3c37e7e161f7e81ed3421234904dcb9f10cc91f767d1a5597142fb9e7b0c9abd"
+      },
+      {
+        "start": "28:54",
+        "end": "40:55",
+        "count": 300,
+        "hash": "44b00245930f42445831c9d0b4d5c42cde5cd54cd3bfc066bd0ca39804dc9d10"
+      },
+      {
+        "start": "40:55",
+        "end": "51:36",
+        "count": 296,
+        "hash": "1b2d2a30bbbc26493581b4f9dd715b5a138f87aaa25fac7ecf57b564f15412dd"
+      }
+    ]
+  },
+  "lesson-208107": {
+    "kind": "lesson",
+    "name": "2026-10-26 第7节 · 市场组合、β 与套利 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-208107",
+    "slices": [
+      "05:51",
+      "17:55",
+      "29:55",
+      "41:55"
+    ],
+    "object": "a829980e8c90321aef796c5c0d038317b6d8b2095d96b240bc4cd0442552e529.json",
+    "sourceHash": "c5d9fea8610917ec798e5fdddc2d4d63f0d745ad08e5ee6625ba12d6ec1abdd2",
+    "segments": 792,
+    "sliceCounts": [
+      208,
+      219,
+      189,
+      176
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:51",
+        "end": "17:53",
+        "count": 208,
+        "hash": "5d4efe085182d35befb11a35ad81cf783a91592cd56b70f34073ae407fcbff15"
+      },
+      {
+        "start": "17:55",
+        "end": "29:55",
+        "count": 219,
+        "hash": "6f0c039cbc32a72b7760384b945300fdf99124c55e98d4e4c07db502c39bd63e"
+      },
+      {
+        "start": "29:55",
+        "end": "41:55",
+        "count": 189,
+        "hash": "665990041fdcaec2f69657d668078fa62aaf565504577869e229f74c018b8b5e"
+      },
+      {
+        "start": "41:55",
+        "end": "50:49",
+        "count": 176,
+        "hash": "829974560be13621ae683c74b27850e7f7fb823d95470b4a0a017041c03b2cde"
+      }
+    ]
+  },
+  "lesson-208109": {
+    "kind": "lesson",
+    "name": "2026-10-26 第8节 · 多因子与零投资套利 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-208109",
+    "slices": [
+      "05:19",
+      "17:20",
+      "29:21",
+      "41:22"
+    ],
+    "object": "39f08bd2ac66e486d50e278915abf31b564702e29e6a4ce75a58dcd2498f5b87.json",
+    "sourceHash": "d8e4468ed89c7203a753c09c7e2f67f98508cb33f38d03b250e13fb114eee961",
+    "segments": 827,
+    "sliceCounts": [
+      233,
+      199,
+      235,
+      160
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:19",
+        "end": "17:18",
+        "count": 233,
+        "hash": "f388b9ae6ad5a982e439bcea7abe0f7e7d8dfc3ab496ffff2229abb6dfbef032"
+      },
+      {
+        "start": "17:20",
+        "end": "29:20",
+        "count": 199,
+        "hash": "522cd4cfb88d5988131d90a1357c58163adcb47f1e8777c68ec97208ee57b70f"
+      },
+      {
+        "start": "29:21",
+        "end": "41:22",
+        "count": 235,
+        "hash": "b0f4f49b53b0973e565d8ef80d13fcb71a67c1f61002344123072be1c3bc8e69"
+      },
+      {
+        "start": "41:22",
+        "end": "50:23",
+        "count": 160,
+        "hash": "ebc021386ea16127bdc7e04dd1a341162234dfa277b1cb019d0c7d204c574ad1"
+      }
+    ]
+  },
+  "lesson-245625": {
+    "kind": "lesson",
+    "name": "2026-11-16 第6节 · 期货保证金与交易所 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-245625",
+    "slices": [
+      "05:15",
+      "17:19",
+      "29:25",
+      "41:33"
+    ],
+    "sourceHash": "4313a9cf46499c8eca76315af6ee8d07c85ed65e8e228ecf95105fde637994e6",
+    "segments": 485,
+    "sliceCounts": [
+      107,
+      146,
+      135,
+      97
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:15",
+        "end": "17:19",
+        "count": 107,
+        "hash": "f2b4e12abad8378fb6f0ec75a9e314300431f486116ead264694d6925a7798b7"
+      },
+      {
+        "start": "17:19",
+        "end": "29:25",
+        "count": 146,
+        "hash": "a8c9bd658644e63ef01278a4c3f411f90c22898c7fdd8db5ea242e45158ca783"
+      },
+      {
+        "start": "29:25",
+        "end": "41:26",
+        "count": 135,
+        "hash": "db11bdbae5566d4b8542d94acaf3684102055aafe09fbfa1b8d8dd721291da1a"
+      },
+      {
+        "start": "41:33",
+        "end": "49:57",
+        "count": 97,
+        "hash": "92c9d2437d0b59e6000faa421c42c76b3fc25444fc8a01e87c550c13f8cc0c5e"
+      }
+    ],
+    "object": "61d6571e7c14448d75e72bc6d5958f9381d9c7881d6444e9ecf05577a4341303.json"
+  },
+  "lesson-245627": {
+    "kind": "lesson",
+    "name": "2026-11-16 第7节 · 基差与最小方差套保 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-245627",
+    "slices": [
+      "05:38",
+      "17:40",
+      "29:43",
+      "41:49",
+      "53:50"
+    ],
+    "sourceHash": "53a727570d69377d5a90499a53aa0d1118ac52f19b6ca7beaad37ff24cf19c48",
+    "segments": 540,
+    "sliceCounts": [
+      144,
+      124,
+      136,
+      127,
+      9
+    ],
+    "sourceSlices": [
+      {
+        "start": "05:38",
+        "end": "17:34",
+        "count": 144,
+        "hash": "3559e046dc9bf8ea7e2c833d8021758259ef56beaa6667aa7a90dc681af0a3f7"
+      },
+      {
+        "start": "17:40",
+        "end": "29:43",
+        "count": 124,
+        "hash": "4a07928b6f5bd71ab4c91f3a73575068ef391a18440040bc9cf399cd4460593f"
+      },
+      {
+        "start": "29:43",
+        "end": "41:47",
+        "count": 136,
+        "hash": "181262cff60a949e004ad3f1ac83a70501b659815d2b7dfaa1d7e5c0ac2c3b59"
+      },
+      {
+        "start": "41:49",
+        "end": "53:37",
+        "count": 127,
+        "hash": "5f67961851584bfd23321707c8f64a5587af14b86b697a3a8a821862ee25f5a6"
+      },
+      {
+        "start": "53:50",
+        "end": "54:59",
+        "count": 9,
+        "hash": "ab407feaf9f80503217ffef6bc5a8cbf630949f1d6aae609fa8d4a5c28a21ee9"
+      }
+    ],
+    "object": "94cf6eb6d61d439c50f4229a94c3bf0e907234e74914477696d40cc3739e5f0d.json"
+  },
+  "lesson-245629": {
+    "kind": "lesson",
+    "name": "2026-11-16 第8节 · 利率期货与国债交割 · 时间线笔记.md",
+    "provenance": "时间线笔记",
+    "transcript": "t-245629",
+    "slices": [
+      "01:02",
+      "13:02",
+      "25:09",
+      "37:10",
+      "49:17"
+    ],
+    "sourceHash": "9192c569d36afca1acc65ba6787e79bc69263da1e83824febc50ce96bd0f53c2",
+    "segments": 555,
+    "sliceCounts": [
+      84,
+      124,
+      151,
+      143,
+      53
+    ],
+    "sourceSlices": [
+      {
+        "start": "01:02",
+        "end": "13:02",
+        "count": 84,
+        "hash": "4c4b399576bb4ee66d77f79af38c16e5f3858aa953a42696efb3894e668ee2e3"
+      },
+      {
+        "start": "13:02",
+        "end": "25:09",
+        "count": 124,
+        "hash": "7930f58d91e4299dfa63c47b70af52d4ff9c667b237490363e3172ead6c6fbf0"
+      },
+      {
+        "start": "25:09",
+        "end": "37:09",
+        "count": 151,
+        "hash": "a425f15ff5bb37b09ced19573a39e458e181d71d08c6d1fb2c47f81ad6ed5a73"
+      },
+      {
+        "start": "37:10",
+        "end": "49:15",
+        "count": 143,
+        "hash": "f7fca0d74c4c57ae2dd4cc074ee5da939bcb1ef6f9064d52905d67639c1b9605"
+      },
+      {
+        "start": "49:17",
+        "end": "54:26",
+        "count": 53,
+        "hash": "64943d8aa57fcf4adc27fd7977d467945d2c91e1414f7ffc395bbc0721084ab1"
+      }
+    ],
+    "object": "bca7d80764088772eb572004ea33542247aaee6b9ef36a9b85ef7d9abe179c8a.json"
+  },
+  "day-2026-10-12": {
+    "kind": "document",
+    "name": "10-12 · 从两资产有效前沿到无风险资产与切点组合.md",
+    "sources": {
+      "lesson-182579": "ad4f4fb4bc1990d7e95f4acbb97d2d0e79e5ccf23488a437d0032f0f2084979a.json",
+      "lesson-182581": "b1ef376fa062adb6d2f392b0d117deb9e8db3fc12451f056f3771d2df418746f.json",
+      "lesson-182583": "a15238ca3217833f09d41d40371962f0883251ed945314e131554eae18025ada.json"
+    },
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "object": "52fafc5749d4a68a125be6307e370034d95d24319b8fc9b556b4fd1772ae2346.json"
+  },
+  "day-2026-10-19": {
+    "kind": "document",
+    "name": "10-19 · 从切点组合与β到期望效用和风险厌恶.md",
+    "sources": {
+      "lesson-195427": "27d3a5ea671454b7b3e496333a6c9af01d1419e42f105affb2ee5d9577e8638c.json",
+      "lesson-195429": "7e70a5064afe7da6e218b815ebc44fe5441327a2b1cda67832be78c54534bf49.json",
+      "lesson-195431": "4dfc8e33236a5c78113ffe7667b8da1a29638abe6e4b4f74d12aab7133d29cfa.json"
+    },
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "object": "a41e12f42ee60b2995e6f4c8519ee1758f9b1e58cd811890eb058ef42f42e677.json"
+  },
+  "day-2026-10-26": {
+    "kind": "document",
+    "name": "10-26 · 从市场出清与CAPM到多因子无套利.md",
+    "sources": {
+      "lesson-208105": "5037e4c2249c25a191e30e8857fee3b3c665d5a185328152db467aa6810b59a9.json",
+      "lesson-208107": "a829980e8c90321aef796c5c0d038317b6d8b2095d96b240bc4cd0442552e529.json",
+      "lesson-208109": "39f08bd2ac66e486d50e278915abf31b564702e29e6a4ce75a58dcd2498f5b87.json"
+    },
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "object": "5b6f6634b15a02de2e29d6280d87ed8af1640d14554b4901c563bf3f455029aa.json"
+  },
+  "day-2026-11-02": {
+    "kind": "document",
+    "name": "11-02 · 多因子APT推导与远期合约的复制定价.md",
+    "sources": {
+      "n-2026-11-02-第6节": "40342682a9cf8b6545c4015d6073411f1dd0e8a4046e1f3de0b87c31ca13c49e.json",
+      "n-2026-11-02-第7节": "cc155f406878a9fc987b630a556e69cb8fcf6c1fde6672f2836e10765cb7a949.json",
+      "n-2026-11-02-第8节": "2447e20687bcf08c5aae2a21d04772b3c0dfb495940b72db7bdb76acbb164e3a.json"
+    },
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "object": "507e29ef9c9edf1bb7cbdc3aaea7bea52b776172af293c1393883da73e766262.json"
+  },
+  "day-2026-11-09": {
+    "kind": "document",
+    "name": "11-09 · 外汇远期、期限利率曲线与期货保证金.md",
+    "sources": {
+      "n-2026-11-09-第6节": "df3423c477a8751e8f96032ccf3a612dafc9752130f446e6f62eb7eb33c5a34a.json",
+      "n-2026-11-09-第7节": "ebff3586bf2caea22c800725af858c83513326ec350832771534ad6f91e26812.json",
+      "n-2026-11-09-第8节": "f1fa2be6772a1ef52a5c375fd8c374dd7cf70d0b9f2d88fc012d5e72561c0b7e.json"
+    },
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "object": "47fa7353d28bf3f6bb7fa945efa59b174dc7d37a596e5033372857660e70c5c3.json"
+  },
+  "day-2026-11-16": {
+    "kind": "document",
+    "name": "11-16 · 期货套保现金流、基差风险与利率期货交割.md",
+    "sources": {
+      "lesson-245625": "61d6571e7c14448d75e72bc6d5958f9381d9c7881d6444e9ecf05577a4341303.json",
+      "lesson-245627": "94cf6eb6d61d439c50f4229a94c3bf0e907234e74914477696d40cc3739e5f0d.json",
+      "lesson-245629": "bca7d80764088772eb572004ea33542247aaee6b9ef36a9b85ef7d9abe179c8a.json"
+    },
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "object": "ce0af74eade00abbb95eb258132f03745f784297782484f96b7f55fbf67b1cdf.json"
+  },
+  "lesson-257860": {
+    "kind": "lesson",
+    "name": "2026-11-23 第6节 · 国债期货的转换因子、交割选择权与定价，以及股指期货入门.md",
+    "provenance": "已验收笔记",
+    "validationStatus": "accepted",
+    "sourceHash": "f3e0dcc5c45f5d009e274a0edc988d630e1d5768be3c3c3551183959c091ef36",
+    "segments": 446,
+    "object": "5a2fbda6bb12c9498bf4f661a8c3896a3d58bccb2dffff7791da6d9317821d38.json"
+  },
+  "lesson-257862": {
+    "kind": "lesson",
+    "name": "2026-11-23 第7节 · 股指期货定价与套期保值，以及期权的权利义务、风险和分类.md",
+    "provenance": "字幕待补 · 末段截断",
+    "validationStatus": "pending_source",
+    "sourceHash": "4872bf2624acb8272d4fa13c5e846289eda1eb6bb14a99ccf712107248131177",
+    "segments": 444,
+    "object": "d86f0664677c71cf8f460b712b014ec73a50dc5441508aad126bc8bf3c330b4d.json"
+  },
+  "lesson-257864": {
+    "kind": "lesson",
+    "name": "2026-11-23 第8节 · 期权市场与ETF合约规则、期权价值因素及到期回报和风险截断.md",
+    "provenance": "已验收笔记",
+    "validationStatus": "accepted",
+    "sourceHash": "d798283bd330bee02ae0cb4baa4dfc393014125a9fb29a5311a90e9dd43a7e82",
+    "segments": 431,
+    "object": "8b30857b607d978c164fe20d1a23aa02ad84899f9118ade4577197c1ce068a9b.json"
+  },
+  "lesson-270455": {
+    "kind": "lesson",
+    "name": "2026-11-30 第6节 · 期权回报、组合与价格界限 · 已验收笔记.md",
+    "object": "3c6882eb9524d10c4a0fa326acc49b84e83059312f3c0315ce23e7a535d65773.json",
+    "provenance": "已验收笔记",
+    "sourceHash": "39e163d6e1b991c975495c52280bbc7d9cde295be5b3466bbf26ad20c88aa898",
+    "validationStatus": "accepted",
+    "segments": 412
+  },
+  "lesson-270457": {
+    "kind": "lesson",
+    "name": "2026-11-30 第8节 · 二叉树复制组合与风险中性定价 · 已验收笔记.md",
+    "object": "638ceb9c255bf7a94c768aaed9d1c1c04afcd7c142f5e8c071d2a866f4d6fc7c.json",
+    "provenance": "已验收笔记",
+    "sourceHash": "8c0965f38fb8e454d1ca2c68a02e74fcfa0db2ae7612d0970c6579e4d0f4967c",
+    "validationStatus": "accepted",
+    "segments": 474
+  },
+  "lesson-282168": {
+    "kind": "lesson",
+    "name": "2026-12-07 第6节 · 风险中性概率与多期二叉树 · 已验收笔记.md",
+    "object": "9ae47653f00946d3c485dca5ff0732ed16b3f592cb5dbad507f392f4c4662aed.json",
+    "provenance": "已验收笔记",
+    "sourceHash": "ee86db57658798c790e3380870d6185684d426bd6cc1ebdb8866c357eb4283a5",
+    "validationStatus": "accepted",
+    "segments": 542
+  },
+  "lesson-282170": {
+    "kind": "lesson",
+    "name": "2026-12-07 第8节 · 分红修正、二叉树校准与 Black–Scholes 公式 · 已验收笔记.md",
+    "object": "432b05a00aa907f069809d8f29d81ab0a7d695172e216d407cf1aa1b069942d4.json",
+    "provenance": "已验收笔记",
+    "sourceHash": "32f40f699ea67c33c4c24811f4855b9293bfc1a0595a544efa0e2eb98bc1db83",
+    "validationStatus": "accepted",
+    "segments": 520
+  },
+  "lesson-270456": {
+    "kind": "lesson",
+    "name": "2026-11-30 第7节 · 期权价格下界、提前行权与平价关系 · 已验收笔记.md",
+    "object": "4657a773ede850dbaf70601ad3d76cfbcd2b8dd61fc5a5ba53efe956f5ae7cb0.json",
+    "provenance": "已验收笔记",
+    "sourceHash": "dfa63fd75e51bdf45bce8643e31d9d11d7f447e703a53341d1b6780bd508be85",
+    "validationStatus": "accepted",
+    "segments": 452
+  },
+  "day-2026-11-30": {
+    "kind": "document",
+    "name": "11-30 · 从期权价格边界到二叉树风险中性定价.md",
+    "sources": {
+      "lesson-270455": "3c6882eb9524d10c4a0fa326acc49b84e83059312f3c0315ce23e7a535d65773.json",
+      "lesson-270456": "4657a773ede850dbaf70601ad3d76cfbcd2b8dd61fc5a5ba53efe956f5ae7cb0.json",
+      "lesson-270457": "638ceb9c255bf7a94c768aaed9d1c1c04afcd7c142f5e8c071d2a866f4d6fc7c.json"
+    },
+    "model": "gpt-6.1-sol",
+    "reasoningEffort": "medium",
+    "object": "871615fcd27916eef475d6a8e6e98b12d6fc8fdff652acfaa7299fb8823d5103.json"
+  }
+}

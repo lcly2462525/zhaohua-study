@@ -38,9 +38,9 @@ export const topicById=new Map(atlas.flatMap(unit=>unit.points.map(point=>[point
 const furtherReading={
  markets:['t-141887','n-01'],discount:['n-02','a-437115'],duration:['n-02','a-437115'],curve:['n-03'],
  decision:['f-14216852','f-14216853','t-182579'],variance:['f-14032924','f-14216851','n-03'],
- frontier:['f-14216842','f-14216839','f-14216841','n-04'],tangency:['f-14216848','n-04'],
- utility:['f-14216843','f-14216844','f-14216838','n-04'],
- beta:['n-04','a-437115'],apt:['n-2026-11-02-第6节','a-437115'],
+ frontier:['f-14216842','f-14216839','f-14216841','lesson-182579'],tangency:['f-14216848','lesson-182583'],
+ utility:['f-14216843','f-14216844','f-14216838','lesson-195429'],
+ beta:['lesson-208107','a-437115'],apt:['n-2026-11-02-第6节','a-437115'],
  forward:['t-220825','n-2026-11-02-第8节'],currency:['t-233325','n-2026-11-09-第6节','n-2026-11-09-第7节'],
  futures:['n-2026-11-09-第8节','t-245625']
 };

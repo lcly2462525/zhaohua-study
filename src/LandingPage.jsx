@@ -3,7 +3,7 @@ import { ArrowRight, BookOpen, Library, ListChecks, Network } from 'lucide-react
 import { Tabs, TabsList, TabsTrigger } from './components/ui/tabs';
 import { Button } from './components/ui/button';
 import CourseSwitch from './CourseSwitch';
-import {oldSite} from './data/study';
+import {AccountLink} from './account';
 import { slideThemes } from './data/knowledge-map';
 import './cover.css';
 
@@ -12,7 +12,7 @@ function coverChapters(course) {
  return [
   {
     id: 'overview', label: '课程总览', title: '朝花夕拾', lead: '把知识留住。',
-    description: isFinance ? '翻开学期导图与六篇示例笔记。' : '翻开课件、笔记与课堂文字。',
+    description: '翻开课件、笔记与课堂文字。',
     action: '进入课程', count: course.books.length + ' 份资料', icon: Library,
     image: 'assets/cover-magnolia.jpg',
     webp: 'assets/cover-magnolia-dusk-864.webp 864w, assets/cover-magnolia-dusk.webp 1536w'
@@ -53,7 +53,7 @@ export default function LandingPage({course,onCourseChange}) {
   return <main className="night-cover">
     <header className="cover-header">
       <div className="cover-imprint"><BookOpen aria-hidden="true" strokeWidth={1.45}/><span>朝花夕拾</span><i aria-hidden="true"/><small>夜读</small></div>
-      <div className="showcase-actions"><a href={oldSite+'/#login'}>账号登录</a><CourseSwitch course={course} onChange={onCourseChange}/></div>
+      <div className="cover-account-actions"><AccountLink/><CourseSwitch course={course} onChange={onCourseChange}/></div>
     </header>
     <Tabs className="cover-tabs" value={selected} onValueChange={setSelected}>
       <footer className="cover-footer">

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sample-overview",
+    "label": "数理金融 · 学期概览（公开示例）",
+    "category": "示例笔记",
+    "summary": "2026 秋季学期 · MATH4703"
+  },
+  {
+    "id": "sample-cash",
+    "label": "一张债券的两笔现金流",
+    "category": "示例笔记",
+    "summary": "现金流折现 · 原创算例"
+  },
+  {
+    "id": "sample-portfolio",
+    "label": "两项资产怎样分散风险",
+    "category": "示例笔记",
+    "summary": "均值与方差 · 原创算例"
+  },
+  {
+    "id": "sample-pricing",
+    "label": "用市场风险解释要求收益",
+    "category": "示例笔记",
+    "summary": "市场风险与 β · 原创算例"
+  },
+  {
+    "id": "sample-forwards",
+    "label": "远期报价为什么包含融资成本",
+    "category": "示例笔记",
+    "summary": "无套利与复制 · 原创算例"
+  },
+  {
+    "id": "sample-options",
+    "label": "看涨期权的支付与净损益",
+    "category": "示例笔记",
+    "summary": "到期支付 · 原创算例"
+  },
+  {
+    "id": "sample-risk",
+    "label": "保护性看跌怎样托住组合价值",
+    "category": "示例笔记",
+    "summary": "保护性看跌 · 原创算例"
+  }
+]
