@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "夜读 · Canvas 选课件",
+  "version": "1.0.0",
+  "description": "在交大 Canvas 的文件页选择资料，确认后发送到本浏览器中的夜读。无需绑定校园账号。",
+  "minimum_chrome_version": "106",
+  "background": {"service_worker": "bridge.js"},
+  "content_scripts": [
+    {"matches": ["https://oc.sjtu.edu.cn/courses/*/files*"], "js": ["canvas.js"]},
+    {"matches": ["https://lcly2462525.github.io/zhaohua-study/*"], "js": ["receive.js"]}
+  ]
+}

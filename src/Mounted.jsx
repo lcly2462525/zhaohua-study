@@ -8,6 +8,7 @@ import { sourceName } from './lib/index-course';
 import { librarySuffix, readLibraryFilters } from './lib/library-filters';
 import { MountedStudy } from './MountedStudy';
 import { CourseList, DemoImport, ImportCourse, prepareCourse } from './ImportCourse';
+import CanvasImport from './CanvasImport';
 import Reader from './MountedReader';
 import './mount.css';
 
@@ -82,8 +83,11 @@ export default function Mounted({ hash, LibraryView }) {
     [pending, setPending] = useState(false),
     [error, setError] = useState('');
   const [draft, setDraft] = useState(null);
+  const [notice, setNotice] = useState('');
   const [path, params = ''] = hash.split('?'),
     [, id, detail] = path.split('/');
+  const receive = new URLSearchParams(params).get('receive');
+  const importing = !id && (hash === 'mount?canvas=1' || receive !== null);
   const course = list?.find((c) => c.id === id);
   const current = useRef(hash);
   current.current = hash;
@@ -99,7 +103,8 @@ export default function Mounted({ hash, LibraryView }) {
     setError('');
     setDraft(hash === 'mount?demo=1' ? 'demo' : null);
   }, [hash]);
-  function preview(next) {
+  function preview(next, message = '') {
+    setNotice(message);
     setError('');
     setDraft(next);
     window.scrollTo(0, 0);
@@ -141,7 +146,7 @@ export default function Mounted({ hash, LibraryView }) {
     await save(item);
     if (current.current !== hash) return;
     preview(null);
-    if (hash === 'mount?demo=1') location.replace('#mount/' + item.id);
+    if (importing || hash === 'mount?demo=1') location.replace('#mount/' + item.id);
     else location.hash = 'mount/' + item.id;
   }
   async function remove() {
@@ -163,7 +168,7 @@ export default function Mounted({ hash, LibraryView }) {
   );
   const edit = () => start(course?.disconnected ? 'demo' : 'edit');
   function cancel() {
-    if (hash === 'mount?demo=1') location.replace('#mount');
+    if (importing || hash === 'mount?demo=1') location.replace('#mount');
     preview(null);
   }
   async function disconnect() {
@@ -182,14 +187,15 @@ export default function Mounted({ hash, LibraryView }) {
             取消并返回
           </button>
         ) : (
-          <a className="more" href={id ? '#mount' : '#home'}>
+          <a className="more" href={id || importing ? '#mount' : '#home'}>
             <ArrowLeft size={16} />
-            {id ? '我的课程' : '首页'}
+            {id || importing ? '我的课程' : '首页'}
           </a>
         )}
         <AccountLink />
       </header>
       {error && <p role="alert">{error}</p>}
+      {draft && notice && <p role="status">{notice}</p>}
       {pending && <p role="status">正在读取目录，原件仍在原处…</p>}
       {!list ? null : draft === 'demo' ? (
         <DemoImport list={list} onPreview={preview} onCancel={cancel} />
@@ -201,6 +207,8 @@ export default function Mounted({ hash, LibraryView }) {
           onSave={finish}
           token={session?.token}
         />
+      ) : importing ? (
+        <CanvasImport key={hash} ticket={receive} list={list} onPreview={preview} />
       ) : id && !course ? (
         <p>
           当前身份下找不到这门课。

@@ -60,6 +60,9 @@ export default function Reader({ course, book, back, cache, page, quote, backLab
         if (controller.signal.aborted) return;
         url = URL.createObjectURL(value);
         setResult({ url });
+      } else if (value.needsPdf && book.file) {
+        url = URL.createObjectURL(book.file.slice(0, book.file.size, 'application/octet-stream'));
+        setResult({ ...value, original: url });
       } else setResult(value);
     }
     load().catch((e) => {
@@ -123,7 +126,14 @@ export default function Reader({ course, book, back, cache, page, quote, backLab
       ) : result.needsPdf ? (
         <section className="mount-options">
           <h2>这份文件尚无原排版预览</h2>
-          <p>可在 Canvas 打开原件，或选择本机导出的 PDF 在这里阅读。文件不会上传。</p>
+          {result.original ? (
+            <a className="school-source" href={result.original} download={book.file.name}>
+              下载 {book.format.toUpperCase()} 原件
+            </a>
+          ) : (
+            <p>可在 Canvas 打开原件。</p>
+          )}
+          <p>也可以将原件导出为 PDF 后在这里预览。文件不会上传。</p>
           <CompanionPDF />
         </section>
       ) : book.format === 'md' && content && content.length < 600000 ? (

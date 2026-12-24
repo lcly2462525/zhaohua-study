@@ -2,7 +2,15 @@ import { extractStudy } from './extract-study.js';
 import { canvas, describe, limit, localFile, sourceFile } from './mounts.js';
 
 export const sourceName = (c) =>
-  c.demo ? '模拟校园' : c.root ? '本机文件夹' : c.source ? 'Canvas' : '手动创建';
+  c.demo
+    ? '模拟校园'
+    : c.root
+      ? '本机文件夹'
+      : c.source
+        ? 'Canvas'
+        : c.canvasWebId
+          ? 'Canvas 文件'
+          : '手动创建';
 export const canIndex = (b) => !b.locked && !(b.size > limit) && ['pdf', 'md', 'txt'].includes(b.format);
 export const defaultOrder = (a, b) => Number(b.category === '课程大纲') - Number(a.category === '课程大纲');
 export const categoriesOf = (books) => [...new Set(books.map((b) => b.category))];
@@ -20,7 +28,11 @@ export function webLink(raw) {
 
 export async function readSource(course, book, token, signal) {
   if (book.locked || book.size > limit) throw Error('当前资料无法读取。');
-  if (book.file) return book.format === 'pdf' ? book.file : { content: await book.file.text() };
+  if (book.file) {
+    if (['docx', 'pptx'].includes(book.format)) return { needsPdf: true };
+    if (book.format === 'pdf') return book.file.slice(0, book.file.size, 'application/pdf');
+    return { content: await book.file.text() };
+  }
   if (typeof book.content === 'string') return { content: book.content };
   if (course.root) return localFile(course.root, book);
   if (course.source) return canvas(token, course.source + '/' + book.id, signal);
@@ -47,8 +59,8 @@ export async function copyFiles(existing, files) {
   let duplicates = 0;
   for (const file of files) {
     const format = file.name.split('.').pop().toLowerCase();
-    if (!['pdf', 'md', 'txt'].includes(format) || !file.size || file.size > limit)
-      throw Error(file.name + ' 无法导入。请选非空的 PDF、Markdown 或 TXT，每份不超过 25 MB。');
+    if (!['pdf', 'md', 'txt', 'docx', 'pptx'].includes(format) || !file.size || file.size > limit)
+      throw Error(file.name + ' 无法导入。请选非空的 PDF、Markdown、TXT、DOCX 或 PPTX，每份不超过 25 MB。');
     const hash = await digest(await file.arrayBuffer());
     if (known.has(hash)) {
       duplicates++;
@@ -63,6 +75,7 @@ export async function copyFiles(existing, files) {
         id: 'copy-' + hash,
         label,
         file,
+        sourcePath: file.sourcePath || file.name,
         format,
         size: file.size,
         digest: hash,

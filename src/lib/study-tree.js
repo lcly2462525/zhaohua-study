@@ -3,7 +3,7 @@ import { limit, readable } from './mounts.js';
 export function studyTree(books) {
   const branches = new Map();
   for (const book of books) {
-    const folder = String(book.id).split('/').slice(0, -1).join(' / ');
+    const folder = String(book.sourcePath || book.id).split('/').slice(0, -1).join(' / ');
     const topic = folder || book.category;
     if (!branches.has(topic)) branches.set(topic, []);
     branches.get(topic).push(book);

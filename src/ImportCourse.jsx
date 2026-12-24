@@ -79,6 +79,14 @@ export function CourseList({ list, onImport, session, library }) {
       <section className="mount-options">
         <h2>添加课程</h2>
         <p>课程与学习记录保存在此浏览器，访客与登录账号各自独立。清除站点数据会移除本机记录。</p>
+        <SourceOption
+          icon={School}
+          title="从 Canvas 导入"
+          hint="在交大 Canvas 勾选课件，或导入下载的 ZIP。无需绑定校园账号"
+          onClick={() => {
+            location.hash = 'mount?canvas=1';
+          }}
+        />
         {window.showDirectoryPicker && (
           <SourceOption
             icon={FolderOpen}
@@ -90,13 +98,13 @@ export function CourseList({ list, onImport, session, library }) {
         <SourceOption
           icon={NotebookPen}
           title="手动创建课程"
-          hint="选取 PDF、Markdown、TXT，或直接添加笔记和链接"
+          hint="选择文件、ZIP，或直接添加笔记和链接"
           onClick={() => onImport('manual')}
         />
         {localCanvas && library && (
           <SourceOption
             icon={School}
-            title={busy ? '正在查询…' : '从 Canvas 选择课程'}
+            title={busy ? '正在查询…' : '本机直连 Canvas'}
             hint="使用本机已有的只读授权，先获取文件目录"
             disabled={busy}
             onClick={chooseCanvas}
@@ -119,7 +127,7 @@ export function CourseList({ list, onImport, session, library }) {
         />
         {localCanvas && !library && (
           <p>
-            本机 Canvas 导入仅向已配置的书库所有者开放。
+            本机直连仅向书库所有者开放，访客可使用上方「从 Canvas 导入」。
             {!session && (
               <a className="more" href="#account/login">
                 登录夜读 →
@@ -127,9 +135,7 @@ export function CourseList({ list, onImport, session, library }) {
             )}
           </p>
         )}
-        {!window.showDirectoryPicker && (
-          <p>当前浏览器可手动添加文件。关联文件夹请用桌面 Chrome 或 Edge。</p>
-        )}
+        {!window.showDirectoryPicker && <p>当前浏览器可手动添加文件。关联文件夹请用桌面 Chrome 或 Edge。</p>}
       </section>
     </>
   );
@@ -165,10 +171,16 @@ function ManualSources({ course, update, working, run, workingDraft }) {
   }, [note, url, workingDraft]);
   const [message, setMessage] = useState('');
   async function add(files) {
-    const { books, duplicates } = await copyFiles(course.books, files);
+    const { files: expanded, skipped } = await (await import('./lib/zip-import')).unpackFiles(files);
+    const { books, duplicates } = await copyFiles(course.books, expanded);
     update(books);
     setMessage(
-      '新增 ' + (books.length - course.books.length) + ' 份，跳过 ' + duplicates + ' 份重复文件。',
+      '新增 ' +
+        (books.length - course.books.length) +
+        ' 份，跳过 ' +
+        duplicates +
+        ' 份重复文件。' +
+        (skipped ? '另有 ' + skipped + ' 份格式或大小不支持。' : ''),
     );
   }
   function append() {
@@ -193,7 +205,7 @@ function ManualSources({ course, update, working, run, workingDraft }) {
         <input
           type="file"
           multiple
-          accept=".txt,.md,.pdf"
+          accept=".txt,.md,.pdf,.docx,.pptx,.zip"
           disabled={working}
           onChange={(e) => {
             const files = [...e.target.files];
@@ -202,7 +214,7 @@ function ManualSources({ course, update, working, run, workingDraft }) {
           }}
         />
       </label>
-      <small>每份最多 25 MB。内容相同的文件会跳过，同名新版单独保存。</small>
+      <small>支持 ZIP、PDF、MD、TXT 和 DOCX、PPTX 原件。单份 25 MB，每批 100 MB。重复内容自动跳过。</small>
       {message && <p role="status">{message}</p>}
       <details>
         <summary>写笔记或收录链接</summary>
@@ -379,12 +391,15 @@ export function ImportCourse({ draft, previous, onSave, onCancel, token }) {
                         {b.locked
                           ? '待开放'
                           : !canIndex(b)
-                            ? '仅收录目录'
+                            ? b.file
+                              ? b.format.toUpperCase() + ' · 可下载原件'
+                              : '仅收录目录'
                             : b.index
                               ? '已分析'
                               : b.format.toUpperCase()}
                         {changes.has(b.id) ? ' · 有变化' : previous && !priorIds.has(b.id) ? ' · 新增' : ''}
-                        {String(b.id).includes('/') ? ' · ' + b.id.slice(0, b.id.lastIndexOf('/')) : ''}
+                        {String(b.sourcePath || b.id).includes('/') &&
+                          ' · ' + (b.sourcePath || b.id).split('/').slice(0, -1).join(' / ')}
                       </small>
                     </span>
                   </label>
