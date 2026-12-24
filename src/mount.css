@@ -559,3 +559,68 @@
 .canvas-batch .reading-select span {
   white-space: normal;
 }
+
+.night-folder {
+  position: relative;
+  margin: 6px 0;
+  cursor: pointer;
+}
+.night-folder input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  cursor: pointer;
+  opacity: 0;
+}
+.night-folder:focus-within {
+  outline: 1px solid var(--mount-accent);
+}
+.transcript-picker {
+  min-width: 0;
+}
+.transcript-days {
+  max-height: 46vh;
+  overflow: auto;
+  border-block: 1px solid var(--line);
+}
+.transcript-days header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 8px;
+  position: sticky;
+  top: 0;
+  background: #191d1a;
+  z-index: 1;
+}
+.transcript-days strong {
+  font-size: 14px;
+  font-weight: 500;
+  color: #dbe5db;
+  font-variant-numeric: tabular-nums;
+}
+.transcript-days button {
+  font-size: 13px;
+  color: var(--mount-accent);
+}
+.transcript-days label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  padding: 10px 8px;
+  font-size: 14px;
+}
+.transcript-days label:hover {
+  background: #1b201e;
+}
+.transcript-days input {
+  width: 16px;
+  height: 16px;
+  accent-color: #b6cfba;
+  flex-shrink: 0;
+}
+.transcript-days small {
+  display: block;
+  font-variant-numeric: tabular-nums;
+}

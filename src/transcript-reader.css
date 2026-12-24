@@ -1,0 +1,124 @@
+.timeline-reader {
+  max-width: 52rem;
+  margin: 24px auto;
+  line-height: 1.85;
+  font-variant-numeric: tabular-nums;
+}
+.timeline-tools {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--page, #111213);
+  padding: 12px 0;
+  border-block: 1px solid var(--line, #333);
+}
+.timeline-search,
+.timeline-seek,
+.timeline-page,
+.timeline-search label,
+.timeline-seek nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.timeline-reader button,
+.timeline-search span,
+.timeline-page {
+  white-space: nowrap;
+  color: #afb8b0;
+  font-size: 13px;
+}
+.timeline-reader button {
+  padding: 6px 9px;
+  border-radius: 7px;
+}
+.timeline-reader button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.timeline-reader button:hover:not(:disabled),
+.timeline-reader button[aria-current],
+.timeline-reader button[aria-pressed='true'] {
+  color: #e2eee1;
+  background: #29322b;
+}
+.timeline-search label {
+  flex: 1;
+  background: #1b1e1c;
+  border-radius: 9px;
+  padding: 6px 10px;
+  color: #abbaac;
+}
+.timeline-search input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  background: transparent;
+  color: #edf0ea;
+}
+.timeline-seek {
+  margin-top: 8px;
+}
+.timeline-seek nav {
+  padding-left: 8px;
+  border-left: 1px solid var(--line);
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.timeline-page {
+  justify-content: space-between;
+  padding: 10px 0;
+}
+.timeline-reader ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.timeline-reader li {
+  display: grid;
+  grid-template-columns: 5.4em 1fr;
+  gap: 8px;
+  padding: 9px 10px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.timeline-reader li[aria-current] {
+  background: #212820;
+}
+.timeline-reader li > span {
+  font-size: 13px;
+  color: #9eb19e;
+  padding-top: 3px;
+}
+.timeline-reader li > div {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.timeline-reader mark {
+  background: #56492d;
+  color: #fff1bf;
+  border-radius: 2px;
+}
+@media (max-width: 540px) {
+  .timeline-search,
+  .timeline-seek,
+  .timeline-seek nav {
+    gap: 2px;
+  }
+  .timeline-reader button {
+    padding: 7px 6px;
+  }
+  .timeline-reader li {
+    grid-template-columns: 4.1em 1fr;
+    padding: 8px 4px;
+    font-size: 15px;
+  }
+  .timeline-reader li > span {
+    font-size: 12px;
+  }
+  .timeline-search input {
+    font-size: 16px;
+  }
+}

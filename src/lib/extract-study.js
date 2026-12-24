@@ -20,6 +20,8 @@ function linesOf(text) {
     }
     if (fence) return [];
     const line = raw
+      // Keep recording clocks in the source, not in the concept titles.
+      .replace(/^\s*\[(?:\d{2}:)?\d{2}:[0-5]\d\]\s*/, '')
       .replace(/!?\[([^\]]*)\]\([^)]+\)/g, '$1')
       .replace(/^\s*(?:>\s*|[-*+•●▪]\s+)+/, '')
       .replace(/\*\*|`/g, '')

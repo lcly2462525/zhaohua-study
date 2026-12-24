@@ -6,11 +6,11 @@ chrome.runtime.onMessage.addListener((msg, sender, reply) => {
   if (!sender.tab || sender.frameId !== 0 || sender.id !== chrome.runtime.id) return;
   if (!sender.url) return;
   const source = new URL(sender.url);
-  if (
-    msg.kind === 'open' &&
-    source.origin === 'https://oc.sjtu.edu.cn' &&
-    /^\/courses\/\d+\/files(?:\/|$)/.test(source.pathname)
-  ) {
+  const files =
+    source.origin === 'https://oc.sjtu.edu.cn' && /^\/courses\/\d+\/files(?:\/|$)/.test(source.pathname);
+  const captions =
+    source.origin === 'https://v.sjtu.edu.cn' && source.pathname === '/jy-application-resourcemanage-ui/';
+  if (msg.kind === 'open' && (files || captions)) {
     const ticket = crypto.randomUUID();
     chrome.tabs
       .create({ url: home + '#mount?receive=' + ticket })

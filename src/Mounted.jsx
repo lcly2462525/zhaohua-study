@@ -87,7 +87,7 @@ export default function Mounted({ hash, LibraryView }) {
   const [path, params = ''] = hash.split('?'),
     [, id, detail] = path.split('/');
   const receive = new URLSearchParams(params).get('receive');
-  const importing = !id && (hash === 'mount?canvas=1' || receive !== null);
+  const importing = !id && (hash === 'mount?canvas=1' || hash === 'mount?captions=1' || receive !== null);
   const course = list?.find((c) => c.id === id);
   const current = useRef(hash);
   current.current = hash;
@@ -208,7 +208,13 @@ export default function Mounted({ hash, LibraryView }) {
           token={session?.token}
         />
       ) : importing ? (
-        <CanvasImport key={hash} ticket={receive} list={list} onPreview={preview} />
+        <CanvasImport
+          key={hash}
+          lectures={hash === 'mount?captions=1'}
+          ticket={receive}
+          list={list}
+          onPreview={preview}
+        />
       ) : id && !course ? (
         <p>
           当前身份下找不到这门课。

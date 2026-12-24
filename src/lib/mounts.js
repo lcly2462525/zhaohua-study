@@ -17,7 +17,7 @@ export function describe(file) {
           ? '作业与练习'
           : /笔记|note/i.test(label)
             ? '课堂笔记'
-            : /字幕|转录|transcript/i.test(label)
+            : /字幕|转录|课堂文字|transcript|^\d{4}-\d\d-\d\d_.+第\d+节\.txt$/i.test(label)
               ? '课堂文字'
               : '课件';
   return { ...file, category };

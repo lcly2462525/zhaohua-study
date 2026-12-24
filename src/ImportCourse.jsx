@@ -1,5 +1,13 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { BookOpen, ChevronRight, FolderOpen, GraduationCap, NotebookPen, School } from 'lucide-react';
+import {
+  BookOpen,
+  ChevronRight,
+  FolderOpen,
+  GraduationCap,
+  NotebookPen,
+  School,
+  MessagesSquare,
+} from 'lucide-react';
 import { Button } from './components/ui/button';
 import ReadingSelect from './components/ui/reading-select';
 import { canvas, describe, localCanvas, scan } from './lib/mounts';
@@ -85,6 +93,14 @@ export function CourseList({ list, onImport, session, library }) {
           hint="在交大 Canvas 勾选课件，或导入下载的 ZIP。无需绑定校园账号"
           onClick={() => {
             location.hash = 'mount?canvas=1';
+          }}
+        />
+        <SourceOption
+          icon={MessagesSquare}
+          title="导入课堂文字"
+          hint="从课堂实录收录语音文字，或按日期选择 Course Buddy 的整学期归档"
+          onClick={() => {
+            location.hash = 'mount?captions=1';
           }}
         />
         {window.showDirectoryPicker && (

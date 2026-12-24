@@ -22,7 +22,6 @@
     open = ui.querySelector('#open');
   const [close, send] = ui.querySelectorAll('footer button');
   let selection = [],
-    transfer,
     working = false;
   function scan() {
     const found = new Map();
@@ -78,7 +77,7 @@
     panel.hidden = true;
   };
   document.addEventListener('change', () => {
-    if (!panel.hidden && !working && !transfer) show();
+    if (!panel.hidden && !working) show();
   });
   async function download({ name, url }, remaining) {
     const response = await fetch(url, {
@@ -124,7 +123,6 @@
     return { name, file };
   }
   function clear(note) {
-    transfer = null;
     working = false;
     send.disabled = false;
     open.disabled = false;
@@ -162,50 +160,15 @@
               '"]',
           )
           ?.innerText?.trim() || 'Canvas 课程 ' + course;
-      const key = crypto.randomUUID();
-      transfer = {
-        title: title.replace(/^.*?-\([0-9-]+\)-[A-Za-z]+[0-9A-Za-z]*-\d+-/, '') || title,
-        key,
-        files,
-      };
       status.textContent = '正在打开夜读，请保留此页。';
-      if (!(await chrome.runtime.sendMessage({ kind: 'open', key }))?.ok) throw Error();
-      setTimeout(() => {
-        if (transfer?.key === key) clear('传输已过期，请重新选择。');
-      }, 90000);
+      await sendToNight(
+        { course, title: title.replace(/^.*?-\([0-9-]+\)-[A-Za-z]+[0-9A-Za-z]*-\d+-/, '') || title, files },
+        (ok) => clear(ok ? '已送至夜读，请在新标签页确认导入。' : '传输已过期，请重新选择。'),
+      );
     } catch {
       clear(
         '未完成导入。请检查下载权限、网络或登录状态。每份最多 25 MB，每批最多 100 MB、100 份。也可下载后使用夜读的 ZIP 导入。',
       );
     }
   };
-  chrome.runtime.onMessage.addListener((msg, sender, reply) => {
-    if (!transfer || sender.id !== chrome.runtime.id || msg.key !== transfer.key) return;
-    if (msg.kind === 'meta') {
-      reply({
-        course,
-        title: transfer.title,
-        entries: transfer.files.map(({ name, file }) => ({ name, size: file.size, type: file.type })),
-      });
-    } else if (msg.kind === 'read') {
-      const file = transfer.files[msg.index]?.file,
-        offset = msg.offset;
-      if (!file || !Number.isSafeInteger(offset) || offset < 0 || offset >= file.size) return;
-      file
-        .slice(offset, offset + 384 * 1024)
-        .arrayBuffer()
-        .then((buffer) => {
-          const bytes = new Uint8Array(buffer);
-          let data = '';
-          for (let i = 0; i < bytes.length; i += 16384)
-            data += String.fromCharCode(...bytes.subarray(i, i + 16384));
-          reply({ data: btoa(data) });
-        })
-        .catch(() => reply({ error: true }));
-      return true;
-    } else if (msg.kind === 'finish') {
-      clear('已送至夜读，请在新标签页确认导入。');
-      reply({ ok: true });
-    }
-  });
 })();

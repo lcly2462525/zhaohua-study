@@ -1,3 +1,4 @@
+import { inspectTranscript } from './transcripts.js';
 import { extractStudy } from './extract-study.js';
 import { canvas, describe, limit, localFile, sourceFile } from './mounts.js';
 
@@ -8,9 +9,11 @@ export const sourceName = (c) =>
       ? '本机文件夹'
       : c.source
         ? 'Canvas'
-        : c.canvasWebId || c.fromCanvasFiles
-          ? 'Canvas 文件'
-          : '手动创建';
+        : c.fromLectures
+          ? '课堂文字'
+          : c.canvasWebId || c.fromCanvasFiles
+            ? 'Canvas 文件'
+            : '手动创建';
 export const canIndex = (b) => !b.locked && !(b.size > limit) && ['pdf', 'md', 'txt'].includes(b.format);
 export const defaultOrder = (a, b) => Number(b.category === '课程大纲') - Number(a.category === '课程大纲');
 export const categoriesOf = (books) => [...new Set(books.map((b) => b.category))];
@@ -70,18 +73,18 @@ export async function copyFiles(existing, files) {
     const label = next.some((b) => b.label === file.name)
       ? file.name.replace(/(\.[^.]+)$/, ' · ' + hash.slice(0, 6) + '$1')
       : file.name;
-    next.push(
-      describe({
-        id: 'copy-' + hash,
-        label,
-        file,
-        sourcePath: file.sourcePath || file.name,
-        format,
-        size: file.size,
-        digest: hash,
-        updatedAt: new Date(file.lastModified).toISOString(),
-      }),
-    );
+    const transcript = await inspectTranscript(file);
+    const book = describe({
+      id: 'copy-' + hash,
+      label,
+      file,
+      sourcePath: file.sourcePath || file.name,
+      format,
+      size: file.size,
+      digest: hash,
+      updatedAt: new Date(file.lastModified).toISOString(),
+    });
+    next.push(transcript ? { ...book, category: '课堂文字', transcript } : book);
   }
   return { books: next, duplicates };
 }

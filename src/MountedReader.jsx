@@ -1,3 +1,4 @@
+import TranscriptReader from './TranscriptReader';
 import React, { useEffect, useState } from 'react';
 import { ArrowLeft } from 'lucide-react';
 import { PDFView } from './private-assets';
@@ -136,6 +137,8 @@ export default function Reader({ course, book, back, cache, page, quote, backLab
           <p>也可以将原件导出为 PDF 后在这里预览。文件不会上传。</p>
           <CompanionPDF />
         </section>
+      ) : book.format === 'txt' && content ? (
+        <TranscriptReader content={content} quote={quote} />
       ) : book.format === 'md' && content && content.length < 600000 ? (
         <Markdown content={content} />
       ) : (

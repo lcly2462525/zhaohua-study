@@ -5,8 +5,8 @@ import { readFile } from 'node:fs/promises';
 
 // Execute the distributed scripts in three independent contexts. None receives real fetch,
 // window, chrome, credentials or local storage. All transferable bytes are synthetic.
-const [canvas, bridge, receiver] = await Promise.all(
-  ['canvas', 'bridge', 'receive'].map(
+const [outbox, canvas, bridge, receiver] = await Promise.all(
+  ['outbox', 'canvas', 'bridge', 'receive'].map(
     async (name) =>
       new vm.Script(await readFile(new URL('../canvas-extension/' + name + '.js', import.meta.url), 'utf8'), {
         filename: name + '.js',
@@ -96,7 +96,7 @@ function setup(rows, data) {
     },
   });
   const shadow = { querySelector: (s) => ui[s], querySelectorAll: () => [ui.close, ui.send] };
-  canvas.runInNewContext({
+  const ctx = vm.createContext({
     ...basics,
     location: new URL(source.url),
     document: {
@@ -128,6 +128,8 @@ function setup(rows, data) {
     },
   });
 
+  outbox.runInContext(ctx);
+  canvas.runInContext(ctx);
   function target() {
     const sender = { id: 'fixture', tab: { id: 8 }, frameId: 0, url: opened[0] };
     const location = new URL(sender.url);
