@@ -88,8 +88,9 @@ export default function CanvasImport({ ticket, list, onPreview }) {
     setError('');
     try {
       const { files, skipped } = await (await import('./lib/zip-import')).unpackFiles(input);
-      const title =
-        name || (input.length === 1 && /\.zip$/i.test(input[0].name) ? input[0].name.slice(0, -4) : '');
+      const zipName = input.length === 1 && /\.zip$/i.test(input[0].name) ? input[0].name.slice(0, -4) : '';
+      // Canvas gives unrelated courses the same export name. Ask for a real title instead.
+      const title = name || (/^course_files_export(?:\s*\(\d+\))?$/i.test(zipName) ? '' : zipName);
       const match = course && eligible.find((c) => c.canvasWebId === course);
       setTarget(match?.id || 'new');
       setBatch({ files, skipped, course, title: title.trim().slice(0, 120) });
@@ -112,7 +113,7 @@ export default function CanvasImport({ ticket, list, onPreview }) {
       }
       onPreview(
         {
-          ...(prior || { id: crypto.randomUUID(), title: batch.title }),
+          ...(prior || { id: crypto.randomUUID(), title: batch.title, fromCanvasFiles: true }),
           canvasWebId: prior?.canvasWebId || batch.course,
           books,
         },
@@ -160,7 +161,7 @@ export default function CanvasImport({ ticket, list, onPreview }) {
               />
             </div>
           )}
-          <p>下一步可修改课程名、调整分类和移除文件。确认后才在此浏览器保存副本。</p>
+          <p>下一步可填写课程名、调整分类和移除文件。确认后才在此浏览器保存副本。</p>
           <div className="mount-actions">
             <Button
               variant="ghost"
@@ -188,7 +189,8 @@ export default function CanvasImport({ ticket, list, onPreview }) {
               <a className="more" href="https://oc.sjtu.edu.cn/courses" target="_blank" rel="noreferrer">
                 交大 Canvas <ArrowUpRight size={14} />
               </a>{' '}
-              打开课程的「文件」，勾选想读的资料。无需向夜读提供校园账号。
+              打开课程「文件」，选中资料后点「下载」。多选时按住 ⌘（Windows 用
+              Ctrl）再点下一份。无需向夜读提供校园账号。
             </p>
             <label
               className="canvas-drop"

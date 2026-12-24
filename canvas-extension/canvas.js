@@ -66,8 +66,10 @@
     );
     send.disabled = !selection.length;
     tip.textContent = selection.length
-      ? '将这 ' + selection.length + ' 份文件复制到同一浏览器的夜读页面。请保留本页，稍后在夜读确认保存。'
-      : '请在文件列表勾选 PDF、MD、TXT、PPTX 或 DOCX，再点「导入夜读」。不支持文件夹和视频。';
+      ? '将这 ' +
+        selection.length +
+        ' 份文件复制到同一浏览器的夜读页面。请保留本页，稍后在夜读确认保存。多选时按住 ⌘（Windows 用 Ctrl）。'
+      : '请在文件列表勾选 PDF、MD、TXT、PPTX 或 DOCX，再点「导入夜读」。不支持文件夹和视频。多选时按住 ⌘（Windows 用 Ctrl）。';
   }
   open.onclick = (e) => {
     if (e.isTrusted && !working) show();

@@ -8,7 +8,7 @@ export const sourceName = (c) =>
       ? '本机文件夹'
       : c.source
         ? 'Canvas'
-        : c.canvasWebId
+        : c.canvasWebId || c.fromCanvasFiles
           ? 'Canvas 文件'
           : '手动创建';
 export const canIndex = (b) => !b.locked && !(b.size > limit) && ['pdf', 'md', 'txt'].includes(b.format);

@@ -332,7 +332,7 @@ export function ImportCourse({ draft, previous, onSave, onCancel, token }) {
           <input
             value={course.title}
             maxLength={120}
-            placeholder="例如 西方艺术史"
+            placeholder={course.fromCanvasFiles ? '请输入 Canvas 课程名称，例如 数理金融' : '例如 西方艺术史'}
             onChange={(e) => setCourse({ ...course, title: e.target.value })}
           />
         </label>

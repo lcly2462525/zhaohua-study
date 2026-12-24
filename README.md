@@ -12,7 +12,7 @@
 
 ## 从交大 Canvas 带入自己的资料
 
-- 偶尔使用可在课程「文件」中勾选下载，直接把 ZIP 或单个原件拖进导入页。浏览器在本机解包，无需上传。
+- 偶尔使用可在课程「文件」中勾选下载，多选时按住 ⌘（Windows 用 Ctrl），直接把 ZIP 或单个原件拖进导入页。浏览器在本机解包，无需上传。
 - 桌面 Chrome 用户也可以下载[夜读扩展](https://lcly2462525.github.io/zhaohua-study/assets/night-canvas.zip)，解压后在 `chrome://extensions` 打开开发者模式，加载含 manifest.json 的目录。扩展未上架，可在 [canvas-extension](./canvas-extension) 核查源码。刷新已登录的交大 Canvas 课程文件页，勾选能下载的文件，点「导入夜读」并确认发送。请保留原标签页。新标签页中核对目录后保存。
 - 扩展无需夜读绑定 jAccount。只对当前勾选的文件发起下载，利用浏览器现有 Canvas 登录状态，不读取或导出 Cookie。通过扩展中转到同一浏览器内新开的夜读公开站标签页。只在公开站的本机存储中保留确认导入的资料，不能跨设备同步。遇到过期、跨域下载限制或文件夹时请使用 ZIP。
 - 支持 PDF 原排版、TXT、Markdown，DOCX 和 PPTX 可取回原件。每份最多 25 MB，每批最多 100 MB，扩展限 100 份，普通 ZIP 限 300 份可用资料。需要索引 Office 内容时请另存为 PDF 后导入。
