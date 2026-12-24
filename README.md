@@ -4,6 +4,12 @@
 
 ## 访问
 
+[免登录体验课程导入](https://lcly2462525.github.io/zhaohua-study/#mount?demo=1) · [我的课程](https://lcly2462525.github.io/zhaohua-study/#mount)
+
+选择「允许并选课」，导入西方艺术史或城市写作，即可核对大纲、浏览导图、练习并安排复习。演示使用虚构身份和原创教材，不连接学校系统。也可以手动创建课程，添加自己的 PDF、Markdown、TXT 或网页链接。
+
+自己添加的课程、文件副本与练习记录保存在当前浏览器，清除站点数据会移除记录。访客与已登录账号的记录分开。真实 Canvas 导入只在已配置授权的本机模式下提供。
+
 - [数理金融总览](https://lcly2462525.github.io/zhaohua-study/#finance/overview)
 - [课程首页](https://lcly2462525.github.io/zhaohua-study/#finance/home)
 - [登录个人书库](https://lcly2462525.github.io/zhaohua-study/#account/login)

@@ -1,3 +1,4 @@
+import {treeLayout} from '../lib/tree-layout.js';
 import { chapters, concepts, relations, strands, themesFor, pageLabel } from './knowledge-map.js';
 import { workedResponses } from './reading-responses.js';
 
@@ -60,22 +61,7 @@ export function lineage(id) {
   return ancestors;
 }
 export function visibleTree(expanded) {
-  const nodes=[], edges=[];
-  let nextRow=0;
-  function visit(id,depth) {
-    const node=tree.get(id);
-    const entry={node,depth,row:0};
-    nodes.push(entry);
-    const children=expanded.has(id)?node.children:[];
-    const laidOut=children.map(child=>visit(child,depth+1));
-    if (laidOut.length) {
-      entry.row=(laidOut[0].row+laidOut.at(-1).row)/2;
-      for(const child of laidOut) edges.push([entry,child]);
-    } else entry.row=nextRow++;
-    return entry;
-  }
-  visit(courseId,0);
-  return {nodes,edges};
+  return treeLayout(tree,courseId,expanded);
 }
 export function openPath(open,id,mode='open') {
   const node=tree.get(id);

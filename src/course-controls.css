@@ -53,3 +53,18 @@
 }
 @media(max-width:350px){.cover-imprint small,.cover-imprint i{display:none}}
 @media(prefers-reduced-motion:reduce){.course-switch-track,.course-switch label span{transition:none}}
+
+.mount-link{display:inline-grid;flex:none;place-items:center;width:32px;height:32px;color:#bfcbbf;font-size:21px;border-radius:50%;text-decoration:none}
+.mount-link:hover,.mount-link:focus-visible{background:#242b26;color:white}
+@media(max-width:520px){.cover-header .cover-account-actions{gap:3px}.cover-imprint small,.cover-imprint i{display:none}.topbar:has(.mount-link) .crumb{display:none}.topbar:has(.mount-link) .top-actions{width:100%;justify-content:space-between}}
+
+.mount-link{display:inline-flex;gap:3px;width:auto;padding:0 8px;white-space:nowrap;font-size:14px;border-radius:8px}
+.mount-link span:first-child{font-size:20px}
+.cover-header .cover-imprint{white-space:nowrap}
+@media(max-width:370px){
+ .cover-header{padding-inline:10px}
+ .cover-header .cover-imprint svg{display:none}
+ .cover-header .cover-imprint span{font-size:16px;letter-spacing:.04em}
+ .cover-header .course-switch label span{padding-inline:7px;font-size:12px}
+}
+@media(max-width:820px){.mount-link span+span{display:none}.mount-link{padding:0 5px}}

@@ -2,8 +2,10 @@ import React, {createContext, useContext, useEffect, useState} from 'react';
 import {Eye, EyeOff, UserRound} from 'lucide-react';
 import {Button} from './components/ui/button';
 import {Input} from './components/ui/input';
+import {openArchive, archiveFromSelection} from './lib/local-archive';
 import service from './data/library-service.json';
 import './account.css';
+import Campus from './Campus';
 
 const AccountContext = createContext(null);
 const storageKey = 'night.account.v1';
@@ -17,28 +19,21 @@ function saveSession(value) {
   for (const store of [localStorage, sessionStorage]) store.removeItem(storageKey);
   if (value) (value.remember ? localStorage : sessionStorage).setItem(storageKey, JSON.stringify(value));
 }
-function loginHref() {
-  try { if (!location.hash.startsWith('#account')) sessionStorage.setItem('night.account.return', location.hash || '#finance/home'); } catch {}
-  return '#account/login';
-}
-function returnHref() {
-  try {
-    const href = sessionStorage.getItem('night.account.return');
-    if (href?.startsWith('#') && !href.startsWith('#account')) return href;
-  } catch {}
-  return '#finance/home';
-}
-
 export function AccountProvider({children}) {
   const [session, setSession] = useState(savedSession);
   const [library, setLibrary] = useState(null);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
-  function accept(value, remember) {
-    const next = {...value, remember};
-    saveSession(next); setSession(next); setError('');
+  // Changing identity remounts the private library. Hand off recovery details
+  // in memory once so the newly mounted account page can show them.
+  const [feedback,setFeedback] = useState(null);
+  function accept(value, remember, notice = '') {
+    const {token, username, expires} = value;
+    const next = {token, username, expires, remember};
+    saveSession(next); setLibrary(null); setSession(next); setError('');
+    setFeedback(value.recovery || notice ? {recovery:value.recovery,notice,token} : null);
   }
-  function clear() { saveSession(null); setSession(null); setLibrary(null); setError(''); }
+  function clear() { saveSession(null); setSession(null); setLibrary(null); setError(''); setFeedback(null); }
   async function api(path, options = {}, value = session) {
     let response;
     try {
@@ -52,7 +47,10 @@ export function AccountProvider({children}) {
     }
     if (!response.ok) {
       const data = await response.json().catch(() => ({}));
-      if (response.status === 401 && value?.token) clear();
+      // A wrong current password also returns 401. Only discard a session
+      // when the request concerned an expired session, not a password check.
+      if (response.status === 401 && value?.token && savedSession()?.token === value.token
+          && !['/auth/password','/auth/recovery'].includes(path)) clear();
       throw new Error(data.error || '账号服务暂时不可用');
     }
     return response;
@@ -63,6 +61,7 @@ export function AccountProvider({children}) {
     setLoading(true); setError('');
     async function load() {
       const status = await (await api('/auth/status', {signal: abort.signal}, session)).json();
+      if (abort.signal.aborted) return;
       if (!status.authenticated) { clear(); return; }
       if (!status.archiveAccess) { setLibrary(null); return; }
       const next = await (await api('/v1/library', {signal: abort.signal}, session)).json();
@@ -73,47 +72,114 @@ export function AccountProvider({children}) {
     return () => { abort.abort(); clearTimeout(expiry); };
   }, [session?.token]);
   useEffect(() => {
-    const changed = e => { if (e.key === storageKey) setSession(savedSession()); };
+    const changed = e => { if (e.key === storageKey || e.key === null) {const next=savedSession();if(next?.token!==session?.token){setLibrary(null);setFeedback(null);setSession(next)}} };
     window.addEventListener('storage', changed);
     return () => window.removeEventListener('storage', changed);
-  }, []);
+  }, [session?.token]);
   async function logout() {
     try { await api('/auth/logout', {method: 'POST', body: '{}'}); } finally { clear(); }
   }
-  return <AccountContext.Provider value={{session, library, error, loading, accept, api, logout}}>{children}</AccountContext.Provider>;
+  return <AccountContext.Provider value={{session, library, error, loading, accept, api, logout, feedback, setFeedback}}>
+    <LocalArchiveProvider key={session?.token || 'guest'}>{children}</LocalArchiveProvider>
+  </AccountContext.Provider>;
 }
 export const useAccount = () => useContext(AccountContext);
 export function AccountLink() {
   const {session} = useAccount();
-  return <a className="account-link" href={session ? '#account' : '#account/login'} onClick={() => { if (!session) loginHref(); }}>
+  return <a className="account-link" aria-label={session ? '我的账号' : '登录夜读'} href={session ? '#account' : '#account/login'}>
     <UserRound size={16} aria-hidden="true"/><span>{session ? '我的账号' : '登录'}</span>
   </a>;
 }
-export function ArchiveGate({children}) {
-  const {session, loading, library, error} = useAccount();
-  if (!session) return <section className="archive-gate"><h2>登录后阅读完整资料</h2><p>使用你的朝花夕拾账号打开个人课件、课堂文字与详细笔记。</p><Button asChild><a href="#account/login" onClick={loginHref}>登录书库</a></Button></section>;
-  if (loading) return <p role="status">正在打开个人书库…</p>;
-  if (error) return <section className="archive-gate"><p role="alert">{error}</p><a href="#account">查看账号</a></section>;
-  if (!library) return <section className="archive-gate"><h2>账号已登录</h2><p>这个账号暂时还没有导入个人课程资料。</p><a href="#account">查看账号</a></section>;
-  return children;
+const LocalArchiveContext = createContext(null);
+function LocalArchiveProvider({children}) {
+  const [archive,setArchive] = useState(null);
+  return <LocalArchiveContext.Provider value={{archive,setArchive}}>{children}</LocalArchiveContext.Provider>;
 }
-function PasswordField({label, name, autoComplete = 'current-password'}) {
+
+function OpenLocalArchive(){
+  const {setArchive}=useContext(LocalArchiveContext);
+  const [error,setError]=useState('');
+  const input=React.useRef(null);
+  async function select(files){
+    setError('');
+    try {
+      if(files) return setArchive(await archiveFromSelection(files));
+      if(!window.showDirectoryPicker) return input.current.click();
+      const dir=await window.showDirectoryPicker({mode:'read'});
+      setArchive(await openArchive(async name=>(await dir.getFileHandle(name)).getFile()));
+    }catch(e){
+      if(e.name!=='AbortError')setError('没有找到完整的书库，请选择“夜读书库”或 objects 文件夹。');
+    }
+  }
+  return <div className="local-archive">
+    <Button variant="outline" onClick={()=>select()}>打开本机书库</Button>
+    <input ref={input} type="file" hidden webkitdirectory="" onChange={e=>{
+      const files=Array.from(e.target.files);e.target.value='';if(files.length)select(files);
+    }}/>
+    <p>选择「个人资料（本机）/ 夜读书库」文件夹。只在当前标签页读取，不上传。</p>
+    {error&&<p role="alert">{error}</p>}
+  </div>;
+}
+
+function SwitchAccount(){
+  const {logout}=useAccount();
+  const [busy,setBusy]=useState(false);
+  async function change(){
+    setBusy(true);
+    try { await logout(); } catch { /* logout clears the local session even when offline */ }
+    location.hash='account/login';
+  }
+  return <Button disabled={busy} onClick={change}>{busy?'正在退出…':'切换账号'}</Button>;
+}
+
+export function ArchiveGate({children}) {
+  const account=useAccount();
+  const {session,loading,library,error}=account;
+  const {archive,setArchive}=useContext(LocalArchiveContext);
+  if(archive)return <AccountContext.Provider value={{...account,library:archive.library,localArchive:archive}}>
+    <div className="archive-strip">本机书库 · 仅本页可用<button onClick={()=>setArchive(null)}>关闭书库</button></div>
+    {children}
+  </AccountContext.Provider>;
+  if(session&&loading)return <p role="status">正在核对书库权限…</p>;
+  if(session&&library)return children;
+  return <section className="archive-gate">
+    <h2>{!session?'打开个人书库':error?'书库连接失败':'当前账号未获这份资料的访问权限'}</h2>
+    {error?<p role="alert">{error}</p>:session?<p>当前账号 {session.username} 没有这份归档的访问权限。请切换到原书库账号。</p>
+      :<p>使用已获授权的夜读账号登录。{import.meta.env.DEV&&'也可以选择电脑上已有的夜读书库。'}</p>}
+    <div className="archive-actions">
+      {session?<SwitchAccount/>:<Button asChild><a href="#account/login">登录书库</a></Button>}
+      <a className="more" href="#mount">我的课程与导入 →</a>
+    </div>
+    {import.meta.env.DEV&&<OpenLocalArchive/>}
+  </section>;
+}
+function PasswordField({label, name, id='account-' + name, autoComplete = 'current-password'}) {
   const [visible, setVisible] = useState(false);
   return <label className="field">{label}<span className="password-field">
-    <Input name={name} id={'account-' + name} type={visible ? 'text' : 'password'} autoComplete={autoComplete} minLength={12} maxLength={128} required/>
+    <Input name={name} id={id} type={visible ? 'text' : 'password'} autoComplete={autoComplete} minLength={12} maxLength={128} required/>
     <button type="button" aria-label={visible ? '隐藏密码' : '显示密码'} aria-pressed={visible} onClick={() => setVisible(!visible)}>{visible ? <EyeOff size={17}/> : <Eye size={17}/>}</button>
   </span></label>;
 }
 function Recovery({code}) {
+  const [hint,setHint] = useState('');
+  async function copy(){
+    try { await navigator.clipboard.writeText(code); setHint('已复制，请保存在密码管理器中。'); }
+    catch { setHint('浏览器未允许复制，请选中上方恢复码手动复制。'); }
+  }
   return <section className="account-recovery"><h2>保存账号恢复码</h2><p>忘记密码时可以用它恢复账号。请保存在自己的密码管理器中。</p><code>{code}</code>
-    <Button variant="outline" onClick={() => navigator.clipboard.writeText(code)}>复制恢复码</Button>
+    <Button variant="outline" onClick={copy}>复制恢复码</Button>
+    {hint&&<p role="status">{hint}</p>}
   </section>;
 }
 export function AccountPage({route}) {
-  const {session, accept, api, logout} = useAccount();
+  const {session, accept, api, logout, library, loading, error, feedback, setFeedback} = useAccount();
   const mode = route === 'account/register' ? 'register' : route === 'account/forgot' ? 'forgot' : 'login';
   const [busy, setBusy] = useState(false), [message, setMessage] = useState(''), [recovery, setRecovery] = useState('');
-  useEffect(() => { setMessage(''); setRecovery(''); }, [route]);
+  useEffect(() => {
+    const incoming = feedback?.token === session?.token ? feedback : null;
+    setMessage(incoming?.notice || ''); setRecovery(incoming?.recovery || '');
+    setFeedback(null);
+  }, [route]);
   async function submit(event) {
     event.preventDefault(); const values = Object.fromEntries(new FormData(event.currentTarget));
     if (mode !== 'login' && values.password !== values.confirm) { setMessage('两次输入的密码不一致'); return; }
@@ -121,7 +187,7 @@ export function AccountPage({route}) {
     try {
       const data = await (await api('/auth/' + (mode === 'forgot' ? 'reset' : mode), {method: 'POST', body: JSON.stringify({...values, remember: values.remember === 'on'})}, null)).json();
       accept(data, values.remember === 'on');
-      if (data.recovery) setRecovery(data.recovery); else location.hash = returnHref();
+      if (!data.recovery) location.replace('#home');
     } catch (error) { setMessage(error.message); } finally { setBusy(false); }
   }
   async function changePassword(event) {
@@ -130,7 +196,7 @@ export function AccountPage({route}) {
     setBusy(true); setMessage('');
     try {
       const data = await (await api('/auth/password', {method: 'POST', body: JSON.stringify({...values, remember: session.remember})})).json();
-      accept(data, session.remember); event.target.reset(); setMessage('密码已更新，其他设备上的登录已退出');
+      accept(data, session.remember, '密码已更新，其他设备上的登录已退出');
     } catch (error) { setMessage(error.message); } finally { setBusy(false); }
   }
   async function generateRecovery(event) {
@@ -138,26 +204,33 @@ export function AccountPage({route}) {
     try {
       const values = Object.fromEntries(new FormData(event.currentTarget));
       const data = await (await api('/auth/recovery', {method: 'POST', body: JSON.stringify(values)})).json();
-      setRecovery(data.recovery); event.target.reset();
+      setRecovery(data.recovery); setMessage('新恢复码已生成，请在账号信息下方保存。'); event.target.reset();
     } catch (error) { setMessage(error.message); } finally { setBusy(false); }
   }
-  return <main className="account-page"><a className="account-brand" href="#finance/home">朝花夕拾 <span>夜读</span></a><section className="account-panel">
+  return <main className="account-page"><a className="account-brand" href="#home">朝花夕拾 <span>夜读</span></a><section className="account-panel">
     {session ? <>
       <p className="eyeline">个人书库</p><h1>我的账号</h1><p className="account-name">{session.username}</p>
-      {recovery && <Recovery code={recovery}/>}
-      <Button asChild><a href={returnHref()}>进入书库</a></Button>
+      {recovery && <Recovery key={recovery} code={recovery}/>}
+      {loading?<p>正在核对书库权限…</p>:library?<Button asChild><a href="#home">进入首页</a></Button>:
+        <><p>{error||'此账号未关联原课程归档。你可以添加自己的课程，或切换到原书库账号。'}</p><SwitchAccount/></>}
+      <p><a className="more" href="#mount">我的课程 · 添加课程 →</a></p>
       <details><summary>修改密码</summary><form onSubmit={changePassword}>
         <input name="username" autoComplete="username" value={session.username} readOnly hidden/>
         <PasswordField name="current" label="当前密码"/><PasswordField name="password" label="新密码" autoComplete="new-password"/><PasswordField name="confirm" label="确认新密码" autoComplete="new-password"/>
         <Button type="submit" disabled={busy}>更新密码</Button>
       </form></details>
-      <details><summary>生成或更换恢复码</summary><p>生成新码后，旧码会失效。</p><form onSubmit={generateRecovery}><PasswordField name="password" label="确认当前密码"/><Button type="submit" disabled={busy}>生成恢复码</Button></form></details>
-      <button className="account-text" disabled={busy} onClick={async () => { setBusy(true); try { await logout(); } catch {} finally { setBusy(false); } }}>退出登录</button>
+      <details><summary>生成或更换恢复码</summary><p>生成新码后，旧码会失效。</p><form onSubmit={generateRecovery}><PasswordField name="password" label="确认当前密码" id="account-recovery-password"/><Button type="submit" disabled={busy}>生成恢复码</Button></form></details>
+      <button className="account-text" disabled={busy} onClick={async () => {
+        setBusy(true);
+        try { await logout(); }
+        catch { /* The local session was already cleared. */ }
+        finally { location.replace('#account/login'); }
+      }}>退出登录</button>
     </> : <>
       <nav className="account-tabs"><a href="#account/login" aria-current={mode === 'login' ? 'page' : undefined}>登录</a><a href="#account/register" aria-current={mode === 'register' ? 'page' : undefined}>注册</a></nav>
       <h1>{mode === 'forgot' ? '恢复账号' : mode === 'register' ? '创建账号' : '登录个人书库'}</h1>
-      <p>{mode === 'register' ? '创建自己的账号，课程资料按账号单独授权。' : mode === 'forgot' ? '输入账号与保存的恢复码，设置新密码。' : '登录后，在任意设备上打开已归档的课件和笔记。'}</p>
-      <form onSubmit={submit}>
+      <p>{mode === 'register' ? '账号可用 3–60 位英文字母、数字、点、下划线、@ 或连字符。注册后请保存恢复码。' : mode === 'forgot' ? '输入账号与保存的恢复码，设置新密码。' : '登录后可查看获授权的个人归档。自己添加的课程和学习记录保留在当前浏览器。'}</p>
+      <form key={mode} onSubmit={submit}>
         <label className="field">账号<Input name="username" id="account-username" autoComplete="username" autoCapitalize="none" spellCheck={false} minLength={3} maxLength={60} required/></label>
         {mode === 'forgot' && <label className="field">恢复码<Input name="recovery" autoComplete="off" required/></label>}
         <PasswordField name="password" label={mode === 'forgot' ? '新密码' : '密码'} autoComplete={mode === 'login' ? 'current-password' : 'new-password'}/>
@@ -167,7 +240,8 @@ export function AccountPage({route}) {
       </form>
       {mode === 'login' && <a className="account-text" href="#account/forgot">忘记密码</a>}
     </>}
+    {(session||mode==='login')&&<Campus {...{api,session,accept,route,PasswordField}}/>}
     <p className="account-message" role="status">{message}</p>
-    <a className="account-back" href={returnHref()}>返回课程</a>
+    <a className="account-back" href="#home">返回首页</a>
   </section></main>;
 }

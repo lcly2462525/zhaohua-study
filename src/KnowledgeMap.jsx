@@ -1,7 +1,7 @@
 import React,{useEffect,useLayoutEffect,useRef,useState} from 'react';
 import { BookOpen, ChevronDown, ChevronRight, FileText, ListTree, Network, Search } from 'lucide-react';
 import ReadingCanvas from './ReadingCanvas';
-import catalog from './data/catalog.json';
+import catalog from './data/online-software-books.json';
 import {findEntries,pageLabel,sourceItems,slideThemes} from './data/knowledge-map';
 import {courseId,tree,lineage,openPath} from './data/reading-tree';
 import './knowledge-map.css';
@@ -10,7 +10,7 @@ const href=id=>id===courseId?'#map':'#map/'+id;
 const chapterLabel=c=>c.ordinal?'第 '+c.ordinal+' 讲':'开课导读';
 const deckList=catalog.filter(b=>b.category==='课件');
 const decks=deckList.filter(b=>!b.locked);
-const pageCount=decks.reduce((count,deck)=>count+deck.pages,0);
+const pageCount=decks.reduce((count,deck)=>count+(deck.pages||0),0);
 const types={course:'全课程',strand:'学习阶段',chapter:'章节',theme:'课件主题',concept:'概念精读',leaf:'阅读要点'};
 
 function Sources({owner}) {

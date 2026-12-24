@@ -1,0 +1,11 @@
+.practice-top,.review-queue article,.practice-links{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.practice-top,.review-queue article{justify-content:space-between}
+.practice-links{margin-top:14px;gap:10px 22px}
+.practice-box .actions,.review-queue .actions{display:flex;flex-wrap:wrap;gap:10px}
+.practice-box .answer.incorrect:disabled{border-color:#926c5c;background:#302420;color:#f2cfc0;opacity:1}
+.review-queue{max-width:880px;margin:26px 0 32px}
+.review-queue article{border-bottom:1px solid var(--line);padding:16px 0}
+.review-queue article>div:first-child{flex:1 1 280px}
+.review-queue small{color:#a4b39f}
+.review-queue article p{line-height:1.65;margin:4px 0}
+@media(max-width:500px){.practice-box .answers .answer{min-width:0;overflow-wrap:anywhere}.practice-box .actions button{max-width:100%}}

@@ -1,4 +1,5 @@
 """Prepare the local, reviewed archive for authenticated storage, without Canvas requests."""
+import argparse
 import hashlib
 import json
 import mimetypes
@@ -13,7 +14,6 @@ LEGACY = ROOT.parent / "朝花夕拾-早期原型" / ".local"
 TOPICS = ROOT.parent.parent / "课堂笔记" / "主题精读" / "本机书架.json"
 RAW = Path.home() / "Documents/期末复习/course-buddy-v2/data/downloads/93571/transcripts"
 PRIVATE = ROOT / "cloudflare/.private"
-OBJECTS = PRIVATE / "objects"
 
 def read(path):
     return json.loads(path.read_text())
@@ -28,13 +28,32 @@ def render(text):
     return subprocess.run(["rtk", "proxy", "pandoc", "--from=markdown", "--to=html5", "--mathml", "--wrap=none"],
                           input=text, text=True, capture_output=True, check=True).stdout
 
-def prepare():
-    OBJECTS.mkdir(parents=True, exist_ok=True)
+def needs_original(resource, light, root):
+    # Keep the only usable copy. Text alone cannot preserve diagrams.
+    if not light or not resource.get("preview") or not resource.get("detail"):
+        return True
+    if Path(resource.get("archive", "")).suffix.lower() != ".pptx":
+        return True
+    preview = (root / resource["preview"]).resolve()
+    if not preview.is_relative_to(root.resolve()) or preview.suffix.lower() != ".pdf":
+        return True
+    with preview.open("rb") as stream:
+        if stream.read(5) != b"%PDF-":
+            raise ValueError("PDF 预览格式错误，请重新生成")
+        stream.seek(max(0, preview.stat().st_size - 1024))
+        if b"%%EOF" not in stream.read():
+            raise ValueError("PDF 预览不完整，请重新生成")
+    return False
+
+def prepare(light=False):
+    target = PRIVATE / "light" if light else PRIVATE
+    directory = target / "objects"
+    directory.mkdir(parents=True, exist_ok=True)
     objects = {}
     def store(data, mime, name):
         assert len(data) < 25 * 1024 * 1024, "文件超过当前存储单件限制"
         digest = hashlib.sha256(data).hexdigest()
-        path = OBJECTS / digest
+        path = directory / digest
         if path.exists():
             assert path.read_bytes() == data
         else:
@@ -77,6 +96,8 @@ def prepare():
             books[key] = dict(id=key, label=resource["title"], category=resource["category"], date=resource.get("date"), sourceUrl=resource.get("sourceUrl"))
         meta = dict(kind="resource", name=resource.get("filename") or resource["title"])
         for field, destination in (("archive", "original"), ("preview", "preview")):
+            if field == "archive" and not needs_original(resource, light, LEGACY):
+                continue
             if resource.get(field):
                 path = (LEGACY / resource[field]).resolve()
                 assert path.is_relative_to(LEGACY.resolve())
@@ -107,13 +128,16 @@ def prepare():
     manifest = dict(format="night.library.v1", version=datetime.now(ZoneInfo("Asia/Shanghai")).isoformat(timespec="seconds"),
                     courses=dict(finance=dict(books=finance_books, files=finance_files),
                                  se=dict(books=list(books.values()), files=se_files)), objects=objects)
-    write(PRIVATE / "library.json", manifest)
-    write(PRIVATE / "objects/_library.json", manifest)
-    write(ROOT / "src/data/online-software-books.json", list(books.values()))
+    write(target / "library.json", manifest)
+    write(directory / "_library.json", manifest)
+    if not light:
+        write(ROOT / "src/data/online-software-books.json", list(books.values()))
     print(json.dumps(dict(courses={k:len(v["books"]) for k,v in manifest["courses"].items()},
                           objects=len(objects), bytes=sum(o["bytes"] for o in objects.values()),
                           largest=max(o["bytes"] for o in objects.values())), ensure_ascii=False))
     return manifest
 
 if __name__ == "__main__":
-    prepare()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--light", action="store_true", help="Stage a private copy without redundant PPTX files")
+    prepare(light=parser.parse_args().light)

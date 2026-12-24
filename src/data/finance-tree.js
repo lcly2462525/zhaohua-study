@@ -1,3 +1,4 @@
+import {treeLayout} from '../lib/tree-layout.js';
 import {atlas} from './finance-atlas.js';
 import {groups} from './finance-branches.js';
 export const nodes=new Map();
@@ -15,14 +16,5 @@ for(const unit of atlas){
  }
 }
 export function semesterLayout(root,expanded){
- let row=0;const placed=[],edges=[];
- function walk(id,depth){
-  const node=nodes.get(id),entry={node,depth,row:0};placed.push(entry);
-  const visible=expanded.has(id)?node.children.map(child=>walk(child,depth+1)):[];
-  if(visible.length){entry.row=(visible[0].row+visible.at(-1).row)/2;for(const c of visible)edges.push([entry,c]);}
-  else entry.row=row++;
-  return entry;
- }
- walk(root,0);return {nodes:placed,edges};
+ return treeLayout(nodes,root,expanded);
 }
-

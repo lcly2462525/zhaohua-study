@@ -20,6 +20,7 @@
 .account-back {font-size:14px;color:#9fa998;}
 .account-panel .account-message {color:#dfbaab;min-height:1.8em;white-space:pre-wrap;}
 .account-panel .account-hint {font-size:13px;color:#9eaa95;margin:-10px 0 4px;}
+.account-panel .campus-hint {margin:18px 0 0}
 .account-panel details {border-top:1px solid #343c32;padding-top:18px;margin-top:25px;}
 .account-panel summary {cursor:pointer;color:#cbd3c5;font-size:15px;}
 .account-panel .account-name {margin:0 0 24px;}
@@ -32,3 +33,10 @@
 @media(max-width:700px){.cover-account-actions{gap:3px}.account-link{padding-inline:6px}.cover-header .account-link span{display:none}}
 
 .private-download {background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:4px}.private-download:disabled{opacity:.6;cursor:wait}.private-pdf iframe{width:100%;height:75dvh;min-height:420px;border:1px solid var(--line,#30322e);border-radius:6px}.private-pdf>a{display:inline-block;margin:14px 0}.fv-pdf img{max-width:100%;height:auto}
+
+
+.archive-actions,.archive-strip{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.archive-strip{justify-content:space-between;color:#b4c3b5;font-size:13px;padding:14px 0}
+.archive-strip button{cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.local-archive{margin-top:22px}.local-archive p{font-size:13px;margin:9px 0}
+.add-course{margin-top:10px;font-size:14px}

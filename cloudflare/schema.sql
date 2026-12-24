@@ -26,3 +26,15 @@ CREATE TABLE IF NOT EXISTS app_documents (
   body TEXT NOT NULL,
   updated INTEGER NOT NULL
 );
+
+CREATE TABLE IF NOT EXISTS jaccount_links (
+  subject TEXT PRIMARY KEY NOT NULL,
+  owner TEXT UNIQUE NOT NULL REFERENCES app_users(id) ON DELETE CASCADE
+);
+CREATE TABLE IF NOT EXISTS jaccount_flows (
+  state TEXT PRIMARY KEY,
+  nonce TEXT NOT NULL,
+  proof TEXT NOT NULL,
+  session_hash TEXT NOT NULL,
+  expires INTEGER NOT NULL
+);

@@ -1,0 +1,72 @@
+.night-demo {
+  max-width: 40rem;
+  margin: 24px auto 0;
+  color: #e2e6df;
+  line-height: 1.8;
+}
+.night-demo > header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #b5c7b2;
+  font-size: 13px;
+}
+.night-demo > h2 {
+  font: 500 clamp(21px, 4vw, 27px)/1.45 var(--serif);
+  margin: 16px 0;
+  text-wrap: balance;
+}
+.night-demo > p {
+  color: #b3bdb2;
+  margin: 10px 0;
+}
+.night-demo > footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+.night-demo > footer button {
+  height: 42px;
+}
+.night-demo fieldset {
+  min-width: 0;
+  border-bottom: 1px solid var(--line);
+}
+.night-demo label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  padding: 16px 4px;
+  border-top: 1px solid var(--line);
+}
+.night-demo label:hover {
+  color: #fff;
+}
+.night-demo label svg {
+  color: #9cab9b;
+  flex: none;
+}
+.night-demo label small {
+  display: block;
+  color: #abb4ac;
+  font-size: 13px;
+}
+.night-demo input[type='radio'] {
+  margin-left: auto;
+  accent-color: #c0d0b7;
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+@media (max-width: 430px) {
+  .night-demo label {
+    gap: 10px;
+  }
+  .night-demo label svg {
+    display: none;
+  }
+}

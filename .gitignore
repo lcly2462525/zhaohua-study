@@ -7,3 +7,6 @@ qa/
 cloudflare/.private/
 output/playwright/
 .playwright-cli/
+
+.dev.vars*
+.env.local

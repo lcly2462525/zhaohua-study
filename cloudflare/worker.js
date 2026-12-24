@@ -1,3 +1,4 @@
+import {campus} from './jaccount.js';
 const encoder = new TextEncoder();
 const now = () => Math.floor(Date.now() / 1000);
 const hex = bytes => [...new Uint8Array(bytes)].map(x => x.toString(16).padStart(2, '0')).join('');
@@ -89,6 +90,8 @@ async function handle(request, env) {
   const method = request.method;
   if (path === '/health' && method === 'GET') return json({ok: true, service: 'zhaohua-library'});
   if (!env.DB || !env.AUTH_PEPPER || !env.OWNER_ID) fail(503, '账号服务正在配置');
+  if (path.startsWith('/auth/jaccount/')) return campus(request, env, path.slice('/auth/jaccount/'.length),
+    {account, bearer, checkPassword, fail, hash, issueSession, json, limit, now, random, readJson});
   if (path.startsWith('/admin/')) {
     if (!env.MIGRATION_TOKEN_HASH || !same(await hash(bearer(request) || ''), env.MIGRATION_TOKEN_HASH)) fail(401, '需要归档维护授权');
     if (path === '/admin/verify' && method === 'GET') {
